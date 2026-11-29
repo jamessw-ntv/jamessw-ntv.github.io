@@ -3,7 +3,7 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-11-29",
-    "fetched": "2026-11-29T13:07:53+00:00",
+    "fetched": "2026-11-29T21:38:26+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
@@ -72,45 +72,52 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 88556.0,
-        "pct": -0.43
+        "price": 89457.0,
+        "pct": 0.57
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2455.29,
-        "pct": -0.78
+        "price": 2468.77,
+        "pct": 0.17
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "India’s IFFI and WAVES Film Bazaar Takeaways: Ashutosh Gowariker’s First Edition, Myth-Powered Winners and a 20-Year-Old Market in a New Home",
+      "title": "Roger Waters Goes Even More Scorched-Earth on David Gilmour: ‘He Finds It Hard to Write His Own F—ing Name’ and ‘Every 6-Year-Old’ Learns the ‘Not That Hard’ Solo From ‘Comfortably Numb’",
       "when": "29 Nov",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/markets-festivals/iffi-waves-film-bazaar-takeaways-gowariker-ramayana-kantara-1236960340/"
+      "url": "https://variety.com/2026/music/news/roger-waters-david-gilmouir-scorched-earth-interview-sphere-1236960448/"
     },
     {
       "cat": "Film/TV",
-      "title": "‘Jumbo’ Studio Founder Angga Dwimas Sasongko Warns of ‘Very Bad Signal’ as Indonesian Film Stocks Trail 38% Market Slide: ‘There Is No Silver Bullet’",
+      "title": "Princess Kate’s Documentary ‘Heal’ Gives Unprecedented Insight Into Her Cancer Journey: ‘I Was In and Out of Consciousness, It Was a Really Dark Time’",
       "when": "29 Nov",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/markets-festivals/jumbo-studio-angga-dwimas-sasongko-warns-indonesian-film-slump-1236960337/"
+      "url": "https://variety.com/2026/tv/global/princess-kate-cancer-documentary-in-out-consciousness-1236960350/"
     },
     {
       "cat": "Film/TV",
-      "title": "Fund Indonesian Films as Portfolios, Not One by One, Former Trade Minister Tom Lembong Tells JAFF Market",
+      "title": "Luke Wilson Says Sarah Jessica Parker ‘Helped Put’ ‘The Family Stone’ Sequel Together, Teases November 2027 Release Date: ‘It’s Been Really Fun’",
       "when": "29 Nov",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/markets-festivals/fund-indonesian-films-portfolios-tom-lembong-jaff-market-1236960329/"
+      "url": "https://variety.com/2026/film/news/luke-wilson-family-stone-sequel-november-2027-release-1236960462/"
     },
     {
       "cat": "Film/TV",
-      "title": "Yosep Anggi Noen’s ‘Tiket Satu Arah,’ Anggita Puri’s ‘Satu per Satu’ Are First Films for Indonesia’s Sinerona",
+      "title": "Leonardo DiCaprio Declined to Appear in ‘The Further Mis-Adventures of Cliff Booth’ Because of the ‘Padding’ He’d Need to Look ‘Chubby,’ Says David Fincher",
       "when": "29 Nov",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/markets-festivals/yosep-anggi-noen-tiket-satu-arah-sinerona-slate-1236960325/"
+      "url": "https://variety.com/2026/film/news/leonardo-dicaprio-cliff-booth-prosethetics-david-fincher-1236960440/"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "Review: Things Slow Down In Marvel’s ‘The Book Of Boba Fett’ #6",
+      "when": "29 Nov",
+      "source": "SW News Net",
+      "url": "https://www.starwarsnewsnet.com/2026/11/review-things-slow-down-in-marvels-the-book-of-boba-fett-6.html"
     },
     {
       "cat": "Trek/Wars",
@@ -142,13 +149,6 @@
     },
     {
       "cat": "Trek/Wars",
-      "title": "Bryce Dallas Howard, Alan Tudyk, Ming-Na Wen, and More Coming To ‘Star Wars’ Celebration 2027",
-      "when": "27 Nov",
-      "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/11/bryce-dallas-howard-alan-tudyk-ming-na-wen-and-more-coming-to-star-wars-celebration-2027.html"
-    },
-    {
-      "cat": "Trek/Wars",
       "title": "Watch Replay: November TrekMovie/SyFy Sistas Live Star Trek News Show",
       "when": "25 Nov",
       "source": "TrekMovie",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "9h ago",
+      "pushed": "8h ago",
       "lang": "HTML",
       "commit": ""
     },
