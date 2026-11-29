@@ -2,8 +2,8 @@
   "meta": {
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
-    "updated": "2026-11-28",
-    "fetched": "2026-11-28T22:42:56+00:00",
+    "updated": "2026-11-29",
+    "fetched": "2026-11-29T03:36:58+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
@@ -72,21 +72,42 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 89158.0,
-        "pct": -0.55
+        "price": 89026.0,
+        "pct": -1.08
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2470.32,
-        "pct": -0.65
+        "price": 2467.39,
+        "pct": -1.23
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "Danny Trejo Says Ben Shapiro’s Daily Wire Threatened to ‘Sue the Hell Out of Me’ When He Tried to Exit Pro-ICE Film ‘Pawn Shop’",
+      "title": "Indonesian Film Crews, Amar Bank Tackle Cash Flow Gaps at JAFF Market",
+      "when": "29 Nov",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/markets-festivals/indonesian-film-crews-amar-bank-cash-flow-gaps-jaff-market-1236960162/"
+    },
+    {
+      "cat": "Film/TV",
+      "title": "David Fincher Says ‘The Further Mis-Adventures of Cliff Booth’ Could Be His ‘Last Movie’: ‘I Don’t Have as Much Patience as I Once Had’",
+      "when": "29 Nov",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/news/david-fincher-further-mis-adventures-cliff-booth-last-movie-1236960146/"
+    },
+    {
+      "cat": "Film/TV",
+      "title": "Indonesia’s International Co-Production Fund Moves Toward Implementation as French Ambassador Charts Next Phase of Film Ties: ‘It’s Based on Trust and Reciprocal Knowledge’ (EXCLUSIVE)",
+      "when": "29 Nov",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/markets-festivals/indonesia-coproduction-fund-france-film-ties-1236960152/"
+    },
+    {
+      "cat": "Film/TV",
+      "title": "Danny Trejo Says He Tried to Exit Daily Wire’s Pro-ICE Film ‘Pawn Shop’ But Was Told They’d ‘Sue the Hell Out of Me’",
       "when": "28 Nov",
       "source": "Variety",
       "url": "https://variety.com/2026/film/news/danny-trejo-ben-shapiro-daily-wire-pawn-shop-1236960102/"
@@ -97,27 +118,6 @@
       "when": "28 Nov",
       "source": "TrekMovie",
       "url": "https://trekmovie.com/2026/11/28/alison-pill-and-todd-stashwick-swap-star-trek-picard-stories-and-memories-of-patrick-stewart/"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "Marrakech Awards: Cameroonian Drama ‘House of the Wind’ Takes the Festival’s Top Prize, Winning the Etoile d’Or",
-      "when": "28 Nov",
-      "source": "Variety",
-      "url": "https://variety.com/2026/film/global/marrakech-awards-house-of-the-wind-top-prize-1236959988/"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "Kelly Osbourne Reflects on Body-Shaming After Father Ozzy’s Death: ‘I’ve Never Been Treated So Cruelly in My Life’",
-      "when": "28 Nov",
-      "source": "Variety",
-      "url": "https://variety.com/2026/music/news/kelly-osbourne-weight-loss-ozzy-osbourne-death-1236960075/"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "Marrakech Film Festival’s Melita Toscan du Plantier on Defying Geopolitical Turmoil and Embracing a New Generation of Filmmakers and Audiences",
-      "when": "28 Nov",
-      "source": "Variety",
-      "url": "https://variety.com/2026/film/global/marrakech-film-festivals-melita-toscan-du-plantier-1236960048/"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "5h ago",
+      "pushed": "4h ago",
       "lang": "HTML",
       "commit": ""
     },
