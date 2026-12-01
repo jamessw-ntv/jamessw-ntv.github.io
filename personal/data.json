@@ -2,23 +2,23 @@
   "meta": {
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
-    "updated": "2026-11-30",
-    "fetched": "2026-11-30T15:05:55+00:00",
+    "updated": "2026-12-01",
+    "fetched": "2026-12-01T05:42:07+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 8,
-      "icon": "☀️",
-      "desc": "Clear",
-      "wind": 3
+      "temp": 24,
+      "icon": "☁️",
+      "desc": "Overcast",
+      "wind": 16
     },
     "days": [
       {
         "day": "Today",
         "min": 7,
-        "max": 24,
+        "max": 25,
         "icon": "☁️",
         "desc": "Overcast",
         "rain": 0
@@ -34,10 +34,10 @@
       {
         "day": "Thu",
         "min": 13,
-        "max": 28,
+        "max": 29,
         "icon": "🌦️",
         "desc": "Drizzle",
-        "rain": 0
+        "rain": 2
       }
     ]
   },
@@ -72,59 +72,73 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 89366.0,
-        "pct": -0.63
+        "price": 91021.0,
+        "pct": 0.58
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2479.7,
-        "pct": -0.34
+        "price": 2556.14,
+        "pct": 1.4
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "Apple Strikes Deals With News Outlets to Power Siri AI, Including CNN, Condé Nast and LA Times",
-      "when": "30 Nov",
+      "title": "Matt Johnson Criticizes Christopher Nolan Movies for Being ‘Cold and Dead’: ‘They All Have No Soul’",
+      "when": "1 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/digital/news/apple-siri-ai-news-outlets-deals-cnn-conde-nast-la-times-1236960843/"
+      "url": "https://variety.com/2026/film/news/matt-johnson-criticizes-christopher-nolan-movies-cold-dead-1236961675/"
     },
     {
       "cat": "Film/TV",
-      "title": "Five Takeaways From SICA Abidjan as Ivory Coast Ramps Up Investment in Film and TV",
-      "when": "30 Nov",
+      "title": "‘The MAD World of Harvey Kurtzman’ Review: The Master of Irreverence Who Created Mad Magazine, the Graphic Novel and Little Annie Fanny",
+      "when": "1 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/global/sica-abidjan-2026-five-takeaways-african-film-tv-1236960795/"
+      "url": "https://variety.com/2026/film/reviews/the-mad-world-of-harvey-kurtzman-review-1236960952/"
     },
     {
       "cat": "Film/TV",
-      "title": "‘The Summer I Turned Pretty: The Movie’ to Release in Theaters in Summer 2027",
-      "when": "30 Nov",
+      "title": "Bob Iger Book Revelations: His Marvel Movie Critiques, David Lynch’s ‘Twin Peaks’ Resentment and More",
+      "when": "1 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/the-summer-i-turned-pretty-the-movie-release-date-theaters-1236960794/"
+      "url": "https://variety.com/2026/tv/news/bob-iger-book-reveals-employee-relationship-david-lynch-marvel-1236961121/"
     },
     {
       "cat": "Film/TV",
-      "title": "As ‘Scrubs’ Hits 200 Episodes, Stars Zach Braff and Sarah Chalke Tease Surprise Cameos: ‘There’s Going to Be a Big One’",
-      "when": "30 Nov",
+      "title": "Jon Stewart Slams Jensen Huang’s Return to Nvidia: ‘Has the Fate of So Many Ever Rested on the Dicks of So Few?’",
+      "when": "1 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/scrubs-200th-episode-cameos-zach-braff-sarah-chalke-1236960680/"
+      "url": "https://variety.com/2026/tv/news/jon-stewart-jensen-huangs-nvidia-reinstatement-1236961641/"
     },
     {
       "cat": "Trek/Wars",
-      "title": "This Week, In a Galaxy Far, Far Away: ‘Starfighter’ Crumbs, A Thank You To Our Readers, and Trailer Anticipation",
-      "when": "29 Nov",
+      "title": "‘Star Wars: Starfighter’ Trailer Breakdown",
+      "when": "30 Nov",
       "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/11/this-week-in-a-galaxy-far-far-away-starfighter-crumbs-a-thank-you-to-our-readers-and-trailer-anticipation.html"
+      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-starfighter-trailer-breakdown.html"
     },
     {
       "cat": "Trek/Wars",
-      "title": "Review: Things Slow Down In Marvel’s ‘The Book Of Boba Fett’ #6",
-      "when": "29 Nov",
+      "title": "Review: ‘Star Trek: Zero Point’ #1 Teams Up Raffi And Tendi To Explore Light And Darkness",
+      "when": "30 Nov",
+      "source": "TrekMovie",
+      "url": "https://trekmovie.com/2026/11/30/review-star-trek-zero-point-1-teams-up-raffi-and-tendi-to-explore-light-and-darkness/"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "‘Star Wars: Starfighter’ New Details and Images Revealed by Vanity Fair",
+      "when": "30 Nov",
       "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/11/review-things-slow-down-in-marvels-the-book-of-boba-fett-6.html"
+      "url": "https://www.starwarsnewsnet.com/2026/11/star-wars-starfighter-new-details-and-images-revealed-by-vanity-fair.html"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "UPDATE — ‘Star Wars: Starfighter’ Teaser Trailer and Poster Land; Flynn Gray’s Character Name and Kade’s Nickname and Ship Revealed",
+      "when": "30 Nov",
+      "source": "SW News Net",
+      "url": "https://www.starwarsnewsnet.com/2026/11/star-wars-starfighter-teaser-trailer-and-poster-land.html"
     },
     {
       "cat": "Trek/Wars",
@@ -135,24 +149,10 @@
     },
     {
       "cat": "Trek/Wars",
-      "title": "Hardcase – ‘Star Wars’ Character Spotlight",
-      "when": "27 Nov",
-      "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/11/hardcase-star-wars-character-spotlight.html"
-    },
-    {
-      "cat": "Trek/Wars",
       "title": "‘Star Trek Voyager: Across The Unknown — Year of Hell’ DLC Heads To PC, Consoles in December",
       "when": "27 Nov",
       "source": "TrekMovie",
       "url": "https://trekmovie.com/2026/11/27/star-trek-voyager-across-the-unknown-year-of-hell-dlc-heads-to-pc-consoles-in-december/"
-    },
-    {
-      "cat": "Trek/Wars",
-      "title": "Watch Replay: November TrekMovie/SyFy Sistas Live Star Trek News Show",
-      "when": "25 Nov",
-      "source": "TrekMovie",
-      "url": "https://trekmovie.com/2026/11/25/watch-replay-november-trekmovie-syfy-sistas-live-star-trek-news-show/"
     },
     {
       "cat": "Games",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "11h ago",
+      "pushed": "14h ago",
       "lang": "HTML",
       "commit": ""
     },
