@@ -2,42 +2,42 @@
   "meta": {
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
-    "updated": "2026-12-01",
-    "fetched": "2026-12-01T05:42:07+00:00",
+    "updated": "2026-12-02",
+    "fetched": "2026-12-02T01:52:03+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 24,
-      "icon": "☁️",
-      "desc": "Overcast",
-      "wind": 16
+      "temp": 27,
+      "icon": "⛅",
+      "desc": "Partly cloudy",
+      "wind": 23
     },
     "days": [
       {
         "day": "Today",
-        "min": 7,
-        "max": 25,
-        "icon": "☁️",
-        "desc": "Overcast",
-        "rain": 0
-      },
-      {
-        "day": "Wed",
-        "min": 14,
+        "min": 15,
         "max": 30,
         "icon": "☁️",
         "desc": "Overcast",
-        "rain": 0
+        "rain": 2
       },
       {
         "day": "Thu",
         "min": 13,
-        "max": 29,
+        "max": 30,
+        "icon": "🌫️",
+        "desc": "Fog",
+        "rain": 0
+      },
+      {
+        "day": "Fri",
+        "min": 12,
+        "max": 21,
         "icon": "🌦️",
         "desc": "Drizzle",
-        "rain": 2
+        "rain": 6
       }
     ]
   },
@@ -72,45 +72,66 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 91021.0,
-        "pct": 0.58
+        "price": 90176.0,
+        "pct": 0.69
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2556.14,
-        "pct": 1.4
+        "price": 2508.57,
+        "pct": 0.24
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "Matt Johnson Criticizes Christopher Nolan Movies for Being ‘Cold and Dead’: ‘They All Have No Soul’",
-      "when": "1 Dec",
+      "title": "Werner Herzog Sets Six-City India Retrospective Tour, With ‘Nosferatu the Vampyre,’ ‘Aguirre’ 4K Restoration Premieres (EXCLUSIVE)",
+      "when": "2 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/matt-johnson-criticizes-christopher-nolan-movies-cold-dead-1236961675/"
+      "url": "https://variety.com/2026/film/news/werner-herzog-six-city-india-retrospective-tour-1236961700/"
     },
     {
       "cat": "Film/TV",
-      "title": "‘The MAD World of Harvey Kurtzman’ Review: The Master of Irreverence Who Created Mad Magazine, the Graphic Novel and Little Annie Fanny",
-      "when": "1 Dec",
+      "title": "‘Death Whisperer’ Star Nadech Kugimiya Plays a Lottery Con Man in Thai Heist Thriller ‘The Lotto Bunco’ (EXCLUSIVE)",
+      "when": "2 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/reviews/the-mad-world-of-harvey-kurtzman-review-1236960952/"
+      "url": "https://variety.com/2026/film/markets-festivals/death-whisperer-star-thai-heist-thriller-lotto-bunco-1236962826/"
     },
     {
       "cat": "Film/TV",
-      "title": "Bob Iger Book Revelations: His Marvel Movie Critiques, David Lynch’s ‘Twin Peaks’ Resentment and More",
-      "when": "1 Dec",
+      "title": "CJ ENM Sets Sights on Mainstream North America as It Expands FAST Channels and Tving Hubs Abroad (EXCLUSIVE)",
+      "when": "2 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/bob-iger-book-reveals-employee-relationship-david-lynch-marvel-1236961121/"
+      "url": "https://variety.com/2026/tv/markets-festivals/cj-enm-mainstream-north-america-fast-growth-tving-hubs-1236961719/"
     },
     {
       "cat": "Film/TV",
-      "title": "Jon Stewart Slams Jensen Huang’s Return to Nvidia: ‘Has the Fate of So Many Ever Rested on the Dicks of So Few?’",
-      "when": "1 Dec",
+      "title": "‘Phony’ Creator on the Finale’s Mind-Bending Twist, That Dead Body and How They Landed [SPOILER] to Play Sonny’s Dad",
+      "when": "2 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/jon-stewart-jensen-huangs-nvidia-reinstatement-1236961641/"
+      "url": "https://variety.com/2026/tv/news/phone-finale-parallel-universe-sonny-dead-body-1236961065/"
+    },
+    {
+      "cat": "Games",
+      "title": "FICS*MAS 2026 available now!",
+      "when": "1 Dec",
+      "source": "Satisfactory",
+      "url": "https://store.steampowered.com/news/app/526870/view/679642204775386018"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "‘Star Wars: Ahsoka’ Season 2 Inside Look Promises a Reflective Journey For Anakin’s Padawan",
+      "when": "1 Dec",
+      "source": "SW News Net",
+      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-ahsoka-season-2-inside-look-promises-a-reflective-journey-for-anakins-padawan.html"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "‘Star Wars Eclipse’ Studio Quantic Dream Has Laid Off Long-Time Staff Amidst Strikes",
+      "when": "1 Dec",
+      "source": "SW News Net",
+      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-eclipse-studio-quantic-dream-has-laid-off-long-time-staff-amidst-strikes.html"
     },
     {
       "cat": "Trek/Wars",
@@ -125,20 +146,6 @@
       "when": "30 Nov",
       "source": "TrekMovie",
       "url": "https://trekmovie.com/2026/11/30/review-star-trek-zero-point-1-teams-up-raffi-and-tendi-to-explore-light-and-darkness/"
-    },
-    {
-      "cat": "Trek/Wars",
-      "title": "‘Star Wars: Starfighter’ New Details and Images Revealed by Vanity Fair",
-      "when": "30 Nov",
-      "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/11/star-wars-starfighter-new-details-and-images-revealed-by-vanity-fair.html"
-    },
-    {
-      "cat": "Trek/Wars",
-      "title": "UPDATE — ‘Star Wars: Starfighter’ Teaser Trailer and Poster Land; Flynn Gray’s Character Name and Kade’s Nickname and Ship Revealed",
-      "when": "30 Nov",
-      "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/11/star-wars-starfighter-teaser-trailer-and-poster-land.html"
     },
     {
       "cat": "Trek/Wars",
@@ -160,20 +167,13 @@
       "when": "18 Nov",
       "source": "Satisfactory",
       "url": "https://store.steampowered.com/news/app/526870/view/679641571029680377"
-    },
-    {
-      "cat": "Games",
-      "title": "Satisfactory: The Board Game - Last 24 hours of the campaign!",
-      "when": "9 Nov",
-      "source": "Satisfactory",
-      "url": "https://store.steampowered.com/news/app/526870/view/679640570579124608"
     }
   ],
   "dev": [
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "14h ago",
+      "pushed": "20h ago",
       "lang": "HTML",
       "commit": ""
     },
