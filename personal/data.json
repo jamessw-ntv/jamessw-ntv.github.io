@@ -2,42 +2,42 @@
   "meta": {
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
-    "updated": "2026-12-02",
-    "fetched": "2026-12-02T01:52:03+00:00",
+    "updated": "2026-12-03",
+    "fetched": "2026-12-03T00:11:24+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
       "temp": 27,
-      "icon": "⛅",
-      "desc": "Partly cloudy",
-      "wind": 23
+      "icon": "☀️",
+      "desc": "Clear",
+      "wind": 16
     },
     "days": [
       {
         "day": "Today",
-        "min": 15,
-        "max": 30,
+        "min": 13,
+        "max": 29,
         "icon": "☁️",
         "desc": "Overcast",
-        "rain": 2
-      },
-      {
-        "day": "Thu",
-        "min": 13,
-        "max": 30,
-        "icon": "🌫️",
-        "desc": "Fog",
         "rain": 0
       },
       {
         "day": "Fri",
-        "min": 12,
-        "max": 21,
+        "min": 13,
+        "max": 20,
         "icon": "🌦️",
         "desc": "Drizzle",
         "rain": 6
+      },
+      {
+        "day": "Sat",
+        "min": 11,
+        "max": 22,
+        "icon": "☁️",
+        "desc": "Overcast",
+        "rain": 3
       }
     ]
   },
@@ -72,45 +72,66 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 90176.0,
-        "pct": 0.69
+        "price": 88908.0,
+        "pct": -1.32
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2508.57,
-        "pct": 0.24
+        "price": 2482.86,
+        "pct": -0.95
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "Werner Herzog Sets Six-City India Retrospective Tour, With ‘Nosferatu the Vampyre,’ ‘Aguirre’ 4K Restoration Premieres (EXCLUSIVE)",
-      "when": "2 Dec",
+      "title": "‘Chicken Shop Date’ Turned Down Joe Biden and Kamala Harris; Amelia Dimoldenberg ‘Didn’t Want to Be Part of an Election Campaign’",
+      "when": "3 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/werner-herzog-six-city-india-retrospective-tour-1236961700/"
+      "url": "https://variety.com/2026/tv/news/chicken-shop-date-turned-down-joe-biden-kamala-harris-1236963298/"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "‘Star Wars’ 50th Anniversary Coming to UK’s Science Museum",
+      "when": "2 Dec",
+      "source": "SW News Net",
+      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-50th-anniversary-coming-to-uks-science-museum.html"
     },
     {
       "cat": "Film/TV",
-      "title": "‘Death Whisperer’ Star Nadech Kugimiya Plays a Lottery Con Man in Thai Heist Thriller ‘The Lotto Bunco’ (EXCLUSIVE)",
+      "title": "How to Watch the Rockefeller Center Christmas Tree Lighting, With Performances from Cynthia Erivo, Kelly Clarkson and More",
       "when": "2 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/markets-festivals/death-whisperer-star-thai-heist-thriller-lotto-bunco-1236962826/"
+      "url": "https://variety.com/2026/tv/news/rockefeller-christmas-tree-lighting-2026-livestream-online-free-1236963684/"
     },
     {
       "cat": "Film/TV",
-      "title": "CJ ENM Sets Sights on Mainstream North America as It Expands FAST Channels and Tving Hubs Abroad (EXCLUSIVE)",
+      "title": "In the Dystopia of ‘Azul,’ a Boy and His Robot Dog Search for His Father in Cartel-Bloodied Mexico",
       "when": "2 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/markets-festivals/cj-enm-mainstream-north-america-fast-growth-tving-hubs-1236961719/"
+      "url": "https://variety.com/2026/film/features/azul-young-man-robot-dog-1236962832/"
     },
     {
       "cat": "Film/TV",
-      "title": "‘Phony’ Creator on the Finale’s Mind-Bending Twist, That Dead Body and How They Landed [SPOILER] to Play Sonny’s Dad",
+      "title": "Chi McBride, ‘Hawaii Five-0’ and ‘Boston Public’ Actor, Dies at 65",
       "when": "2 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/phone-finale-parallel-universe-sonny-dead-body-1236961065/"
+      "url": "https://variety.com/2026/tv/news/chi-mcbride-dead-hawaii-five-o-1236963635/"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "‘Ahsoka’ Season 2 Drops Another New Image",
+      "when": "2 Dec",
+      "source": "SW News Net",
+      "url": "https://www.starwarsnewsnet.com/2026/12/ahsoka-season-2-drops-another-new-image.html"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "‘Star Wars: Starfighter’ Teaser Becomes Fastest-Viewed Lucasfilm Trailer Ever",
+      "when": "2 Dec",
+      "source": "SW News Net",
+      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-starfighter-teaser-becomes-fastest-viewed-lucasfilm-trailer-ever.html"
     },
     {
       "cat": "Games",
@@ -118,27 +139,6 @@
       "when": "1 Dec",
       "source": "Satisfactory",
       "url": "https://store.steampowered.com/news/app/526870/view/679642204775386018"
-    },
-    {
-      "cat": "Trek/Wars",
-      "title": "‘Star Wars: Ahsoka’ Season 2 Inside Look Promises a Reflective Journey For Anakin’s Padawan",
-      "when": "1 Dec",
-      "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-ahsoka-season-2-inside-look-promises-a-reflective-journey-for-anakins-padawan.html"
-    },
-    {
-      "cat": "Trek/Wars",
-      "title": "‘Star Wars Eclipse’ Studio Quantic Dream Has Laid Off Long-Time Staff Amidst Strikes",
-      "when": "1 Dec",
-      "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-eclipse-studio-quantic-dream-has-laid-off-long-time-staff-amidst-strikes.html"
-    },
-    {
-      "cat": "Trek/Wars",
-      "title": "‘Star Wars: Starfighter’ Trailer Breakdown",
-      "when": "30 Nov",
-      "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-starfighter-trailer-breakdown.html"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "20h ago",
+      "pushed": "22h ago",
       "lang": "HTML",
       "commit": ""
     },
