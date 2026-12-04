@@ -3,21 +3,21 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-04",
-    "fetched": "2026-12-04T13:40:38+00:00",
+    "fetched": "2026-12-04T21:54:39+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 14,
-      "icon": "☁️",
-      "desc": "Overcast",
-      "wind": 5
+      "temp": 15,
+      "icon": "☀️",
+      "desc": "Clear",
+      "wind": 7
     },
     "days": [
       {
         "day": "Today",
-        "min": 11,
+        "min": 12,
         "max": 23,
         "icon": "☁️",
         "desc": "Overcast",
@@ -29,15 +29,15 @@
         "max": 32,
         "icon": "🌦️",
         "desc": "Drizzle",
-        "rain": 92
+        "rain": 82
       },
       {
         "day": "Mon",
-        "min": 9,
+        "min": 10,
         "max": 18,
         "icon": "🌦️",
         "desc": "Showers",
-        "rain": 98
+        "rain": 100
       }
     ]
   },
@@ -72,45 +72,59 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 79448.0,
-        "pct": 1.67
+        "price": 72980.0,
+        "pct": -9.84
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2411.27,
-        "pct": 4.34
+        "price": 2286.17,
+        "pct": -7.41
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "Court Dismisses GB News Challenge Over Ofcom’s $130,000 Fine",
+      "title": "YouTube Plans to Demonetize AI Music Across Platform, Introduce Tool to Detect Vocal Deepfakes",
       "when": "4 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/global/gb-news-ofcom-rishi-sunak-high-court-1236965625/"
+      "url": "https://variety.com/2026/music/news/youtube-demonetize-ai-music-1236966009/"
     },
     {
       "cat": "Film/TV",
-      "title": "‘Backrooms’ Director Kane Parsons Signs A24 Deal, Reportedly Worth $20 Million",
+      "title": "Courteney Cox to Play Serial Killer Dorothea Puente in Developing Netflix Series",
       "when": "4 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/global/backrooms-director-kane-parsons-signs-a24-deal-1236965563/"
+      "url": "https://variety.com/2026/tv/news/courteney-cox-dorothea-puente-netflix-show-1236966177/"
     },
     {
       "cat": "Film/TV",
-      "title": "‘The Tiger Who Came to Tea’ Returns to London’s West End in August",
+      "title": "Matt Damon Says He’s ‘Not Worried’ About AI ‘Replacing’ Actors or Directors: It ‘Will Be a Tool We Use’",
       "when": "4 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/theater/global/the-tiger-who-came-to-tea-london-west-end-1236965607/"
+      "url": "https://variety.com/2026/film/global/matt-damon-not-worried-ai-replacing-actors-slop-1236966116/"
     },
     {
       "cat": "Film/TV",
-      "title": "Celine Dion to Headline London’s BST Hyde Park Festival in July",
+      "title": "Paramount Sued by Ex-CBS News Manager Over Alleged Breach of Personal Data on 99,000 Employees",
       "when": "4 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/music/global/celine-dion-london-concerts-bst-hyde-park-festival-1236964675/"
+      "url": "https://variety.com/2026/tv/news/paramount-sued-data-breach-99000-employees-1236966088/"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "Michael Dorn On His Star Trek ‘Captain Worf’ Idea: Wrote A Movie Script, Wants It Ready For TNG’s 40th",
+      "when": "4 Dec",
+      "source": "TrekMovie",
+      "url": "https://trekmovie.com/2026/12/04/michael-dorn-on-his-star-trek-captain-worf-idea-wrote-a-movie-script-wants-it-ready-for-tngs-40th/"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "Ren – ‘Star Wars’ Character Spotlight",
+      "when": "4 Dec",
+      "source": "SW News Net",
+      "url": "https://www.starwarsnewsnet.com/2026/12/ren-star-wars-character-spotlight.html"
     },
     {
       "cat": "Trek/Wars",
@@ -122,16 +136,9 @@
     {
       "cat": "Trek/Wars",
       "title": "Lateef Crowder Shares He Is Training, Possibly Teases a ‘Star Wars’ Return",
-      "when": "3 Dec",
+      "when": "4 Dec",
       "source": "SW News Net",
       "url": "https://www.starwarsnewsnet.com/2026/12/lateef-crowder-shares-he-is-training-possibly-teases-a-star-wars-return.html"
-    },
-    {
-      "cat": "Trek/Wars",
-      "title": "Review – ‘The Fall of Kylo Ren’ #5 Is Essential Reading That Makes ‘The Rise of Skywalker’ Better",
-      "when": "3 Dec",
-      "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/12/review-the-fall-of-kylo-ren-5-is-essential-reading-that-makes-the-rise-of-skywalker-better.html"
     },
     {
       "cat": "Games",
@@ -155,13 +162,6 @@
       "url": "https://trekmovie.com/2026/11/28/alison-pill-and-todd-stashwick-swap-star-trek-picard-stories-and-memories-of-patrick-stewart/"
     },
     {
-      "cat": "Trek/Wars",
-      "title": "‘Star Trek Voyager: Across The Unknown — Year of Hell’ DLC Heads To PC, Consoles in December",
-      "when": "27 Nov",
-      "source": "TrekMovie",
-      "url": "https://trekmovie.com/2026/11/27/star-trek-voyager-across-the-unknown-year-of-hell-dlc-heads-to-pc-consoles-in-december/"
-    },
-    {
       "cat": "Games",
       "title": "Satisfactory Update v1.2.5.1",
       "when": "18 Nov",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "11h ago",
+      "pushed": "8h ago",
       "lang": "HTML",
       "commit": ""
     },
