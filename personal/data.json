@@ -3,28 +3,20 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-04",
-    "fetched": "2026-12-04T01:53:55+00:00",
+    "fetched": "2026-12-04T13:40:38+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 20,
+      "temp": 14,
       "icon": "☁️",
       "desc": "Overcast",
-      "wind": 16
+      "wind": 5
     },
     "days": [
       {
         "day": "Today",
-        "min": 13,
-        "max": 22,
-        "icon": "🌦️",
-        "desc": "Drizzle",
-        "rain": 2
-      },
-      {
-        "day": "Sat",
         "min": 11,
         "max": 23,
         "icon": "☁️",
@@ -33,11 +25,19 @@
       },
       {
         "day": "Sun",
-        "min": 11,
-        "max": 31,
+        "min": 12,
+        "max": 32,
+        "icon": "🌦️",
+        "desc": "Drizzle",
+        "rain": 92
+      },
+      {
+        "day": "Mon",
+        "min": 9,
+        "max": 18,
         "icon": "🌦️",
         "desc": "Showers",
-        "rain": 96
+        "rain": 98
       }
     ]
   },
@@ -72,38 +72,45 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 79272.0,
-        "pct": -11.63
+        "price": 79448.0,
+        "pct": 1.67
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2417.68,
-        "pct": -3.76
+        "price": 2411.27,
+        "pct": 4.34
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "‘Above the Below’ Review: Idris Elba Directs and Stars in a Budget but Better-Than-Expected Survival Thriller",
+      "title": "Court Dismisses GB News Challenge Over Ofcom’s $130,000 Fine",
       "when": "4 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/reviews/above-the-below-review-1236965234/"
+      "url": "https://variety.com/2026/tv/global/gb-news-ofcom-rishi-sunak-high-court-1236965625/"
     },
     {
       "cat": "Film/TV",
-      "title": "Crouching Tiger, Hidden Bankers: Southeast Asia’s Film Incentives Will Lure Lenders to the Region, Says Veteran Financier Bennett Pozil",
+      "title": "‘Backrooms’ Director Kane Parsons Signs A24 Deal, Reportedly Worth $20 Million",
       "when": "4 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/crouching-tiger-hidden-bankers-asean-incentives-lure-lenders-1236965225/"
+      "url": "https://variety.com/2026/film/global/backrooms-director-kane-parsons-signs-a24-deal-1236965563/"
     },
     {
       "cat": "Film/TV",
-      "title": "Skydance Australia New Zealand Streaming Chief Beverley McGarvey Tells Asian Academy Creative Awards Audiences Are ‘More in Control Than They Ever Have Been’",
+      "title": "‘The Tiger Who Came to Tea’ Returns to London’s West End in August",
       "when": "4 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/awards/skydance-anz-beverley-mcgarvey-keynote-aaca-1236965220/"
+      "url": "https://variety.com/2026/theater/global/the-tiger-who-came-to-tea-london-west-end-1236965607/"
+    },
+    {
+      "cat": "Film/TV",
+      "title": "Celine Dion to Headline London’s BST Hyde Park Festival in July",
+      "when": "4 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/music/global/celine-dion-london-concerts-bst-hyde-park-festival-1236964675/"
     },
     {
       "cat": "Trek/Wars",
@@ -111,13 +118,6 @@
       "when": "4 Dec",
       "source": "SW News Net",
       "url": "https://www.starwarsnewsnet.com/2026/12/jon-watts-star-wars-movie-screen-testing-actors-this-weekend-for-lead-roles.html"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "Miky Lee, Janet Yang and Dominic Ng Board Cannes Competition Short ‘The Dream Is a Snail’ as Executive Producers (EXCLUSIVE)",
-      "when": "3 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/film/news/miky-lee-janet-yang-cannes-short-dream-is-a-snail-1236965150/"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "1d ago",
+      "pushed": "11h ago",
       "lang": "HTML",
       "commit": ""
     },
