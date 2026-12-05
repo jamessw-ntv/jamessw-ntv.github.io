@@ -3,41 +3,41 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-05",
-    "fetched": "2026-12-05T03:29:24+00:00",
+    "fetched": "2026-12-05T13:09:10+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 22,
+      "temp": 14,
       "icon": "☀️",
       "desc": "Clear",
-      "wind": 11
+      "wind": 8
     },
     "days": [
       {
         "day": "Today",
         "min": 12,
-        "max": 22,
-        "icon": "☁️",
-        "desc": "Overcast",
-        "rain": 2
-      },
-      {
-        "day": "Sun",
-        "min": 12,
         "max": 32,
-        "icon": "🌦️",
-        "desc": "Drizzle",
-        "rain": 67
+        "icon": "🌧️",
+        "desc": "Rain",
+        "rain": 82
       },
       {
         "day": "Mon",
-        "min": 9,
-        "max": 17,
+        "min": 10,
+        "max": 18,
         "icon": "🌦️",
         "desc": "Showers",
         "rain": 100
+      },
+      {
+        "day": "Tue",
+        "min": 8,
+        "max": 17,
+        "icon": "☁️",
+        "desc": "Overcast",
+        "rain": 6
       }
     ]
   },
@@ -72,38 +72,45 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 67409.0,
-        "pct": -14.79
+        "price": 62978.0,
+        "pct": -20.21
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2115.13,
-        "pct": -12.23
+        "price": 1928.41,
+        "pct": -19.6
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "Billie Holiday Gets Trump Pardon for 1940s Drug Case",
+      "title": "France’s Lumière Festival, Led by Thierry Frémaux, Announces 2027 Edition in Buenos Aires",
       "when": "5 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/music/news/billie-holiday-trump-pardon-drug-case-1236966361/"
+      "url": "https://variety.com/2026/film/global/lumiere-festival-thierry-fremaux-2027-edition-buenos-aires-1236966525/"
     },
     {
       "cat": "Film/TV",
-      "title": "Phoebe Bridgers on Her ‘Primetime’ Acting Debut, and Rocking Her Original Theme Song ‘On Video’ on Tour: ‘Seeing Boyfriends or Fathers Who Got Dragged Along Headbang Is a Blast’",
+      "title": "UFC Fight Night: Adesanya vs. Kopylov Livestream, Here’s Where to Watch MMA Online for Free",
       "when": "5 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/music/news/phoebe-bridgers-primetime-song-on-video-film-acting-debut-1236966342/"
+      "url": "https://variety.com/2026/shopping/news/watch-ufc-fight-night-adesanya-vs-kopylov-mma-live-online-1236964588/"
     },
     {
       "cat": "Film/TV",
-      "title": "Sanfic Standout ‘Hot Springs’ Boarded by Amore Cine, Behind Berlin Winner ‘The Message’ (EXCLUSIVE)",
+      "title": "Interactive Animated Feature ‘Replica’ Unveils First Trailer (EXCLUSIVE)",
       "when": "5 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/global/sanfic-standout-hot-springs-gema-films-amore-cine-1236966371/"
+      "url": "https://variety.com/2026/digital/news/interactive-animated-feature-replica-first-trailer-1236966484/"
+    },
+    {
+      "cat": "Film/TV",
+      "title": "Ranveer Singh’s ‘Dhurandhar’ Duology Returns to Cinemas for Marathon Re-Release",
+      "when": "5 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/news/ranveer-singh-dhurandhar-duology-marathon-rerelease-1236966492/"
     },
     {
       "cat": "Trek/Wars",
@@ -111,13 +118,6 @@
       "when": "4 Dec",
       "source": "SW News Net",
       "url": "https://www.starwarsnewsnet.com/2026/12/shawn-levy-says-starfighter-will-give-star-wars-something-new-ryan-gosling-was-on-board-from-the-beginning.html"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "‘Toy Story 5’ Director Andrew Stanton on Returning to the Franchise, Exploring Jessie’s Arc, and Landing Taylor Swift",
-      "when": "4 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/artisans/news/toy-story-5-andrew-stanton-jessie-arc-taylor-swift-1236966281/"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "5h ago",
+      "pushed": "9h ago",
       "lang": "HTML",
       "commit": ""
     },
