@@ -3,30 +3,30 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-05",
-    "fetched": "2026-12-05T13:09:10+00:00",
+    "fetched": "2026-12-05T21:49:21+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 14,
+      "temp": 19,
       "icon": "☀️",
       "desc": "Clear",
-      "wind": 8
+      "wind": 4
     },
     "days": [
       {
         "day": "Today",
-        "min": 12,
+        "min": 11,
         "max": 32,
-        "icon": "🌧️",
-        "desc": "Rain",
-        "rain": 82
+        "icon": "🌦️",
+        "desc": "Showers",
+        "rain": 90
       },
       {
         "day": "Mon",
-        "min": 10,
-        "max": 18,
+        "min": 9,
+        "max": 17,
         "icon": "🌦️",
         "desc": "Showers",
         "rain": 100
@@ -34,7 +34,7 @@
       {
         "day": "Tue",
         "min": 8,
-        "max": 17,
+        "max": 18,
         "icon": "☁️",
         "desc": "Overcast",
         "rain": 6
@@ -72,45 +72,59 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 62978.0,
-        "pct": -20.21
+        "price": 66458.0,
+        "pct": -8.84
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 1928.41,
-        "pct": -19.6
+        "price": 2035.16,
+        "pct": -11.07
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "France’s Lumière Festival, Led by Thierry Frémaux, Announces 2027 Edition in Buenos Aires",
+      "title": "Sebastian Stan Calls ‘Batman 2’ the ‘Hardest Job’ of His Career: It’s Something ‘I’ve Never Done Before’",
       "when": "5 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/global/lumiere-festival-thierry-fremaux-2027-edition-buenos-aires-1236966525/"
+      "url": "https://variety.com/2026/film/news/sebastian-stan-batman-2-the-hardest-job-1236966713/"
     },
     {
       "cat": "Film/TV",
-      "title": "UFC Fight Night: Adesanya vs. Kopylov Livestream, Here’s Where to Watch MMA Online for Free",
+      "title": "Ventana Sur Takeaways From Netflix Hits to Buzz Titles and Threat of Sales Sector Shakeout",
       "when": "5 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/shopping/news/watch-ufc-fight-night-adesanya-vs-kopylov-mma-live-online-1236964588/"
+      "url": "https://variety.com/2026/film/global/ventana-sur-2026-takeaways-highlights-1236966703/"
     },
     {
       "cat": "Film/TV",
-      "title": "Interactive Animated Feature ‘Replica’ Unveils First Trailer (EXCLUSIVE)",
+      "title": "Justin Bieber Honors Andrew Watt During Surprise Appearance at Variety’s Hitmakers 2026: ‘I Wanted to Do Something From the Heart’",
       "when": "5 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/digital/news/interactive-animated-feature-replica-first-trailer-1236966484/"
+      "url": "https://variety.com/2026/music/news/justin-bieber-surprise-variety-hitmakers-2026-andrew-watt-1236965998/"
     },
     {
       "cat": "Film/TV",
-      "title": "Ranveer Singh’s ‘Dhurandhar’ Duology Returns to Cinemas for Marathon Re-Release",
+      "title": "David Benavidez vs. Michal Cieslak: Here’s How to Watch the Cruiserweight Unification Title Boxing Match Live Online",
       "when": "5 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/ranveer-singh-dhurandhar-duology-marathon-rerelease-1236966492/"
+      "url": "https://variety.com/2026/shopping/news/how-to-watch-benavidez-vs-cieslak-ppv-boxing-live-online-1236963296/"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "Review: ‘Echoes In Eternity’ Is A History-Spanning Metaphysical Trip Worthy Of Star Trek’s 60th",
+      "when": "5 Dec",
+      "source": "TrekMovie",
+      "url": "https://trekmovie.com/2026/12/05/review-echoes-in-eternity-is-a-history-spanning-metaphysical-trip-worthy-of-star-treks-60th/"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "‘Star Wars: Path of the Lightsaber’ Volumes 2 and 3 Arriving in Fall 2027 and Fall 2028",
+      "when": "5 Dec",
+      "source": "SW News Net",
+      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-path-of-the-lightsaber-volumes-2-and-3-arriving-in-fall-2027-and-fall-2028.html"
     },
     {
       "cat": "Trek/Wars",
@@ -134,13 +148,6 @@
       "url": "https://www.starwarsnewsnet.com/2026/12/ren-star-wars-character-spotlight.html"
     },
     {
-      "cat": "Trek/Wars",
-      "title": "Jon Watts’ ‘Star Wars’ Movie Screen Testing Actors This Weekend for Lead Roles",
-      "when": "4 Dec",
-      "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/12/jon-watts-star-wars-movie-screen-testing-actors-this-weekend-for-lead-roles.html"
-    },
-    {
       "cat": "Games",
       "title": "FICS*MAS 2026 available now!",
       "when": "1 Dec",
@@ -155,13 +162,6 @@
       "url": "https://trekmovie.com/2026/11/30/review-star-trek-zero-point-1-teams-up-raffi-and-tendi-to-explore-light-and-darkness/"
     },
     {
-      "cat": "Trek/Wars",
-      "title": "Alison Pill And Todd Stashwick Swap ‘Star Trek: Picard’ Stories And Memories Of Patrick Stewart",
-      "when": "28 Nov",
-      "source": "TrekMovie",
-      "url": "https://trekmovie.com/2026/11/28/alison-pill-and-todd-stashwick-swap-star-trek-picard-stories-and-memories-of-patrick-stewart/"
-    },
-    {
       "cat": "Games",
       "title": "Satisfactory Update v1.2.5.1",
       "when": "18 Nov",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "9h ago",
+      "pushed": "8h ago",
       "lang": "HTML",
       "commit": ""
     },
