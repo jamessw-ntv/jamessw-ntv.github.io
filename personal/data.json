@@ -3,16 +3,16 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-06",
-    "fetched": "2026-12-06T03:06:20+00:00",
+    "fetched": "2026-12-06T11:43:12+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 31,
-      "icon": "⛅",
-      "desc": "Partly cloudy",
-      "wind": 16
+      "temp": 18,
+      "icon": "🌦️",
+      "desc": "Drizzle",
+      "wind": 5
     },
     "days": [
       {
@@ -21,7 +21,7 @@
         "max": 32,
         "icon": "🌦️",
         "desc": "Showers",
-        "rain": 96
+        "rain": 92
       },
       {
         "day": "Mon",
@@ -37,7 +37,7 @@
         "max": 17,
         "icon": "☁️",
         "desc": "Overcast",
-        "rain": 2
+        "rain": 4
       }
     ]
   },
@@ -72,45 +72,45 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 66311.0,
-        "pct": -0.82
+        "price": 68460.0,
+        "pct": 2.33
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2082.91,
-        "pct": -1.29
+        "price": 2135.59,
+        "pct": 0.07
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "Hitmakers Photo Gallery: Raye, Olivia Rodrigo, Rosalía, Cardi B, Sienna Spiro, Katseye, Justin Bieber, Hilary Duff and Other Stars Celebrate 2026’s Best",
+      "title": "‘A Girl Unknown’ Wins Golden Hanoman at Jogja-Netpac Asian Film Festival, ‘Jani Be Good’ Takes Indonesian Screen Awards Best Film",
       "when": "6 Dec",
       "source": "Variety",
-      "url": "https://variety.com/gallery/hitmakers-variety-photo-gallery-raye-olivia-rodrigo/"
+      "url": "https://variety.com/2026/film/festivals/girl-unknown-top-prize-jogja-netpac-asian-film-festival-1236967012/"
     },
     {
       "cat": "Film/TV",
-      "title": "Katseye Accepts Variety’s Hitmakers Group of the Year Award: ‘We Hope People See Themselves in Us’",
+      "title": "‘SNL’: Jensen Huang Got His Job Back After ‘The First Company-Mandated No Nut November,’ Colin Jost Says in Weekend Update",
       "when": "6 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/music/news/katseye-accepts-variety-hitmakers-group-of-the-year-1236966003/"
+      "url": "https://variety.com/2026/tv/news/snl-weekend-update-jensen-huang-porn-search-wife-1236967001/"
     },
     {
       "cat": "Film/TV",
-      "title": "Cardi B Confirms a Third Album and Tour, Says She Has No Plans to Act: ‘I Just Don’t Like Doing It’",
+      "title": "Amanda Seyfried Gets Pregnant by a Horse in ‘Mean Girls’-Esque ‘SNL’ Sketch: ‘It’s Legal for Girls to Marry Horses and No One Thinks It’s Weird!’",
       "when": "6 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/music/news/cardi-b-confirms-third-album-tour-no-plans-to-act-hitmakers-1236966782/"
+      "url": "https://variety.com/2026/tv/news/amanda-seyfried-snl-mean-girls-sketch-pregnant-by-horse-1236967000/"
     },
     {
       "cat": "Film/TV",
-      "title": "Amanda Seyfried Says She Turned Down Hosting ‘SNL’ ‘Quite a Bit of Times’ Because Live Television Is ‘One of My Biggest Fears’",
+      "title": "Amanda Seyfried Quotes Regina George From ‘Mean Girls’ in Elizabeth Holmes’ Voice and Jokes About Her ‘Mamma Mia 3’ Contract",
       "when": "6 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/amanda-seyfried-turned-down-hosting-snl-biggest-fears-1236966768/"
+      "url": "https://variety.com/2026/tv/news/snl-amanda-seyfried-mean-girls-elizabeth-holmes-mamma-mia-1236966990/"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "5h ago",
+      "pushed": "8h ago",
       "lang": "HTML",
       "commit": ""
     },
