@@ -2,17 +2,17 @@
   "meta": {
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
-    "updated": "2026-12-06",
-    "fetched": "2026-12-06T20:13:13+00:00",
+    "updated": "2026-12-07",
+    "fetched": "2026-12-07T02:23:08+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 11,
-      "icon": "☀️",
-      "desc": "Clear",
-      "wind": 16
+      "temp": 15,
+      "icon": "☁️",
+      "desc": "Overcast",
+      "wind": 22
     },
     "days": [
       {
@@ -29,15 +29,15 @@
         "max": 18,
         "icon": "☁️",
         "desc": "Overcast",
-        "rain": 0
+        "rain": 4
       },
       {
         "day": "Wed",
-        "min": 8,
+        "min": 9,
         "max": 18,
         "icon": "🌦️",
         "desc": "Drizzle",
-        "rain": 33
+        "rain": 38
       }
     ]
   },
@@ -72,45 +72,45 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 71038.0,
-        "pct": 7.8
+        "price": 71531.0,
+        "pct": 7.97
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2206.19,
-        "pct": 10.34
+        "price": 2219.65,
+        "pct": 7.4
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "David Corenswet Addresses His Future as Superman After James Gunn’s DC Exit: I’ll ‘Accept the Call’ If They Decide I’m ‘Who Should Be Doing It’",
-      "when": "6 Dec",
+      "title": "Oscar Predictions: First Wave of Critics and Precursors Point to an Unpredictable Season Ahead",
+      "when": "7 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/david-corenswet-superman-james-gunns-dc-exit-1236967126/"
+      "url": "https://variety.com/lists/2027-oscars-predictions/"
     },
     {
       "cat": "Film/TV",
-      "title": "Antarctica Romance ‘Shiver,’ Starring Olivia De Jonge and Xavier Samuel, Gets First Looks From Netflix",
-      "when": "6 Dec",
+      "title": "Taylor Swift Shares Her Takeaway From ‘Toy Story 5′ in Filmmakers’ Panel: ‘You Can Matter to Someone for Just a Time in Their Life, and That Can Be What It Needed to Be’",
+      "when": "7 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/antarctica-romance-shiver-first-look-netflix-1236966479/"
+      "url": "https://variety.com/2026/music/news/taylor-swift-panel-fyc-toy-story-song-1236967294/"
     },
     {
       "cat": "Film/TV",
-      "title": "‘90210’ Star Jennie Garth Says She Still Has a ‘Very Hard Time Accepting’ Luke Perry’s Death",
-      "when": "6 Dec",
+      "title": "Marlyne Barrett Remembered as a ‘Truly Gifted Actor’ By ‘Chicago Med’ Co-Stars and More: ‘What a Gift It Is to Have Met You’",
+      "when": "7 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/90210-jennie-garth-luke-perry-death-1236967109/"
+      "url": "https://variety.com/2026/tv/news/marlyne-barrett-one-chicago-tributes-1236967285/"
     },
     {
       "cat": "Film/TV",
-      "title": "‘Sense and Sensibility’ Costume Designer Grace Snell ‘Had to Get Really Personal’ for Her First Foray Into Period Work",
+      "title": "Kevin Godley, 10cc Founding Drummer Behind Hits Like ‘I’m Not In Love,’ Dies at 81",
       "when": "6 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/awards/news/sense-and-sensibility-costume-designer-first-period-drama-1236965282/"
+      "url": "https://variety.com/2026/music/people-news/kevin-godley-dead-10cc-drummer-1236967247/"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "8h ago",
+      "pushed": "6h ago",
       "lang": "HTML",
       "commit": ""
     },
