@@ -2,31 +2,23 @@
   "meta": {
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
-    "updated": "2026-12-07",
-    "fetched": "2026-12-07T12:58:29+00:00",
+    "updated": "2026-12-08",
+    "fetched": "2026-12-08T02:52:28+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 10,
-      "icon": "☀️",
-      "desc": "Clear",
-      "wind": 6
+      "temp": 17,
+      "icon": "⛅",
+      "desc": "Partly cloudy",
+      "wind": 11
     },
     "days": [
       {
         "day": "Today",
-        "min": 10,
+        "min": 7,
         "max": 17,
-        "icon": "🌦️",
-        "desc": "Showers",
-        "rain": 100
-      },
-      {
-        "day": "Tue",
-        "min": 8,
-        "max": 18,
         "icon": "☁️",
         "desc": "Overcast",
         "rain": 0
@@ -34,10 +26,18 @@
       {
         "day": "Wed",
         "min": 8,
-        "max": 17,
+        "max": 16,
         "icon": "🌦️",
         "desc": "Drizzle",
-        "rain": 49
+        "rain": 37
+      },
+      {
+        "day": "Thu",
+        "min": 11,
+        "max": 20,
+        "icon": "🌦️",
+        "desc": "Drizzle",
+        "rain": 77
       }
     ]
   },
@@ -72,45 +72,66 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 71064.0,
-        "pct": 0.24
+        "price": 71558.0,
+        "pct": 0.02
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2216.09,
-        "pct": 1.53
+        "price": 2184.3,
+        "pct": -1.75
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "YouTube Overtakes Free-to-Air Broadcasters Across Europe’s Five Biggest Markets, New Study Says",
-      "when": "7 Dec",
+      "title": "Adam McKay Says His Jeffrey Epstein TV Series Was Rejected By ‘Every Single’ Studio, Streamer and Network: ‘There Is a Minefield of Subjects In Hollywood You Have to Avoid’",
+      "when": "8 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/global/youtube-overtakes-free-air-broadcasters-europe-top-markets-1236967526/"
+      "url": "https://variety.com/2026/tv/news/adam-mckay-jeffrey-epstein-series-rejected-every-studio-1236968421/"
     },
     {
       "cat": "Film/TV",
-      "title": "Elijah Wood Says Andy Serkis’ ‘Lord of the Rings’ Movie Is a ‘Deeper Dive Into Gollum’s Psyche’",
-      "when": "7 Dec",
+      "title": "Sinclair Promotes Adam Ware to Executive VP of Programming and Content Strategy",
+      "when": "8 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/global/elijah-wood-next-lord-of-the-rings-movie-gollum-psyche-1236967520/"
+      "url": "https://variety.com/2026/tv/news/adam-ware-sinclair-promote-executive-vp-content-stategy-1236968355/"
     },
     {
       "cat": "Film/TV",
-      "title": "Taika Waititi, Kal Penn Sign On as Executive Producers of Pranav Bhasin’s Oscar-Qualified Indian Short ‘We Were Here’ (EXCLUSIVE)",
-      "when": "7 Dec",
+      "title": "‘SNL U.K.’ and ‘FIFA World Cup’ Among Royal Television Society Craft and Design Award Winners",
+      "when": "8 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/taika-waititi-kal-penn-oscar-qualified-short-we-were-here-1236967475/"
+      "url": "https://variety.com/2026/artisans/news/royal-television-society-craft-and-design-award-winners-1236968358/"
     },
     {
       "cat": "Film/TV",
-      "title": "‘NAZA’ Directors on Backlash, Including Calls to Revoke Their Israeli Citizenship, and Releasing Their Hot-Button Doc for Free Online",
-      "when": "7 Dec",
+      "title": "‘Culinary Class Wars’ Season 3 Swaps Solo Chefs for Restaurant Teams, Sets January Premiere on Netflix",
+      "when": "8 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/global/naza-directors-backlash-releasing-doc-free-online-1236964027/"
+      "url": "https://variety.com/2026/tv/news/culinary-class-wars-season-3-team-based-january-premiere-1236967509/"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "‘Star Wars: Galactic Racer’ Major Update Now Available, Announcement Video Released",
+      "when": "7 Dec",
+      "source": "SW News Net",
+      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-galactic-racer-major-update-now-available-announcement-video-released.html"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "Last Week, In a Galaxy Far, Far Away: ‘Starfighter’ Trailer, New ‘Star Wars’ Movie Auditions, and New ‘Ahsoka’ Images",
+      "when": "7 Dec",
+      "source": "SW News Net",
+      "url": "https://www.starwarsnewsnet.com/2026/12/starfighter-trailer-new-star-wars-movie-auditions-and-new-ahsoka-images.html"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "Anson Mount On His Long ‘Star Trek: Strange New Worlds’ Journey And Memories Of Patrick Stewart",
+      "when": "7 Dec",
+      "source": "TrekMovie",
+      "url": "https://trekmovie.com/2026/12/07/anson-mount-on-his-long-star-trek-strange-new-worlds-journey-and-memories-of-patrick-stewart/"
     },
     {
       "cat": "Trek/Wars",
@@ -128,24 +149,10 @@
     },
     {
       "cat": "Trek/Wars",
-      "title": "Shawn Levy Says ‘Starfighter’ Will Give ‘Star Wars’ Something New, Ryan Gosling Was on Board From the Beginning",
-      "when": "4 Dec",
-      "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/12/shawn-levy-says-starfighter-will-give-star-wars-something-new-ryan-gosling-was-on-board-from-the-beginning.html"
-    },
-    {
-      "cat": "Trek/Wars",
       "title": "Michael Dorn On His Star Trek ‘Captain Worf’ Idea: Wrote A Movie Script, Wants It Ready For TNG’s 40th",
       "when": "4 Dec",
       "source": "TrekMovie",
       "url": "https://trekmovie.com/2026/12/04/michael-dorn-on-his-star-trek-captain-worf-idea-wrote-a-movie-script-wants-it-ready-for-tngs-40th/"
-    },
-    {
-      "cat": "Trek/Wars",
-      "title": "Ren – ‘Star Wars’ Character Spotlight",
-      "when": "4 Dec",
-      "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/12/ren-star-wars-character-spotlight.html"
     },
     {
       "cat": "Games",
@@ -153,13 +160,6 @@
       "when": "1 Dec",
       "source": "Satisfactory",
       "url": "https://store.steampowered.com/news/app/526870/view/679642204775386018"
-    },
-    {
-      "cat": "Trek/Wars",
-      "title": "Review: ‘Star Trek: Zero Point’ #1 Teams Up Raffi And Tendi To Explore Light And Darkness",
-      "when": "30 Nov",
-      "source": "TrekMovie",
-      "url": "https://trekmovie.com/2026/11/30/review-star-trek-zero-point-1-teams-up-raffi-and-tendi-to-explore-light-and-darkness/"
     },
     {
       "cat": "Games",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "10h ago",
+      "pushed": "13h ago",
       "lang": "HTML",
       "commit": ""
     },
