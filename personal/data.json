@@ -3,16 +3,16 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-09",
-    "fetched": "2026-12-09T00:38:40+00:00",
+    "fetched": "2026-12-09T12:31:11+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 15,
-      "icon": "☁️",
-      "desc": "Overcast",
-      "wind": 18
+      "temp": 12,
+      "icon": "⛅",
+      "desc": "Partly cloudy",
+      "wind": 13
     },
     "days": [
       {
@@ -21,23 +21,23 @@
         "max": 18,
         "icon": "🌦️",
         "desc": "Drizzle",
-        "rain": 53
+        "rain": 63
       },
       {
         "day": "Thu",
-        "min": 11,
+        "min": 12,
         "max": 21,
         "icon": "🌦️",
         "desc": "Drizzle",
-        "rain": 53
+        "rain": 51
       },
       {
         "day": "Fri",
-        "min": 12,
+        "min": 13,
         "max": 23,
         "icon": "☁️",
         "desc": "Overcast",
-        "rain": 2
+        "rain": 0
       }
     ]
   },
@@ -72,45 +72,45 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 72079.0,
-        "pct": 0.6
+        "price": 74079.0,
+        "pct": 1.78
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2177.7,
-        "pct": -0.57
+        "price": 2200.43,
+        "pct": -0.65
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "Maggie Gyllenhaal Speaks Out on ‘The Bride’ Flop and the Director Who Texted Her After It Became a ‘Spectacular Financial Failure’ to Say: ‘You’re a Motherf—ing Director’",
+      "title": "Dubai Launches 40% Film and TV Rebate Amid Push to Boost Role as an Entertainment Industry Hub",
       "when": "9 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/maggie-gyllenhaal-the-bride-flop-1236969509/"
+      "url": "https://variety.com/2026/film/global/dubai-film-tv-rebate-1236969823/"
     },
     {
       "cat": "Film/TV",
-      "title": "Oscar Predictions: Adapted Screenplay — What Does Christopher Nolan’s Golden Globe Snub Really Mean?",
+      "title": "The Best ‘Emily in Paris’ Looks Are Recreated in This Gingham-Filled Target Collection From Costume Designer Marylin Fitoussi",
       "when": "9 Dec",
       "source": "Variety",
-      "url": "https://variety.com/feature/2027-oscars-best-adapted-screenplay-predictions-1236834275/"
+      "url": "https://variety.com/2026/shopping/news/emily-in-paris-target-collection-shop-online-1236969246/"
     },
     {
       "cat": "Film/TV",
-      "title": "Four Years In, T-Mobile’s Las Vegas GP Presence Is More Unmissable — and Invisible — Than Ever",
+      "title": "Spotify Lays Off 400 Employees, Cutting 5% of Workforce",
       "when": "9 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/shopping/news/t-mobile-formula-1-las-vegas-grand-prix-2026-5g-partner-1236968407/"
+      "url": "https://variety.com/2026/music/news/spotify-layoffs-400-employees-1236969849/"
     },
     {
       "cat": "Film/TV",
-      "title": "‘You Can See Everything’ Cinematographer on Capturing That Tense Dinner Scene and Elizabeth Holmes’ and Amanda Seyfried’s Phone Call",
+      "title": "Judi Dench, Emerald Fennell, Jordan Firstman and More Honored at New London Awards as Host Charles Finch Urges People to ‘Take to the Streets’ in Fight Against AI",
       "when": "9 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/artisans/news/you-can-see-everything-dinner-elizabeth-holmes-1236969371/"
+      "url": "https://variety.com/2026/film/global/judi-dench-emerald-fennell-jordan-firstman-london-awards-1236968826/"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "10h ago",
+      "pushed": "11h ago",
       "lang": "HTML",
       "commit": ""
     },
