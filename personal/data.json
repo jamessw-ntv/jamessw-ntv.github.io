@@ -2,42 +2,42 @@
   "meta": {
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
-    "updated": "2026-12-09",
-    "fetched": "2026-12-09T12:31:11+00:00",
+    "updated": "2026-12-10",
+    "fetched": "2026-12-10T04:00:07+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 12,
+      "temp": 19,
       "icon": "⛅",
       "desc": "Partly cloudy",
-      "wind": 13
+      "wind": 14
     },
     "days": [
       {
         "day": "Today",
-        "min": 9,
-        "max": 18,
+        "min": 11,
+        "max": 20,
         "icon": "🌦️",
         "desc": "Drizzle",
-        "rain": 63
-      },
-      {
-        "day": "Thu",
-        "min": 12,
-        "max": 21,
-        "icon": "🌦️",
-        "desc": "Drizzle",
-        "rain": 51
+        "rain": 47
       },
       {
         "day": "Fri",
         "min": 13,
-        "max": 23,
+        "max": 22,
         "icon": "☁️",
         "desc": "Overcast",
-        "rain": 0
+        "rain": 8
+      },
+      {
+        "day": "Sat",
+        "min": 12,
+        "max": 34,
+        "icon": "☁️",
+        "desc": "Overcast",
+        "rain": 2
       }
     ]
   },
@@ -72,45 +72,59 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 74079.0,
-        "pct": 1.78
+        "price": 74157.0,
+        "pct": 3.16
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2200.43,
-        "pct": -0.65
+        "price": 2246.99,
+        "pct": 4.24
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "Dubai Launches 40% Film and TV Rebate Amid Push to Boost Role as an Entertainment Industry Hub",
-      "when": "9 Dec",
+      "title": "Nathan Fielder and Jennifer Lawrence Have a Wild Conversation About the Crucifixion of Jesus and Elizabeth Holmes: ‘Do You Feel Like You Have the Devil in You?’",
+      "when": "10 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/global/dubai-film-tv-rebate-1236969823/"
+      "url": "https://variety.com/2026/film/news/nathan-fielder-jennifer-lawrence-wild-conversation-elizabeth-holmes-jesus-christ-1236970988/"
     },
     {
       "cat": "Film/TV",
-      "title": "The Best ‘Emily in Paris’ Looks Are Recreated in This Gingham-Filled Target Collection From Costume Designer Marylin Fitoussi",
-      "when": "9 Dec",
+      "title": "TPEC Changes Name, Extends Membership Beyond TV Publicity",
+      "when": "10 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/shopping/news/emily-in-paris-target-collection-shop-online-1236969246/"
+      "url": "https://variety.com/2026/tv/news/tpec-changes-name-extends-membership-awards-1236970968/"
     },
     {
       "cat": "Film/TV",
-      "title": "Spotify Lays Off 400 Employees, Cutting 5% of Workforce",
-      "when": "9 Dec",
+      "title": "Robert Downey Jr. Would ‘Rip’ Up ‘Iron Man’ Script Pages and Shout ‘This Is S—,’ Recalls Gwyneth Paltrow: We ‘Did a Lot of Improvising’",
+      "when": "10 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/music/news/spotify-layoffs-400-employees-1236969849/"
+      "url": "https://variety.com/2026/film/news/robert-downey-jr-iron-man-script-yell-gwyneth-paltrow-1236970977/"
     },
     {
       "cat": "Film/TV",
-      "title": "Judi Dench, Emerald Fennell, Jordan Firstman and More Honored at New London Awards as Host Charles Finch Urges People to ‘Take to the Streets’ in Fight Against AI",
-      "when": "9 Dec",
+      "title": "‘Chicago Med’ Pays Tribute to Marlyne Barrett in First Episode Following Her Death",
+      "when": "10 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/global/judi-dench-emerald-fennell-jordan-firstman-london-awards-1236968826/"
+      "url": "https://variety.com/2026/tv/news/chicago-med-tribute-marlyne-barrett-death-1236970887/"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "Armin Shimerman Has A Theory About The Origin Of Star Trek’s Ferengi Women Being Naked",
+      "when": "9 Dec",
+      "source": "TrekMovie",
+      "url": "https://trekmovie.com/2026/12/09/armin-shimerman-has-a-theory-about-the-origin-of-star-treks-ferengi-women-being-naked/"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "‘Spaceballs: The New One’ New Trailer Relentlessly Spoofs ‘Star Wars’ and Franchise Reboots",
+      "when": "9 Dec",
+      "source": "SW News Net",
+      "url": "https://www.starwarsnewsnet.com/2026/12/spaceballs-the-new-one-new-trailer-relentlessly-spoofs-star-wars-and-franchise-reboots.html"
     },
     {
       "cat": "Trek/Wars",
@@ -128,13 +142,6 @@
     },
     {
       "cat": "Trek/Wars",
-      "title": "‘Star Wars’ Announces First Partnership With ‘Magic: The Gathering’ Coming In 2027",
-      "when": "8 Dec",
-      "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-announces-first-partnership-with-magic-the-gathering-coming-in-2027.html"
-    },
-    {
-      "cat": "Trek/Wars",
       "title": "Anson Mount On His Long ‘Star Trek: Strange New Worlds’ Journey And Memories Of Patrick Stewart",
       "when": "7 Dec",
       "source": "TrekMovie",
@@ -146,13 +153,6 @@
       "when": "5 Dec",
       "source": "TrekMovie",
       "url": "https://trekmovie.com/2026/12/05/review-echoes-in-eternity-is-a-history-spanning-metaphysical-trip-worthy-of-star-treks-60th/"
-    },
-    {
-      "cat": "Trek/Wars",
-      "title": "Michael Dorn On His Star Trek ‘Captain Worf’ Idea: Wrote A Movie Script, Wants It Ready For TNG’s 40th",
-      "when": "4 Dec",
-      "source": "TrekMovie",
-      "url": "https://trekmovie.com/2026/12/04/michael-dorn-on-his-star-trek-captain-worf-idea-wrote-a-movie-script-wants-it-ready-for-tngs-40th/"
     },
     {
       "cat": "Games",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "11h ago",
+      "pushed": "15h ago",
       "lang": "HTML",
       "commit": ""
     },
