@@ -3,41 +3,41 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-10",
-    "fetched": "2026-12-10T04:00:07+00:00",
+    "fetched": "2026-12-10T19:25:48+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 19,
-      "icon": "⛅",
-      "desc": "Partly cloudy",
-      "wind": 14
+      "temp": 13,
+      "icon": "☁️",
+      "desc": "Overcast",
+      "wind": 4
     },
     "days": [
       {
         "day": "Today",
-        "min": 11,
-        "max": 20,
-        "icon": "🌦️",
-        "desc": "Drizzle",
-        "rain": 47
-      },
-      {
-        "day": "Fri",
-        "min": 13,
+        "min": 12,
         "max": 22,
         "icon": "☁️",
         "desc": "Overcast",
-        "rain": 8
+        "rain": 2
       },
       {
         "day": "Sat",
         "min": 12,
-        "max": 34,
+        "max": 35,
         "icon": "☁️",
         "desc": "Overcast",
-        "rain": 2
+        "rain": 0
+      },
+      {
+        "day": "Sun",
+        "min": 20,
+        "max": 30,
+        "icon": "🌦️",
+        "desc": "Showers",
+        "rain": 59
       }
     ]
   },
@@ -72,45 +72,52 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 74157.0,
-        "pct": 3.16
+        "price": 72828.0,
+        "pct": -3.62
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2246.99,
-        "pct": 4.24
+        "price": 2251.92,
+        "pct": -0.06
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "Nathan Fielder and Jennifer Lawrence Have a Wild Conversation About the Crucifixion of Jesus and Elizabeth Holmes: ‘Do You Feel Like You Have the Devil in You?’",
+      "title": "Taylor Swift Salutes Randy Newman at Society of Composers & Lyricists Event: ‘Every New Generation Born Creates Randy Newman Fans — Like Me’",
       "when": "10 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/nathan-fielder-jennifer-lawrence-wild-conversation-elizabeth-holmes-jesus-christ-1236970988/"
+      "url": "https://variety.com/2026/music/news/taylor-swift-speech-randy-newman-society-composers-lyricists-1236971546/"
     },
     {
       "cat": "Film/TV",
-      "title": "TPEC Changes Name, Extends Membership Beyond TV Publicity",
+      "title": "Colin Farrell to Star in Prime Video’s A24 Adaptation of Hit Novel ‘We Begin at the End’ (EXCLUSIVE)",
       "when": "10 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/tpec-changes-name-extends-membership-awards-1236970968/"
+      "url": "https://variety.com/2026/tv/news/colin-farrell-prime-video-we-begin-at-the-end-adaptation-1236971066/"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "Review: ‘Year of Hell’ DLC Is A Worthy Addition To ‘Star Trek: Voyager – Across The Unknown’",
+      "when": "10 Dec",
+      "source": "TrekMovie",
+      "url": "https://trekmovie.com/2026/12/10/review-year-of-hell-dlc-is-a-worthy-addition-to-star-trek-voyager-across-the-unknown/"
     },
     {
       "cat": "Film/TV",
-      "title": "Robert Downey Jr. Would ‘Rip’ Up ‘Iron Man’ Script Pages and Shout ‘This Is S—,’ Recalls Gwyneth Paltrow: We ‘Did a Lot of Improvising’",
+      "title": "‘Wild Horse Nine’ Cinematographer Ben Davis Breaks Down the Film’s Intimate and Emotional Ending",
       "when": "10 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/robert-downey-jr-iron-man-script-yell-gwyneth-paltrow-1236970977/"
+      "url": "https://variety.com/2026/artisans/news/wild-horse-nine-cinematographer-breaks-down-ending-1236971424/"
     },
     {
       "cat": "Film/TV",
-      "title": "‘Chicago Med’ Pays Tribute to Marlyne Barrett in First Episode Following Her Death",
+      "title": "Brandi Carlile on Winning an LA Press Club Honor for Her Philanthropic Work, Capping a ‘Best-Ever’ Year That Stretched From the Super Bowl to an All-Requests Tour",
       "when": "10 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/chicago-med-tribute-marlyne-barrett-death-1236970887/"
+      "url": "https://variety.com/2026/music/news/brandi-carlile-interview-2026-recap-looking-out-foundation-1236971562/"
     },
     {
       "cat": "Trek/Wars",
@@ -146,13 +153,6 @@
       "when": "7 Dec",
       "source": "TrekMovie",
       "url": "https://trekmovie.com/2026/12/07/anson-mount-on-his-long-star-trek-strange-new-worlds-journey-and-memories-of-patrick-stewart/"
-    },
-    {
-      "cat": "Trek/Wars",
-      "title": "Review: ‘Echoes In Eternity’ Is A History-Spanning Metaphysical Trip Worthy Of Star Trek’s 60th",
-      "when": "5 Dec",
-      "source": "TrekMovie",
-      "url": "https://trekmovie.com/2026/12/05/review-echoes-in-eternity-is-a-history-spanning-metaphysical-trip-worthy-of-star-treks-60th/"
     },
     {
       "cat": "Games",
