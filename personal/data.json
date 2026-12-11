@@ -2,42 +2,42 @@
   "meta": {
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
-    "updated": "2026-12-10",
-    "fetched": "2026-12-10T19:25:48+00:00",
+    "updated": "2026-12-11",
+    "fetched": "2026-12-11T10:03:58+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 13,
-      "icon": "☁️",
-      "desc": "Overcast",
-      "wind": 4
+      "temp": 17,
+      "icon": "⛅",
+      "desc": "Partly cloudy",
+      "wind": 9
     },
     "days": [
       {
         "day": "Today",
         "min": 12,
-        "max": 22,
+        "max": 24,
+        "icon": "☁️",
+        "desc": "Overcast",
+        "rain": 4
+      },
+      {
+        "day": "Sat",
+        "min": 12,
+        "max": 34,
         "icon": "☁️",
         "desc": "Overcast",
         "rain": 2
       },
       {
-        "day": "Sat",
-        "min": 12,
-        "max": 35,
-        "icon": "☁️",
-        "desc": "Overcast",
-        "rain": 0
-      },
-      {
         "day": "Sun",
-        "min": 20,
-        "max": 30,
+        "min": 18,
+        "max": 31,
         "icon": "🌦️",
         "desc": "Showers",
-        "rain": 59
+        "rain": 32
       }
     ]
   },
@@ -72,31 +72,59 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 72828.0,
-        "pct": -3.62
+        "price": 71900.0,
+        "pct": -1.04
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2251.92,
-        "pct": -0.06
+        "price": 2227.29,
+        "pct": 0.3
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "Taylor Swift Salutes Randy Newman at Society of Composers & Lyricists Event: ‘Every New Generation Born Creates Randy Newman Fans — Like Me’",
-      "when": "10 Dec",
+      "title": "Universal Music Group, Temasek Set $800 Million Joint Venture to Buy Greater China Catalogs",
+      "when": "11 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/music/news/taylor-swift-speech-randy-newman-society-composers-lyricists-1236971546/"
+      "url": "https://variety.com/2026/music/news/universal-music-temasek-800-million-greater-china-music-venture-1236972298/"
     },
     {
       "cat": "Film/TV",
-      "title": "Colin Farrell to Star in Prime Video’s A24 Adaptation of Hit Novel ‘We Begin at the End’ (EXCLUSIVE)",
-      "when": "10 Dec",
+      "title": "‘Consumidor Final,’ a Mordant Argentinean ‘Wild Tales’-Style Thriller, Swooped on by Film Factory",
+      "when": "11 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/colin-farrell-prime-video-we-begin-at-the-end-adaptation-1236971066/"
+      "url": "https://variety.com/2026/film/global/consumidor-final-wild-tales-diego-peretti-joaquin-furriel-1236972291/"
+    },
+    {
+      "cat": "Film/TV",
+      "title": "George and Amal Clooney to Attend Vatican Christmas Concert in Rome, Where Clooney Foundation Will Be Honored",
+      "when": "11 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/global/george-amal-clooney-vatican-christmas-concert-1236972273/"
+    },
+    {
+      "cat": "Film/TV",
+      "title": "Sadie Frost, Nicky Whelan Wrap ‘Dead Sexy,’ a Horror Satire About ‘OnlyFans-Style Fame’ (EXCLUSIVE)",
+      "when": "11 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/news/sadie-frost-nicky-whelan-wrap-dead-sexy-onlyfans-style-fame-1236971150/"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "‘Star Wars: Knights of the Old Republic Remake’ Re-Announced at The Game Awards",
+      "when": "11 Dec",
+      "source": "SW News Net",
+      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-knights-of-the-old-republic-remake-re-announced-at-the-game-awards.html"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "‘Star Wars: Galactic Racer’ Takes Home “Best Sports/Racing Game” at The Game Awards",
+      "when": "11 Dec",
+      "source": "SW News Net",
+      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-galactic-racer-takes-home-best-sports-racing-game-at-the-game-awards.html"
     },
     {
       "cat": "Trek/Wars",
@@ -104,20 +132,6 @@
       "when": "10 Dec",
       "source": "TrekMovie",
       "url": "https://trekmovie.com/2026/12/10/review-year-of-hell-dlc-is-a-worthy-addition-to-star-trek-voyager-across-the-unknown/"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "‘Wild Horse Nine’ Cinematographer Ben Davis Breaks Down the Film’s Intimate and Emotional Ending",
-      "when": "10 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/artisans/news/wild-horse-nine-cinematographer-breaks-down-ending-1236971424/"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "Brandi Carlile on Winning an LA Press Club Honor for Her Philanthropic Work, Capping a ‘Best-Ever’ Year That Stretched From the Super Bowl to an All-Requests Tour",
-      "when": "10 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/music/news/brandi-carlile-interview-2026-recap-looking-out-foundation-1236971562/"
     },
     {
       "cat": "Trek/Wars",
@@ -132,20 +146,6 @@
       "when": "9 Dec",
       "source": "SW News Net",
       "url": "https://www.starwarsnewsnet.com/2026/12/spaceballs-the-new-one-new-trailer-relentlessly-spoofs-star-wars-and-franchise-reboots.html"
-    },
-    {
-      "cat": "Trek/Wars",
-      "title": "BAFTA Game Awards Nominates ‘Star Wars: Galactic Racer’ for ‘Best Game’ Category, ‘Zero Company’ Also Recognized",
-      "when": "8 Dec",
-      "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/12/bafta-game-awards-nominates-star-wars-galactic-racer-for-best-game-category-zero-company-also-recognized.html"
-    },
-    {
-      "cat": "Trek/Wars",
-      "title": "‘Star Wars’ Scores Nominations At Children’s and Family Emmy Awards",
-      "when": "8 Dec",
-      "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-scores-nominations-at-childrens-and-family-emmy-awards.html"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "15h ago",
+      "pushed": "14h ago",
       "lang": "HTML",
       "commit": ""
     },
