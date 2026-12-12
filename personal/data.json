@@ -2,29 +2,21 @@
   "meta": {
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
-    "updated": "2026-12-11",
-    "fetched": "2026-12-11T10:03:58+00:00",
+    "updated": "2026-12-12",
+    "fetched": "2026-12-12T03:10:52+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 17,
-      "icon": "⛅",
-      "desc": "Partly cloudy",
-      "wind": 9
+      "temp": 33,
+      "icon": "☀️",
+      "desc": "Clear",
+      "wind": 10
     },
     "days": [
       {
         "day": "Today",
-        "min": 12,
-        "max": 24,
-        "icon": "☁️",
-        "desc": "Overcast",
-        "rain": 4
-      },
-      {
-        "day": "Sat",
         "min": 12,
         "max": 34,
         "icon": "☁️",
@@ -34,10 +26,18 @@
       {
         "day": "Sun",
         "min": 18,
-        "max": 31,
+        "max": 32,
         "icon": "🌦️",
-        "desc": "Showers",
-        "rain": 32
+        "desc": "Drizzle",
+        "rain": 43
+      },
+      {
+        "day": "Mon",
+        "min": 14,
+        "max": 25,
+        "icon": "🌦️",
+        "desc": "Drizzle",
+        "rain": 43
       }
     ]
   },
@@ -72,59 +72,73 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 71900.0,
-        "pct": -1.04
+        "price": 72748.0,
+        "pct": 1.11
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2227.29,
-        "pct": 0.3
+        "price": 2232.88,
+        "pct": 0.03
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "Universal Music Group, Temasek Set $800 Million Joint Venture to Buy Greater China Catalogs",
-      "when": "11 Dec",
+      "title": "‘Bad Day’ Review: Cameron Diaz Misses the Mark in a Chaotic Netflix Comedy",
+      "when": "12 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/music/news/universal-music-temasek-800-million-greater-china-music-venture-1236972298/"
+      "url": "https://variety.com/2026/film/reviews/bad-day-review-cameron-diaz-1236972993/"
     },
     {
       "cat": "Film/TV",
-      "title": "‘Consumidor Final,’ a Mordant Argentinean ‘Wild Tales’-Style Thriller, Swooped on by Film Factory",
-      "when": "11 Dec",
+      "title": "Screenwriters Larry Karaszewski and Scott Alexander Recount a Brilliant Career in the ‘Anti-Biopic’ Business: ‘Because They’re True Stories, the Wilder, the Better’",
+      "when": "12 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/global/consumidor-final-wild-tales-diego-peretti-joaquin-furriel-1236972291/"
+      "url": "https://variety.com/2026/film/news/larry-karaszewski-scott-alexander-screenwriters-press-club-1236972935/"
     },
     {
       "cat": "Film/TV",
-      "title": "George and Amal Clooney to Attend Vatican Christmas Concert in Rome, Where Clooney Foundation Will Be Honored",
-      "when": "11 Dec",
+      "title": "Denis Villeneuve Explains Bold ‘Dune 3’ Choices, From Aging Up Chalamet to Changing Zendaya’s Arc, and Casting Pattinson as Bond: ‘I Think the Pope Must Have an Opinion’",
+      "when": "12 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/global/george-amal-clooney-vatican-christmas-concert-1236972273/"
+      "url": "https://variety.com/2026/film/awards/denis-villeneuve-dune-3-robert-pattinson-james-bond-1236972528/"
     },
     {
       "cat": "Film/TV",
-      "title": "Sadie Frost, Nicky Whelan Wrap ‘Dead Sexy,’ a Horror Satire About ‘OnlyFans-Style Fame’ (EXCLUSIVE)",
+      "title": "Jesse Eisenberg on Writing Musical Theater Songs for Years Before ‘The Debut,’ and How He Created Julianne Moore’s Big Musical Moment",
       "when": "11 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/sadie-frost-nicky-whelan-wrap-dead-sexy-onlyfans-style-fame-1236971150/"
+      "url": "https://variety.com/2026/film/features/jesse-eisenberg-the-debut-songs-julianne-moore-1236972911/"
     },
     {
       "cat": "Trek/Wars",
-      "title": "‘Star Wars: Knights of the Old Republic Remake’ Re-Announced at The Game Awards",
+      "title": "‘Star Wars: Ahsoka’ Season 2 Delves Into How the Past Haunts Ahsoka",
       "when": "11 Dec",
       "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-knights-of-the-old-republic-remake-re-announced-at-the-game-awards.html"
+      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-ahsoka-season-2-delves-into-how-the-past-haunts-ahsoka.html"
     },
     {
       "cat": "Trek/Wars",
-      "title": "‘Star Wars: Galactic Racer’ Takes Home “Best Sports/Racing Game” at The Game Awards",
+      "title": "‘Star Wars: Knights of the Old Republic’ Developers Emphasize the Importance of Player Choice With Remake",
       "when": "11 Dec",
       "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-galactic-racer-takes-home-best-sports-racing-game-at-the-game-awards.html"
+      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-knights-of-the-old-republic-developers-emphasize-the-importance-of-player-choice-with-remake.html"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "TrekMovie’s Holiday Gift Guide For The Star Trek Fans On Your List",
+      "when": "11 Dec",
+      "source": "TrekMovie",
+      "url": "https://trekmovie.com/2026/12/11/trekmovies-holiday-gift-guide-for-the-star-trek-fans-on-your-list/"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "Cham Syndulla – ‘Star Wars’ Character Spotlight",
+      "when": "11 Dec",
+      "source": "SW News Net",
+      "url": "https://www.starwarsnewsnet.com/2026/12/cham-syndulla-star-wars-character-spotlight.html"
     },
     {
       "cat": "Trek/Wars",
@@ -139,20 +153,6 @@
       "when": "9 Dec",
       "source": "TrekMovie",
       "url": "https://trekmovie.com/2026/12/09/armin-shimerman-has-a-theory-about-the-origin-of-star-treks-ferengi-women-being-naked/"
-    },
-    {
-      "cat": "Trek/Wars",
-      "title": "‘Spaceballs: The New One’ New Trailer Relentlessly Spoofs ‘Star Wars’ and Franchise Reboots",
-      "when": "9 Dec",
-      "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/12/spaceballs-the-new-one-new-trailer-relentlessly-spoofs-star-wars-and-franchise-reboots.html"
-    },
-    {
-      "cat": "Trek/Wars",
-      "title": "Anson Mount On His Long ‘Star Trek: Strange New Worlds’ Journey And Memories Of Patrick Stewart",
-      "when": "7 Dec",
-      "source": "TrekMovie",
-      "url": "https://trekmovie.com/2026/12/07/anson-mount-on-his-long-star-trek-strange-new-worlds-journey-and-memories-of-patrick-stewart/"
     },
     {
       "cat": "Games",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "14h ago",
+      "pushed": "17h ago",
       "lang": "HTML",
       "commit": ""
     },
