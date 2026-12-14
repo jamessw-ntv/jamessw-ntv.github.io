@@ -3,30 +3,22 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-14",
-    "fetched": "2026-12-14T00:42:25+00:00",
+    "fetched": "2026-12-14T15:26:50+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 20,
-      "icon": "🌤️",
-      "desc": "Mainly clear",
-      "wind": 9
+      "temp": 14,
+      "icon": "☀️",
+      "desc": "Clear",
+      "wind": 3
     },
     "days": [
       {
         "day": "Today",
-        "min": 15,
-        "max": 26,
-        "icon": "☁️",
-        "desc": "Overcast",
-        "rain": 26
-      },
-      {
-        "day": "Tue",
         "min": 12,
-        "max": 23,
+        "max": 22,
         "icon": "🌦️",
         "desc": "Drizzle",
         "rain": 0
@@ -34,10 +26,18 @@
       {
         "day": "Wed",
         "min": 11,
-        "max": 27,
+        "max": 28,
         "icon": "☁️",
         "desc": "Overcast",
-        "rain": 0
+        "rain": 4
+      },
+      {
+        "day": "Thu",
+        "min": 14,
+        "max": 28,
+        "icon": "🌦️",
+        "desc": "Drizzle",
+        "rain": 4
       }
     ]
   },
@@ -72,45 +72,59 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 73053.0,
-        "pct": -0.25
+        "price": 72873.0,
+        "pct": -0.87
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2259.32,
-        "pct": 0.62
+        "price": 2270.55,
+        "pct": -0.12
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "Denis Villeneuve Says Feeling ‘So Free’ Directing ‘Dune’ Is Why He Wants to Make a James Bond Film: ‘My Job Is Just to Make a Great Bond Movie… I Adore This Idea’",
+      "title": "‘Badinter,’ a Drama About the Lawyer Who Abolished France’s Death Penalty, to Open Unifrance’s Rendez-Vous in Paris",
       "when": "14 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/denis-villeneuve-why-direct-bond-robert-pattinson-1236973605/"
+      "url": "https://variety.com/2026/film/global/badinter-abolished-france-death-penalty-unifrance-rdv-1236973825/"
     },
     {
       "cat": "Film/TV",
-      "title": "Don Toliver’s ‘Nitrous’ Becomes His Second No. 1 Album of 2026, as Christmas Music Takes Over Half the Top 10",
-      "when": "13 Dec",
+      "title": "David Bowie Named United Nations’ Inaugural Global Limelight Award Honoree",
+      "when": "14 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/music/news/don-toliver-nitrous-billboard-tops-chart-1236973587/"
+      "url": "https://variety.com/2026/music/news/david-bowie-united-nations-global-limelight-award-1236973848/"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "Paul Giamatti, Jonathan Frakes, And Brent Spiner Talk ‘Star Trek: Starfleet Academy’ And TNG History",
+      "when": "14 Dec",
+      "source": "TrekMovie",
+      "url": "https://trekmovie.com/2026/12/14/paul-giamatti-jonathan-frakes-and-brent-spiner-talk-star-trek-starfleet-academy-and-tng-history/"
     },
     {
       "cat": "Film/TV",
-      "title": "‘Book of Mormon’ Crew Member Dies Following Medical Emergency at Theater",
-      "when": "13 Dec",
+      "title": "‘Avengers: Doomsday’ Criticisms Won’t Change ‘Secret Wars’ Story, Say Directors: ‘We Know Where the Controversy Will Lie. Those Are Premeditated’",
+      "when": "14 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/digital/news/book-of-mormon-crew-member-dies-1236973594/"
+      "url": "https://variety.com/2026/film/news/avengers-doomsday-criticisms-wont-change-secret-wars-plot-1236973801/"
     },
     {
       "cat": "Film/TV",
-      "title": "‘Young Sheldon’ Star Annie Potts Clarifies Her Criticism of the Show’s Finale: ‘If I Was In the Writers’ Room, I Wouldn’t Have Gone With That’",
-      "when": "13 Dec",
+      "title": "Rosie O’Donnell Returns to U.S. After Ireland Move Over Trump’s Election: ‘I’m Back and I’m Staying’",
+      "when": "14 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/annie-potts-criticizes-media-young-sheldon-1236973563/"
+      "url": "https://variety.com/2026/tv/global/rosie-odonnell-moves-back-us-ireland-trump-1236973809/"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "This Week, In a Galaxy Far, Far Away: ‘KOTOR’ Remake Rises From the Ashes, ‘Galactic Racer’ Wins at the Game Awards for a ‘Star Wars’ First, and More",
+      "when": "14 Dec",
+      "source": "SW News Net",
+      "url": "https://www.starwarsnewsnet.com/2026/12/this-week-in-a-galaxy-far-far-away-kotor-remake-rises-from-the-ashes-galactic-racer-wins-at-the-game-awards-for-a-star-wars-first-and-more.html"
     },
     {
       "cat": "Trek/Wars",
@@ -128,13 +142,6 @@
     },
     {
       "cat": "Trek/Wars",
-      "title": "‘Star Wars: Ahsoka’ Season 2 Delves Into How the Past Haunts Ahsoka",
-      "when": "13 Dec",
-      "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-ahsoka-season-2-delves-into-how-the-past-haunts-ahsoka.html"
-    },
-    {
-      "cat": "Trek/Wars",
       "title": "TrekMovie’s Holiday Gift Guide For The Star Trek Fans On Your List",
       "when": "11 Dec",
       "source": "TrekMovie",
@@ -146,13 +153,6 @@
       "when": "10 Dec",
       "source": "TrekMovie",
       "url": "https://trekmovie.com/2026/12/10/review-year-of-hell-dlc-is-a-worthy-addition-to-star-trek-voyager-across-the-unknown/"
-    },
-    {
-      "cat": "Trek/Wars",
-      "title": "Armin Shimerman Has A Theory About The Origin Of Star Trek’s Ferengi Women Being Naked",
-      "when": "9 Dec",
-      "source": "TrekMovie",
-      "url": "https://trekmovie.com/2026/12/09/armin-shimerman-has-a-theory-about-the-origin-of-star-treks-ferengi-women-being-naked/"
     },
     {
       "cat": "Games",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "16h ago",
+      "pushed": "14h ago",
       "lang": "HTML",
       "commit": ""
     },
