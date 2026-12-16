@@ -3,16 +3,16 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-16",
-    "fetched": "2026-12-16T17:52:00+00:00",
+    "fetched": "2026-12-16T23:54:37+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 18,
-      "icon": "🌤️",
-      "desc": "Mainly clear",
-      "wind": 9
+      "temp": 25,
+      "icon": "☀️",
+      "desc": "Clear",
+      "wind": 17
     },
     "days": [
       {
@@ -21,7 +21,7 @@
         "max": 31,
         "icon": "☁️",
         "desc": "Overcast",
-        "rain": 4
+        "rain": 0
       },
       {
         "day": "Fri",
@@ -72,18 +72,53 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 67294.0,
-        "pct": -3.8
+        "price": 68731.0,
+        "pct": -0.13
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2065.54,
-        "pct": -4.49
+        "price": 2120.5,
+        "pct": -1.21
       }
     ]
   },
   "releases": [
+    {
+      "cat": "Film/TV",
+      "title": "‘Avengers: Doomsday’ Sinks to MCU’s Lowest Rotten Tomatoes Score Ever at 45% on Night Before First Showtimes",
+      "when": "16 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/news/avengers-doomsday-mcu-lowest-rotten-tomatoes-score-1236977243/"
+    },
+    {
+      "cat": "Film/TV",
+      "title": "How ‘I Play Rocky’ Recreates Rocky’s Apartment and Iconic Jacket, and Peter Farrelly on Why the Ending Was His Biggest Challenge",
+      "when": "16 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/artisans/features/i-play-rocky-recreated-rocky-peter-farrelly-1236977089/"
+    },
+    {
+      "cat": "Film/TV",
+      "title": "David Byrne, Clairo, Trey Anastasio and More Light Up Jack Antonoff’s Annual Ally Coalition Concert",
+      "when": "16 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/music/news/david-byrne-clairo-jack-antonoff-ally-coalition-concert-1236977234/"
+    },
+    {
+      "cat": "Film/TV",
+      "title": "‘Um, Actually’ Canceled by Dropout After 11 Seasons",
+      "when": "16 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/digital/news/um-actually-canceled-dropout-1236977215/"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "‘Star Wars: Starfighter’ Casts Adam Scott as RT-CH8 “Ratchet” Droid Sidekick",
+      "when": "16 Dec",
+      "source": "SW News Net",
+      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-starfighter-casts-adam-scott-as-rt-ch8-ratchet-droid-sidekick.html"
+    },
     {
       "cat": "Trek/Wars",
       "title": "The ‘Knights of the Old Republic Remake’ Trailer Was Nearly Pulled From The Game Awards After Trailer Leak",
@@ -92,39 +127,11 @@
       "url": "https://www.starwarsnewsnet.com/2026/12/the-knights-of-the-old-republic-remake-trailer-was-nearly-pulled-from-the-game-awards-after-trailer-leak.html"
     },
     {
-      "cat": "Film/TV",
-      "title": "South Asian Nonprofit 1497 Launches Executive Fellowship, Music and Journalism Arms (EXCLUSIVE)",
-      "when": "16 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/biz/news/south-asian-nonprofit-1497-launches-executive-fellowship-1236976757/"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "Miranda Cosgrove to Star Opposite Charlie and Martin Sheen in ‘Happy Jack’ at AMC",
-      "when": "16 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/miranda-cosgrove-charlie-martin-sheen-amc-happy-jack-1236976701/"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "From Taylor Swift to Emily Blunt, This Canadian Outerwear Brand Has Become a Celebrity Staple",
-      "when": "16 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/shopping/news/taylor-swift-white-coat-birthday-shop-online-1236976649/"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "Avantris Entertainment Has Surpassed Critical Role in YouTube Subscribers — Here’s What Comes Next for the D&D-Inspired Company",
-      "when": "16 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/gaming/news/legends-of-avantris-3-million-subscribers-new-projects-1236967155/"
-    },
-    {
       "cat": "Trek/Wars",
-      "title": "‘Star Wars: The Old Republic’ – ‘Masters of the Force’ Launch Trailer Reveals New Story Campaign and More",
+      "title": "UPDATE: Disney Confirms ‘Ahsoka’ Season 2 Two-Episode Premiere After Release of Japanese Trailer",
       "when": "16 Dec",
       "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-the-old-republic-masters-of-the-force-launch-trailer-reveals-new-story-campaign-and-more.html"
+      "url": "https://www.starwarsnewsnet.com/2026/12/disney-confirms-ahsoka-season-2-two-episode-premiere.html"
     },
     {
       "cat": "Trek/Wars",
@@ -139,13 +146,6 @@
       "when": "15 Dec",
       "source": "Satisfactory",
       "url": "https://store.steampowered.com/news/app/526870/view/688650672310061611"
-    },
-    {
-      "cat": "Trek/Wars",
-      "title": "‘Ahsoka’ Season 2 Image Shows (Most of) ‘Star Wars Rebels’ Family Reunited",
-      "when": "15 Dec",
-      "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/12/ahsoka-season-2-image-shows-most-of-star-wars-rebels-family-reunited.html"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "11h ago",
+      "pushed": "6h ago",
       "lang": "HTML",
       "commit": ""
     },
