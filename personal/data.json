@@ -2,42 +2,42 @@
   "meta": {
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
-    "updated": "2026-12-15",
-    "fetched": "2026-12-15T12:32:17+00:00",
+    "updated": "2026-12-16",
+    "fetched": "2026-12-16T06:24:55+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 14,
-      "icon": "☀️",
-      "desc": "Clear",
-      "wind": 9
+      "temp": 28,
+      "icon": "🌤️",
+      "desc": "Mainly clear",
+      "wind": 8
     },
     "days": [
       {
         "day": "Today",
-        "min": 13,
-        "max": 22,
-        "icon": "🌦️",
-        "desc": "Drizzle",
-        "rain": 12
-      },
-      {
-        "day": "Wed",
         "min": 11,
-        "max": 29,
-        "icon": "☁️",
-        "desc": "Overcast",
-        "rain": 2
+        "max": 28,
+        "icon": "⛅",
+        "desc": "Partly cloudy",
+        "rain": 0
       },
       {
         "day": "Thu",
         "min": 14,
-        "max": 26,
-        "icon": "🌦️",
-        "desc": "Drizzle",
-        "rain": 18
+        "max": 30,
+        "icon": "☁️",
+        "desc": "Overcast",
+        "rain": 8
+      },
+      {
+        "day": "Fri",
+        "min": 12,
+        "max": 19,
+        "icon": "☁️",
+        "desc": "Overcast",
+        "rain": 0
       }
     ]
   },
@@ -72,45 +72,80 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 70771.0,
-        "pct": -1.96
+        "price": 69436.0,
+        "pct": 1.43
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2163.23,
-        "pct": -3.28
+        "price": 2183.15,
+        "pct": 2.86
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "Brazil’s Oscar Entry ‘Gugu’s World’ Sells to Several Territories (EXCLUSIVE)",
-      "when": "15 Dec",
+      "title": "‘Avengers: Doomsday’ Star Robert Downey Jr. Issues ‘Dunesday’ Warning to Timothée Chalamet: ‘Your Days Are Numbered’",
+      "when": "16 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/global/brazil-oscar-entry-gugus-world-sales-1236975018/"
+      "url": "https://variety.com/2026/film/news/avengers-doomsday-robert-downey-jr-dune-timothee-chalamet-1236976347/"
     },
     {
       "cat": "Film/TV",
-      "title": "Karan Johar Plots Directing Return With an ‘Intense Love Story’: ‘Everything Else Is a Side Hobby’",
-      "when": "15 Dec",
+      "title": "Jamie Dornan Says Body Dysmorphia Has ‘Plagued Me’ for ‘My Whole Adult Life,’ But Now Realizes ‘It Doesn’t Matter’: ‘I’m Not Losing Out on Jobs for Being Too Skinny’ or ‘Too Fat’",
+      "when": "16 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/karan-johar-directing-return-love-story-1236974970/"
+      "url": "https://variety.com/2026/film/news/jamie-dornan-body-dysmorphia-losing-jobs-too-skinny-too-fat-1236976319/"
     },
     {
       "cat": "Film/TV",
-      "title": "Olly Alexander, Stuart Thompson to Play Marlowe and Shakespeare in Royal Shakespeare Company Staging of ‘Born With Teeth’",
-      "when": "15 Dec",
+      "title": "Emily Blunt Told Christopher Nolan Not to ‘Straightjacket’ Her ‘Oppenheimer’ Performance; He Then Asked, ‘Is That the Kind of Thing You’d Say to Your Husband on Set?’",
+      "when": "16 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/theater/news/olly-alexander-stuart-thompson-rsc-born-with-teeth-1236975008/"
+      "url": "https://variety.com/2026/film/news/emily-blunt-christopher-nolan-oppenheimer-director-shut-up-1236976250/"
     },
     {
       "cat": "Film/TV",
-      "title": "‘Line of Duty’ to End With Season 7",
-      "when": "15 Dec",
+      "title": "From Anthony Bourdain to Michael Jackson: How This Year’s Biopics Glamorized and Criticized Our Culture’s Famous Men",
+      "when": "16 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/global/line-of-duty-end-season-7-1236974992/"
+      "url": "https://variety.com/2026/awards/awards/2026-biopics-famous-men-anthony-bourdain-michael-jackson-1236972918/"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "The Inglorious Treksperts Stage Is Officially Back At STLV In 2027, With A Focus On TNG’s 40th Anniversary",
+      "when": "15 Dec",
+      "source": "TrekMovie",
+      "url": "https://trekmovie.com/2026/12/15/the-inglorious-treksperts-stage-is-officially-back-at-stlv-in-2027-with-a-focus-on-tngs-40th-anniversary/"
+    },
+    {
+      "cat": "Games",
+      "title": "FICSMAS Hotfix v1.2.5.3",
+      "when": "15 Dec",
+      "source": "Satisfactory",
+      "url": "https://store.steampowered.com/news/app/526870/view/688650672310061611"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "‘Ahsoka’ Season 2 Image Shows (Most of) ‘Star Wars Rebels’ Family Reunited",
+      "when": "15 Dec",
+      "source": "SW News Net",
+      "url": "https://www.starwarsnewsnet.com/2026/12/ahsoka-season-2-image-shows-most-of-star-wars-rebels-family-reunited.html"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "Ben Burtt Claims ‘Star Wars’ Audio Restoration Will Not Add Or Remove Elements From Sound Mix",
+      "when": "15 Dec",
+      "source": "SW News Net",
+      "url": "https://www.starwarsnewsnet.com/2026/12/ben-burtt-claims-star-wars-audio-restoration-will-not-add-or-remove-elements-from-sound-mix.html"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "Japanese Trailer of ‘Ahsoka’ Season 2 Appears to Confirm Two-Episode Premiere",
+      "when": "15 Dec",
+      "source": "SW News Net",
+      "url": "https://www.starwarsnewsnet.com/2026/12/japanese-trailer-of-ahsoka-season-2-appears-to-confirm-two-episode-premiere.html"
     },
     {
       "cat": "Trek/Wars",
@@ -121,38 +156,10 @@
     },
     {
       "cat": "Trek/Wars",
-      "title": "‘Star Wars: Knights of the Old Republic Remake’ Developers and Actors On GenAI and Breaking Lightsabers On Set",
-      "when": "14 Dec",
-      "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-knights-of-the-old-republic-remake-developers-and-actors-on-genai-and-breaking-lightsabers-on-set.html"
-    },
-    {
-      "cat": "Trek/Wars",
-      "title": "‘Star Wars: Starfighter’ New Image Revealed, Shawn Levy Stresses No Homework Required",
-      "when": "14 Dec",
-      "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-starfighter-new-image-revealed-shawn-levy-stresses-no-homework-required.html"
-    },
-    {
-      "cat": "Trek/Wars",
-      "title": "‘Knights of the Old Republic’ Remake Cast and Crew On Changing Studios, Having a Speaking Protagonist, and Staying in Legends",
-      "when": "14 Dec",
-      "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/12/knights-of-the-old-republic-remake-cast-and-crew-on-changing-studios-having-a-speaking-protagonist-and-staying-in-legends.html"
-    },
-    {
-      "cat": "Trek/Wars",
       "title": "Paul Giamatti, Jonathan Frakes, And Brent Spiner Talk ‘Star Trek: Starfleet Academy’ And TNG History",
       "when": "14 Dec",
       "source": "TrekMovie",
       "url": "https://trekmovie.com/2026/12/14/paul-giamatti-jonathan-frakes-and-brent-spiner-talk-star-trek-starfleet-academy-and-tng-history/"
-    },
-    {
-      "cat": "Trek/Wars",
-      "title": "TrekMovie’s Holiday Gift Guide For The Star Trek Fans On Your List",
-      "when": "11 Dec",
-      "source": "TrekMovie",
-      "url": "https://trekmovie.com/2026/12/11/trekmovies-holiday-gift-guide-for-the-star-trek-fans-on-your-list/"
     },
     {
       "cat": "Games",
@@ -160,20 +167,13 @@
       "when": "1 Dec",
       "source": "Satisfactory",
       "url": "https://store.steampowered.com/news/app/526870/view/679642204775386018"
-    },
-    {
-      "cat": "Games",
-      "title": "Satisfactory Update v1.2.5.1",
-      "when": "18 Nov",
-      "source": "Satisfactory",
-      "url": "https://store.steampowered.com/news/app/526870/view/679641571029680377"
     }
   ],
   "dev": [
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "21h ago",
+      "pushed": "17h ago",
       "lang": "HTML",
       "commit": ""
     },
