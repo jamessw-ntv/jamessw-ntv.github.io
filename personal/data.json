@@ -3,38 +3,38 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-16",
-    "fetched": "2026-12-16T06:24:55+00:00",
+    "fetched": "2026-12-16T17:52:00+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 28,
+      "temp": 18,
       "icon": "🌤️",
       "desc": "Mainly clear",
-      "wind": 8
+      "wind": 9
     },
     "days": [
       {
         "day": "Today",
-        "min": 11,
-        "max": 28,
-        "icon": "⛅",
-        "desc": "Partly cloudy",
-        "rain": 0
-      },
-      {
-        "day": "Thu",
-        "min": 14,
-        "max": 30,
+        "min": 15,
+        "max": 31,
         "icon": "☁️",
         "desc": "Overcast",
-        "rain": 8
+        "rain": 4
       },
       {
         "day": "Fri",
         "min": 12,
-        "max": 19,
+        "max": 20,
+        "icon": "☁️",
+        "desc": "Overcast",
+        "rain": 0
+      },
+      {
+        "day": "Sat",
+        "min": 11,
+        "max": 24,
         "icon": "☁️",
         "desc": "Overcast",
         "rain": 0
@@ -72,45 +72,59 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 69436.0,
-        "pct": 1.43
+        "price": 67294.0,
+        "pct": -3.8
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2183.15,
-        "pct": 2.86
+        "price": 2065.54,
+        "pct": -4.49
       }
     ]
   },
   "releases": [
     {
-      "cat": "Film/TV",
-      "title": "‘Avengers: Doomsday’ Star Robert Downey Jr. Issues ‘Dunesday’ Warning to Timothée Chalamet: ‘Your Days Are Numbered’",
+      "cat": "Trek/Wars",
+      "title": "The ‘Knights of the Old Republic Remake’ Trailer Was Nearly Pulled From The Game Awards After Trailer Leak",
       "when": "16 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/film/news/avengers-doomsday-robert-downey-jr-dune-timothee-chalamet-1236976347/"
+      "source": "SW News Net",
+      "url": "https://www.starwarsnewsnet.com/2026/12/the-knights-of-the-old-republic-remake-trailer-was-nearly-pulled-from-the-game-awards-after-trailer-leak.html"
     },
     {
       "cat": "Film/TV",
-      "title": "Jamie Dornan Says Body Dysmorphia Has ‘Plagued Me’ for ‘My Whole Adult Life,’ But Now Realizes ‘It Doesn’t Matter’: ‘I’m Not Losing Out on Jobs for Being Too Skinny’ or ‘Too Fat’",
+      "title": "South Asian Nonprofit 1497 Launches Executive Fellowship, Music and Journalism Arms (EXCLUSIVE)",
       "when": "16 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/jamie-dornan-body-dysmorphia-losing-jobs-too-skinny-too-fat-1236976319/"
+      "url": "https://variety.com/2026/biz/news/south-asian-nonprofit-1497-launches-executive-fellowship-1236976757/"
     },
     {
       "cat": "Film/TV",
-      "title": "Emily Blunt Told Christopher Nolan Not to ‘Straightjacket’ Her ‘Oppenheimer’ Performance; He Then Asked, ‘Is That the Kind of Thing You’d Say to Your Husband on Set?’",
+      "title": "Miranda Cosgrove to Star Opposite Charlie and Martin Sheen in ‘Happy Jack’ at AMC",
       "when": "16 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/emily-blunt-christopher-nolan-oppenheimer-director-shut-up-1236976250/"
+      "url": "https://variety.com/2026/tv/news/miranda-cosgrove-charlie-martin-sheen-amc-happy-jack-1236976701/"
     },
     {
       "cat": "Film/TV",
-      "title": "From Anthony Bourdain to Michael Jackson: How This Year’s Biopics Glamorized and Criticized Our Culture’s Famous Men",
+      "title": "From Taylor Swift to Emily Blunt, This Canadian Outerwear Brand Has Become a Celebrity Staple",
       "when": "16 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/awards/awards/2026-biopics-famous-men-anthony-bourdain-michael-jackson-1236972918/"
+      "url": "https://variety.com/2026/shopping/news/taylor-swift-white-coat-birthday-shop-online-1236976649/"
+    },
+    {
+      "cat": "Film/TV",
+      "title": "Avantris Entertainment Has Surpassed Critical Role in YouTube Subscribers — Here’s What Comes Next for the D&D-Inspired Company",
+      "when": "16 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/gaming/news/legends-of-avantris-3-million-subscribers-new-projects-1236967155/"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "‘Star Wars: The Old Republic’ – ‘Masters of the Force’ Launch Trailer Reveals New Story Campaign and More",
+      "when": "16 Dec",
+      "source": "SW News Net",
+      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-the-old-republic-masters-of-the-force-launch-trailer-reveals-new-story-campaign-and-more.html"
     },
     {
       "cat": "Trek/Wars",
@@ -132,20 +146,6 @@
       "when": "15 Dec",
       "source": "SW News Net",
       "url": "https://www.starwarsnewsnet.com/2026/12/ahsoka-season-2-image-shows-most-of-star-wars-rebels-family-reunited.html"
-    },
-    {
-      "cat": "Trek/Wars",
-      "title": "Ben Burtt Claims ‘Star Wars’ Audio Restoration Will Not Add Or Remove Elements From Sound Mix",
-      "when": "15 Dec",
-      "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/12/ben-burtt-claims-star-wars-audio-restoration-will-not-add-or-remove-elements-from-sound-mix.html"
-    },
-    {
-      "cat": "Trek/Wars",
-      "title": "Japanese Trailer of ‘Ahsoka’ Season 2 Appears to Confirm Two-Episode Premiere",
-      "when": "15 Dec",
-      "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/12/japanese-trailer-of-ahsoka-season-2-appears-to-confirm-two-episode-premiere.html"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "17h ago",
+      "pushed": "11h ago",
       "lang": "HTML",
       "commit": ""
     },
