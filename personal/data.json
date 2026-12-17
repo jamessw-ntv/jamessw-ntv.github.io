@@ -3,16 +3,16 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-17",
-    "fetched": "2026-12-17T05:26:02+00:00",
+    "fetched": "2026-12-17T12:44:23+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 22,
-      "icon": "☁️",
-      "desc": "Overcast",
-      "wind": 19
+      "temp": 14,
+      "icon": "⛅",
+      "desc": "Partly cloudy",
+      "wind": 11
     },
     "days": [
       {
@@ -26,17 +26,17 @@
       {
         "day": "Fri",
         "min": 12,
-        "max": 19,
+        "max": 20,
         "icon": "☁️",
         "desc": "Overcast",
         "rain": 0
       },
       {
         "day": "Sat",
-        "min": 11,
-        "max": 24,
-        "icon": "⛅",
-        "desc": "Partly cloudy",
+        "min": 12,
+        "max": 23,
+        "icon": "☁️",
+        "desc": "Overcast",
         "rain": 0
       }
     ]
@@ -72,45 +72,45 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 70400.0,
-        "pct": 0.42
+        "price": 71133.0,
+        "pct": 3.03
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2184.31,
-        "pct": -0.47
+        "price": 2241.14,
+        "pct": 4.39
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "Robin Williams and Dustin Hoffman Told ‘Hook’ Child Actor to ‘Get Out’ of Hollywood ‘While You Still Can,’ He Says: ‘I Ended Up Taking Their Advice’",
+      "title": "Germany’s Far Right AfD Takes First Step Toward Dismantling Public Broadcasting System",
       "when": "17 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/robin-williams-dustin-hoffman-hook-child-actor-hollywood-1236977653/"
+      "url": "https://variety.com/2026/tv/global/germany-afd-public-broadcasters-1236977837/"
     },
     {
       "cat": "Film/TV",
-      "title": "Tom Holland’s Fred Astaire Biopic Delayed Due to Script; ‘Everybody’s Still Working On It,’ Says Sony’s Tom Rothman",
+      "title": "‘The Odyssey’ and ‘The Invite’ Lead London Critics’ Circle Film Awards Nominations",
       "when": "17 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/tom-holland-fred-astaire-biopic-delayed-avengers-1236977638/"
+      "url": "https://variety.com/2026/film/awards/london-critics-circle-film-awards-2027-nominations-1236977739/"
     },
     {
       "cat": "Film/TV",
-      "title": "Javier Bardem’s ‘The Beloved’ and Cannes Winner ‘Minotaur’ to Bookend India’s Ajanta-Ellora Festival (EXCLUSIVE)",
+      "title": "Berlinale Series Market Selects 2027 Lineup Unveiled, Led by Lynn Novick and Ken Burns’ ‘Crime and Punishment in America’",
       "when": "17 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/festivals/javier-bardem-beloved-india-ajanta-ellora-festival-1236976806/"
+      "url": "https://variety.com/2026/film/global/berlinale-series-market-selects-2027-lineup-1236977762/"
     },
     {
       "cat": "Film/TV",
-      "title": "‘Avengers: Doomsday’ Director Says It’s ‘Not a Safe Movie’ and Was ‘Made’ for Fans: ‘Form Your Own Opinions. Get Angry. Argue. Take Ownership’",
+      "title": "Denis Villeneuve Says Robert Pattinson Will Be a ‘Rock Star James Bond’",
       "when": "17 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/avengers-doomsday-director-not-safe-made-for-fans-1236977556/"
+      "url": "https://variety.com/2026/film/global/denis-villeneuve-robert-pattinson-rock-star-james-bond-1236977767/"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "5h ago",
+      "pushed": "7h ago",
       "lang": "HTML",
       "commit": ""
     },
