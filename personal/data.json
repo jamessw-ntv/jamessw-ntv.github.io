@@ -3,16 +3,16 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-17",
-    "fetched": "2026-12-17T18:16:17+00:00",
+    "fetched": "2026-12-17T22:42:43+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 12,
-      "icon": "⛅",
-      "desc": "Partly cloudy",
-      "wind": 10
+      "temp": 16,
+      "icon": "☁️",
+      "desc": "Overcast",
+      "wind": 16
     },
     "days": [
       {
@@ -33,8 +33,8 @@
       },
       {
         "day": "Sun",
-        "min": 12,
-        "max": 28,
+        "min": 13,
+        "max": 27,
         "icon": "☁️",
         "desc": "Overcast",
         "rain": 0
@@ -72,45 +72,45 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 72033.0,
-        "pct": 7.84
+        "price": 70915.0,
+        "pct": 2.74
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2312.92,
-        "pct": 12.23
+        "price": 2288.49,
+        "pct": 7.77
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "Emma Watts Signs First-Look Producing Deal at Paramount",
+      "title": "Eddie Murphy Drama Series ‘The Chairman’ Ordered at Peacock; Guy Ritchie to Direct, John-Henry Butterworth & Georgia Lee Board as Showrunners",
       "when": "17 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/emma-watts-paramount-first-look-producing-deal-1236978056/"
+      "url": "https://variety.com/2026/tv/news/eddie-murphy-the-chairman-peacock-guy-ritchie-butterworth-1236978377/"
     },
     {
       "cat": "Film/TV",
-      "title": "‘Gilded Age’ Star Carrie Coon Joins ‘The Corrections’ Series at Netflix",
+      "title": "How to Watch iHeartRadio’s Jingle Ball Holiday Special Live Online",
       "when": "17 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/gilded-age-carrie-coon-the-corrections-series-netflix-1236977894/"
+      "url": "https://variety.com/2026/shopping/news/how-to-watch-jingle-ball-2026-special-live-online-1236978420/"
     },
     {
       "cat": "Film/TV",
-      "title": "‘Rockford Files’ Reboot Adds Sean Taylor, Eric Roberts, Dan Lauria, Carmen Salta in Guest Roles (EXCLUSIVE)",
+      "title": "Letitia Wright Says ‘Hella Fight Scenes Were Cut’ From ‘Avengers: Doomsday’ and Tells Upset Fan to ‘Talk to the Studio’",
       "when": "17 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/rockford-files-reboot-guest-stars-eric-roberts-dan-lauria-1236977941/"
+      "url": "https://variety.com/2026/film/news/letitia-wright-avengers-doomsday-fight-scenes-cut-1236978417/"
     },
     {
       "cat": "Film/TV",
-      "title": "Bankruptcy Court Approves Sale of Character.ai’s Chatbot Business for Almost $25 Million in Cash",
+      "title": "Charlamagne Tha God Talks AI, Midterm Politics and Trump, Media Consolidation and the Death of Monoculture: ‘All That Infrastructure Means Nothing if You Don’t Have the Creators’",
       "when": "17 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/digital/news/bankruptcy-court-approves-sale-character-ai-business-1236977949/"
+      "url": "https://variety.com/2026/biz/news/charlamagne-tha-god-ai-trump-druski-kai-cenat-strictly-1236978343/"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "5h ago",
+      "pushed": "4h ago",
       "lang": "HTML",
       "commit": ""
     },
