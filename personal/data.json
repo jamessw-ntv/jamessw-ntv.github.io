@@ -3,15 +3,15 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-18",
-    "fetched": "2026-12-18T02:00:33+00:00",
+    "fetched": "2026-12-18T07:56:35+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 19,
-      "icon": "⛅",
-      "desc": "Partly cloudy",
+      "temp": 16,
+      "icon": "☀️",
+      "desc": "Clear",
       "wind": 17
     },
     "days": [
@@ -34,7 +34,7 @@
       {
         "day": "Sun",
         "min": 12,
-        "max": 26,
+        "max": 28,
         "icon": "☁️",
         "desc": "Overcast",
         "rain": 0
@@ -72,45 +72,45 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 70013.0,
-        "pct": -0.21
+        "price": 69213.0,
+        "pct": -2.08
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2243.9,
-        "pct": 3.42
+        "price": 2209.15,
+        "pct": 0.48
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "Justin Timberlake Reveals He Was Abused as a Child: ‘I Didn’t Know How to Process What Had Happened to Me’",
+      "title": "‘Golden Eve’ Moves to Bigger Room as Al Pacino, Carol Burnett and Samuel L. Jackson Celebrate Sylvester Stallone and Melissa McCarthy (EXCLUSIVE)",
       "when": "18 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/music/news/justin-timberlake-child-abuse-documentary-1236978217/"
+      "url": "https://variety.com/2026/film/news/golden-eve-2027-sylvester-stallone-melissa-mccarthyive-1236978665/"
     },
     {
       "cat": "Film/TV",
-      "title": "Robert Pattinson and Matt Reeves to Produce Remake of ‘The Hidden’ at New Line",
+      "title": "Anime Was Worth $5 Billion to Netflix in 2025, Matching More Than a Third of Its Revenue Growth",
       "when": "18 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/robert-pattinson-matt-reeves-the-hidden-remake-new-line-1236978610/"
+      "url": "https://variety.com/2026/tv/news/anime-5-billion-netflix-2025-parrot-analytics-1236978663/"
     },
     {
       "cat": "Film/TV",
-      "title": "‘Avengers: Doomsday’ Ending Explained: [SPOILER] Returns and What That Credits Scene Means for ‘Secret Wars’",
+      "title": "Asian Streamer Viu Lines Up 2,000-Plus Hours of Microdramas and Mid-Form Series for 2027",
       "when": "18 Dec",
       "source": "Variety",
-      "url": "https://variety.com/lists/avengers-doomsday-ending-tony-stark-red-hulk-credits-scene-explained/"
+      "url": "https://variety.com/2026/tv/news/asian-streamer-viu-2000-hours-microdramas-2027-1236978658/"
     },
     {
       "cat": "Film/TV",
-      "title": "Matt Damon Jokes He’s a Better Actor Than Ben Affleck Because His ‘The Rip’ Character Scored Higher With Netflix Data Team",
+      "title": "Justin Timberlake Was ‘Hurt’ by Britney Spears Writing About Her Abortion: ‘We Both Agreed We’d Never Talk About It’ and Then It Got ‘Weaponized Against Me’",
       "when": "18 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/matt-damon-better-actor-ben-affleck-1236978598/"
+      "url": "https://variety.com/2026/music/news/justin-timberlake-hurt-britney-spears-abortion-memoir-1236976371/"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "3h ago",
+      "pushed": "5h ago",
       "lang": "HTML",
       "commit": ""
     },
