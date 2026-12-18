@@ -3,16 +3,16 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-18",
-    "fetched": "2026-12-18T19:36:57+00:00",
+    "fetched": "2026-12-18T23:28:49+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 12,
-      "icon": "⛅",
-      "desc": "Partly cloudy",
-      "wind": 5
+      "temp": 18,
+      "icon": "☀️",
+      "desc": "Clear",
+      "wind": 8
     },
     "days": [
       {
@@ -37,7 +37,7 @@
         "max": 36,
         "icon": "⛅",
         "desc": "Partly cloudy",
-        "rain": 12
+        "rain": 8
       }
     ]
   },
@@ -72,45 +72,52 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 70710.0,
-        "pct": -0.75
+        "price": 70573.0,
+        "pct": 0.62
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2320.37,
-        "pct": 0.71
+        "price": 2344.0,
+        "pct": 3.98
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "Scarlett Johansson on Why Singing for Netflix’s ‘Ray Gunn’ Was ‘Daunting’ — Even Though It’s an Animated Movie",
+      "title": "Samuel L. Jackson Grills Marvel After Nick Fury Misses Out on ‘Avengers: Doomsday,’ ‘Endgame’ and More: ‘How the F— Did I Miss That?’",
       "when": "18 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/ray-gunn-scarlett-johansson-singing-1236979007/"
+      "url": "https://variety.com/2026/film/news/samuel-l-jackson-marvel-avengers-doomsday-endgame-missing-nick-fury-1236979425/"
     },
     {
       "cat": "Film/TV",
-      "title": "‘Scrubs’ Writer Eric Weinberg Convicted on 11 Felony Counts of Rape and Sex Assault",
+      "title": "SAG-AFTRA’s Top Spokesperson to Step Aside in February",
       "when": "18 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/scrubs-writer-eric-weinberg-convicted-rape-1236969334/"
+      "url": "https://variety.com/2026/film/news/sag-aftra-pam-greenwalt-spokesperson-step-aside-1236979394/"
     },
     {
       "cat": "Film/TV",
-      "title": "’Would You Say This to Ben Affleck?’: Edward Norton on the Financiers Who Didn’t Want Olivia Wilde to Direct and Star in ‘The Invite’",
+      "title": "‘Beef’ Season 3 Is Currently Being Cast, Says Creator Lee Sung Jin",
       "when": "18 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/awards/edward-norton-the-invite-olivia-wilde-rounders-fight-club-1236978897/"
+      "url": "https://variety.com/2026/tv/columns/beef-season-3-lee-sun-jin-x-men-script-1236978925/"
     },
     {
       "cat": "Film/TV",
-      "title": "AFA Founders Kenan Thompson, John Ryan Jr. Launch Talent Management Company, Sign ‘All That’ Alum Alisa Reyes (EXCLUSIVE)",
+      "title": "‘Hawaii Five-O’ Star Chi McBride’s Cause of Death Revealed",
       "when": "18 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/afa-kenan-thompson-john-ryan-talent-management-alisa-reyes-1236978986/"
+      "url": "https://variety.com/2026/tv/news/chi-mcbride-cause-of-death-hawaii-five-o-1236963939/"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "Dave Filoni Discusses Anakin’s Key Role In ‘Ahsoka’ Season 2",
+      "when": "18 Dec",
+      "source": "SW News Net",
+      "url": "https://www.starwarsnewsnet.com/2026/12/dave-filoni-discusses-anakins-key-role-in-ahsoka-season-2.html"
     },
     {
       "cat": "Trek/Wars",
@@ -125,13 +132,6 @@
       "when": "16 Dec",
       "source": "SW News Net",
       "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-starfighter-casts-adam-scott-as-rt-ch8-ratchet-droid-sidekick.html"
-    },
-    {
-      "cat": "Trek/Wars",
-      "title": "The ‘Knights of the Old Republic Remake’ Trailer Was Nearly Pulled From The Game Awards After Trailer Leak",
-      "when": "16 Dec",
-      "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/12/the-knights-of-the-old-republic-remake-trailer-was-nearly-pulled-from-the-game-awards-after-trailer-leak.html"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "4h ago",
+      "pushed": "3h ago",
       "lang": "HTML",
       "commit": ""
     },
