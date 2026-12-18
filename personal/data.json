@@ -3,41 +3,41 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-18",
-    "fetched": "2026-12-18T07:56:35+00:00",
+    "fetched": "2026-12-18T14:50:20+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 16,
-      "icon": "☀️",
-      "desc": "Clear",
-      "wind": 17
+      "temp": 12,
+      "icon": "🌤️",
+      "desc": "Mainly clear",
+      "wind": 6
     },
     "days": [
       {
         "day": "Today",
-        "min": 12,
-        "max": 19,
-        "icon": "☁️",
-        "desc": "Overcast",
-        "rain": 0
-      },
-      {
-        "day": "Sat",
         "min": 11,
-        "max": 24,
+        "max": 23,
         "icon": "☁️",
         "desc": "Overcast",
         "rain": 0
       },
       {
         "day": "Sun",
-        "min": 12,
+        "min": 11,
         "max": 28,
+        "icon": "🌫️",
+        "desc": "Fog",
+        "rain": 0
+      },
+      {
+        "day": "Mon",
+        "min": 14,
+        "max": 36,
         "icon": "☁️",
         "desc": "Overcast",
-        "rain": 0
+        "rain": 16
       }
     ]
   },
@@ -72,45 +72,45 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 69213.0,
-        "pct": -2.08
+        "price": 70090.0,
+        "pct": -0.73
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2209.15,
-        "pct": 0.48
+        "price": 2287.93,
+        "pct": 1.75
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "‘Golden Eve’ Moves to Bigger Room as Al Pacino, Carol Burnett and Samuel L. Jackson Celebrate Sylvester Stallone and Melissa McCarthy (EXCLUSIVE)",
+      "title": "How to Mount a BAFTA Awards Campaign After Your Distributor Goes Bust",
       "when": "18 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/golden-eve-2027-sylvester-stallone-melissa-mccarthyive-1236978665/"
+      "url": "https://variety.com/2026/film/global/how-to-mount-bafta-campaign-when-your-distributor-goes-bust-1236977821/"
     },
     {
       "cat": "Film/TV",
-      "title": "Anime Was Worth $5 Billion to Netflix in 2025, Matching More Than a Third of Its Revenue Growth",
+      "title": "‘Clayface’ Breakout Star Tom Rhys Harries Joins Lead Cast of Joao Pedro Rodrigues’ ‘Afonso’s Smile’ (EXCLUSIVE)",
       "when": "18 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/anime-5-billion-netflix-2025-parrot-analytics-1236978663/"
+      "url": "https://variety.com/2026/tv/global/clayface-star-tom-rhys-harries-joins-afonsos-smile-film-1236978473/"
     },
     {
       "cat": "Film/TV",
-      "title": "Asian Streamer Viu Lines Up 2,000-Plus Hours of Microdramas and Mid-Form Series for 2027",
+      "title": "‘The Odyssey,’ ‘Michael’ and ‘The Devil Wears Prada 2’ Land Costume Designers Guild Nominations",
       "when": "18 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/asian-streamer-viu-2000-hours-microdramas-2027-1236978658/"
+      "url": "https://variety.com/2026/artisans/awards/costume-designers-guild-nominations-full-list-2027-1236978572/"
     },
     {
       "cat": "Film/TV",
-      "title": "Justin Timberlake Was ‘Hurt’ by Britney Spears Writing About Her Abortion: ‘We Both Agreed We’d Never Talk About It’ and Then It Got ‘Weaponized Against Me’",
+      "title": "‘You Can See Everything’s’ Elizabeth Holmes Files Motion to Vacate Conviction: ‘I Believe to This Day Our Inventions Worked’",
       "when": "18 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/music/news/justin-timberlake-hurt-britney-spears-abortion-memoir-1236976371/"
+      "url": "https://variety.com/2026/politics/global/elizabeth-holmes-files-motion-vacate-conviction-1236978720/"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "5h ago",
+      "pushed": "6h ago",
       "lang": "HTML",
       "commit": ""
     },
