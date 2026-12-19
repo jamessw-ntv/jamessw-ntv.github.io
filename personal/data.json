@@ -2,33 +2,33 @@
   "meta": {
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
-    "updated": "2026-12-18",
-    "fetched": "2026-12-18T23:28:49+00:00",
+    "updated": "2026-12-19",
+    "fetched": "2026-12-19T04:43:16+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 18,
-      "icon": "☀️",
-      "desc": "Clear",
-      "wind": 8
+      "temp": 23,
+      "icon": "🌤️",
+      "desc": "Mainly clear",
+      "wind": 15
     },
     "days": [
       {
         "day": "Today",
         "min": 11,
-        "max": 23,
-        "icon": "☁️",
-        "desc": "Overcast",
+        "max": 24,
+        "icon": "⛅",
+        "desc": "Partly cloudy",
         "rain": 0
       },
       {
         "day": "Sun",
-        "min": 11,
+        "min": 12,
         "max": 28,
-        "icon": "🌫️",
-        "desc": "Fog",
+        "icon": "☁️",
+        "desc": "Overcast",
         "rain": 0
       },
       {
@@ -37,7 +37,7 @@
         "max": 36,
         "icon": "⛅",
         "desc": "Partly cloudy",
-        "rain": 8
+        "rain": 6
       }
     ]
   },
@@ -72,45 +72,45 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 70573.0,
-        "pct": 0.62
+        "price": 72638.0,
+        "pct": 5.17
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2344.0,
-        "pct": 3.98
+        "price": 2408.54,
+        "pct": 9.19
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
+      "title": "Miike Takashi, Sato Sakichi’s Amnesia Crime-Comedy ‘The Chain of Roses’ Boarded by Low Light Films, Clip Unveiled (EXCLUSIVE)",
+      "when": "19 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/news/miike-takashi-sato-sakichi-chain-of-roses-sales-clip-1236977982/"
+    },
+    {
+      "cat": "Film/TV",
+      "title": "Skydance Expands Partnership With Xbox to Develop ‘Halo’ Movie and ‘Warcraft’ TV Show",
+      "when": "19 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656/"
+    },
+    {
+      "cat": "Film/TV",
+      "title": "‘The Watch: America’s Nuclear Mission’ Review: A Bracing Documentary Looks Behind the Curtain of America’s Nuclear Deterrence",
+      "when": "19 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/reviews/the-watch-americas-nuclear-mission-review-1236979339/"
+    },
+    {
+      "cat": "Film/TV",
       "title": "Samuel L. Jackson Grills Marvel After Nick Fury Misses Out on ‘Avengers: Doomsday,’ ‘Endgame’ and More: ‘How the F— Did I Miss That?’",
       "when": "18 Dec",
       "source": "Variety",
       "url": "https://variety.com/2026/film/news/samuel-l-jackson-marvel-avengers-doomsday-endgame-missing-nick-fury-1236979425/"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "SAG-AFTRA’s Top Spokesperson to Step Aside in February",
-      "when": "18 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/film/news/sag-aftra-pam-greenwalt-spokesperson-step-aside-1236979394/"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "‘Beef’ Season 3 Is Currently Being Cast, Says Creator Lee Sung Jin",
-      "when": "18 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/tv/columns/beef-season-3-lee-sun-jin-x-men-script-1236978925/"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "‘Hawaii Five-O’ Star Chi McBride’s Cause of Death Revealed",
-      "when": "18 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/chi-mcbride-cause-of-death-hawaii-five-o-1236963939/"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "3h ago",
+      "pushed": "5h ago",
       "lang": "HTML",
       "commit": ""
     },
