@@ -3,21 +3,21 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-19",
-    "fetched": "2026-12-19T15:45:29+00:00",
+    "fetched": "2026-12-19T19:39:42+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
       "temp": 12,
-      "icon": "🌤️",
-      "desc": "Mainly clear",
-      "wind": 6
+      "icon": "☁️",
+      "desc": "Overcast",
+      "wind": 2
     },
     "days": [
       {
         "day": "Today",
-        "min": 11,
+        "min": 12,
         "max": 29,
         "icon": "🌫️",
         "desc": "Fog",
@@ -35,8 +35,8 @@
         "day": "Tue",
         "min": 24,
         "max": 38,
-        "icon": "🌤️",
-        "desc": "Mainly clear",
+        "icon": "⛅",
+        "desc": "Partly cloudy",
         "rain": 2
       }
     ]
@@ -72,18 +72,39 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 73269.0,
-        "pct": 5.44
+        "price": 72763.0,
+        "pct": 3.03
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2418.89,
-        "pct": 6.12
+        "price": 2396.94,
+        "pct": 3.34
       }
     ]
   },
   "releases": [
+    {
+      "cat": "Film/TV",
+      "title": "Justin Timberlake ‘Didn’t Have Final Cut’ of His Documentary and Wasn’t ‘Happy’ When He First Watched It, Says Director: ‘He Definitely Wanted Some Things Out’",
+      "when": "19 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/music/news/justin-timberlake-final-cut-documentary-wasnt-happy-1236979910/"
+    },
+    {
+      "cat": "Film/TV",
+      "title": "How ‘Dune 3’ Used a Pig’s Head to Make Robert Pattinson’s Gross, Shape-Shifting Sounds as Scytale",
+      "when": "19 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/artisans/news/dune-3-robert-pattinson-scytale-shape-shifting-pig-head-1236975917/"
+    },
+    {
+      "cat": "Film/TV",
+      "title": "‘Avengers: Doomsday’ Gets ‘B’ CinemaScore, Tying ‘The Marvels’ and ‘Ant-Man and the Wasp: Quantumania’",
+      "when": "19 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/news/avengers-doomsday-b-cinemascore-marvel-eternals-ant-man-1236979899/"
+    },
     {
       "cat": "Trek/Wars",
       "title": "‘Rogue One’ Director Gareth Edwards Reminisces About Capturing Key Moments 10 Years Later",
@@ -92,46 +113,25 @@
       "url": "https://www.starwarsnewsnet.com/2026/12/rogue-one-director-gareth-edwards-reminisces-about-capturing-key-moments-10-years-later.html"
     },
     {
-      "cat": "Film/TV",
-      "title": "‘Jujutsu Kaisen’ Season 4 Trailer Leads Toho’s Jump Festa Slate With Madhouse’s ‘Ultimate Exorcist Kiyoshi,’ ‘Phantom Busters’",
-      "when": "19 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/jujutsu-kaisen-season-4-trailer-toho-jump-festa-anime-slate-1236979750/"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "‘My Hero Academia’ Sets New Post-Finale Movie With Creator Horikoshi Kohei as Chief Executive Producer",
-      "when": "19 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/film/news/my-hero-academia-post-finale-film-creator-horikoshi-kohei-1236979746/"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "‘Dune: Part Three’ China Premiere With Denis Villeneuve Canceled",
-      "when": "19 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/film/news/dune-part-three-china-premiere-denis-villeneuve-canceled-1236979734/"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "‘Dune: Part Three’ China Advance Screenings Canceled Amid Dalai Lama Controversy",
-      "when": "19 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/film/news/dune-part-three-china-previews-canceled-dalai-lama-row-1236978753/"
-    },
-    {
       "cat": "Trek/Wars",
       "title": "Dave Filoni Discusses Anakin’s Key Role In ‘Ahsoka’ Season 2",
-      "when": "18 Dec",
+      "when": "19 Dec",
       "source": "SW News Net",
       "url": "https://www.starwarsnewsnet.com/2026/12/dave-filoni-discusses-anakins-key-role-in-ahsoka-season-2.html"
     },
     {
       "cat": "Trek/Wars",
       "title": "Eeko-Dio Daki – ‘Star Wars’ Character Spotlight",
-      "when": "18 Dec",
+      "when": "19 Dec",
       "source": "SW News Net",
       "url": "https://www.starwarsnewsnet.com/2026/12/eeko-dio-daki-star-wars-character-spotlight.html"
+    },
+    {
+      "cat": "Film/TV",
+      "title": "Curry Barker and Chris Rock on What Comedy and Horror Have in Common and Why ‘Movies Are Like Sex’",
+      "when": "19 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/features/curry-barker-chris-rock-obsession-movies-sex-1236976868/"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "5h ago",
+      "pushed": "3h ago",
       "lang": "HTML",
       "commit": ""
     },
