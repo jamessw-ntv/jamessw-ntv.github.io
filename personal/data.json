@@ -3,15 +3,15 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-19",
-    "fetched": "2026-12-19T19:39:42+00:00",
+    "fetched": "2026-12-19T22:53:15+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 12,
-      "icon": "☁️",
-      "desc": "Overcast",
+      "temp": 19,
+      "icon": "☀️",
+      "desc": "Clear",
       "wind": 2
     },
     "days": [
@@ -72,38 +72,45 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 72763.0,
-        "pct": 3.03
+        "price": 72994.0,
+        "pct": 3.14
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2396.94,
-        "pct": 3.34
+        "price": 2415.14,
+        "pct": 2.6
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
+      "title": "John Leguizamo Didn’t Watch ‘You Can See Everything’ Because It’s ‘Journalistically Compromised’ and Elizabeth Holmes Is a ‘Sociopath’",
+      "when": "19 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/news/john-leguizamo-you-can-see-everything-elizabeth-holmes-sociopath-1236980017/"
+    },
+    {
+      "cat": "Film/TV",
+      "title": "Here’s Where to Watch Devin Haney vs. Liam Paro Welterweight Unification Title Boxing Match Live Online",
+      "when": "19 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/shopping/news/how-to-watch-haney-vs-paro-dazn-boxing-live-online-1236976083/"
+    },
+    {
+      "cat": "Film/TV",
+      "title": "Scarlett Johansson Signed on for ‘Batman 2’ Because She’d ‘Been Trying’ to Work With Robert Pattinson ‘For a Long Time’ and Said: ‘Maybe This Is Our Moment’",
+      "when": "19 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917/"
+    },
+    {
+      "cat": "Film/TV",
       "title": "Justin Timberlake ‘Didn’t Have Final Cut’ of His Documentary and Wasn’t ‘Happy’ When He First Watched It, Says Director: ‘He Definitely Wanted Some Things Out’",
       "when": "19 Dec",
       "source": "Variety",
       "url": "https://variety.com/2026/music/news/justin-timberlake-final-cut-documentary-wasnt-happy-1236979910/"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "How ‘Dune 3’ Used a Pig’s Head to Make Robert Pattinson’s Gross, Shape-Shifting Sounds as Scytale",
-      "when": "19 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/artisans/news/dune-3-robert-pattinson-scytale-shape-shifting-pig-head-1236975917/"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "‘Avengers: Doomsday’ Gets ‘B’ CinemaScore, Tying ‘The Marvels’ and ‘Ant-Man and the Wasp: Quantumania’",
-      "when": "19 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/film/news/avengers-doomsday-b-cinemascore-marvel-eternals-ant-man-1236979899/"
     },
     {
       "cat": "Trek/Wars",
@@ -125,13 +132,6 @@
       "when": "19 Dec",
       "source": "SW News Net",
       "url": "https://www.starwarsnewsnet.com/2026/12/eeko-dio-daki-star-wars-character-spotlight.html"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "Curry Barker and Chris Rock on What Comedy and Horror Have in Common and Why ‘Movies Are Like Sex’",
-      "when": "19 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/film/features/curry-barker-chris-rock-obsession-movies-sex-1236976868/"
     },
     {
       "cat": "Trek/Wars",
