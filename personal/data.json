@@ -3,22 +3,22 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-20",
-    "fetched": "2026-12-20T01:45:27+00:00",
+    "fetched": "2026-12-20T07:49:28+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 27,
+      "temp": 28,
       "icon": "☀️",
       "desc": "Clear",
-      "wind": 5
+      "wind": 10
     },
     "days": [
       {
         "day": "Today",
         "min": 12,
-        "max": 29,
+        "max": 30,
         "icon": "🌫️",
         "desc": "Fog",
         "rain": 0
@@ -29,7 +29,7 @@
         "max": 36,
         "icon": "🌤️",
         "desc": "Mainly clear",
-        "rain": 10
+        "rain": 8
       },
       {
         "day": "Tue",
@@ -37,7 +37,7 @@
         "max": 38,
         "icon": "⛅",
         "desc": "Partly cloudy",
-        "rain": 4
+        "rain": 10
       }
     ]
   },
@@ -72,45 +72,45 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 72700.0,
-        "pct": -0.26
+        "price": 72005.0,
+        "pct": -1.25
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2420.43,
-        "pct": -0.12
+        "price": 2397.87,
+        "pct": -1.35
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "Denis Villeneuve Says ‘Dune 3’ Has ‘No AI,’ But He Doesn’t Judge Directors Who Use It: If It’s ‘An Extension of Human Creativity, That’s OK’",
+      "title": "Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F—ing Die’",
       "when": "20 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/denis-villeneuve-dune-3-uses-no-ai-1236980286/"
+      "url": "https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/"
     },
     {
       "cat": "Film/TV",
-      "title": "Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for ‘Dune’: ‘I Know I Did Disney Before, But I Can Do Other Things!’",
+      "title": "Timothée Chalamet and Pete Davidson Reunite Their Rap Duo Xan Mob on ‘SNL’ for Variety’s Actors on Actors Parody",
       "when": "20 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/zendaya-dune-denis-villeneuve-euphoria-auditioning-disney-1236980202/"
+      "url": "https://variety.com/2026/film/news/timothee-chalamet-pete-davidson-rap-xan-mob-snl-1236980451/"
     },
     {
       "cat": "Film/TV",
-      "title": "John Leguizamo Didn’t Watch ‘You Can See Everything’ Because It’s ‘Journalistically Compromised’ and Elizabeth Holmes Is a ‘Sociopath’",
-      "when": "19 Dec",
+      "title": "Timothée Chalamet’s ‘SNL’ Monologue Crashed by Michael B. Jordan, Tina Fey and Jason Momoa; ‘Dune’ Star Recaps Getting ‘Feelings Hurt at The Oscars’",
+      "when": "20 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/john-leguizamo-you-can-see-everything-elizabeth-holmes-sociopath-1236980017/"
+      "url": "https://variety.com/2026/tv/news/timothee-chalamets-snl-monologue-michael-b-jordan-tina-fey-1236980439/"
     },
     {
       "cat": "Film/TV",
-      "title": "Here’s Where to Watch Devin Haney vs. Liam Paro Welterweight Unification Title Boxing Match Live Online",
-      "when": "19 Dec",
+      "title": "Pete Davidson Returns to ‘SNL’ as Howard Lutnick, Mocks Trump: ‘Once the Epstein Files Are Released, His Privates Will Be Public’",
+      "when": "20 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/shopping/news/how-to-watch-haney-vs-paro-dazn-boxing-live-online-1236976083/"
+      "url": "https://variety.com/2026/tv/news/pete-davidson-snl-howard-lutnick-mocks-trump-1236980437/"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "2h ago",
+      "pushed": "6h ago",
       "lang": "HTML",
       "commit": ""
     },
