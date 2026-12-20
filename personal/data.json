@@ -3,25 +3,25 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-20",
-    "fetched": "2026-12-20T19:10:44+00:00",
+    "fetched": "2026-12-20T23:16:16+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 15,
-      "icon": "🌤️",
-      "desc": "Mainly clear",
-      "wind": 3
+      "temp": 29,
+      "icon": "☀️",
+      "desc": "Clear",
+      "wind": 9
     },
     "days": [
       {
         "day": "Today",
         "min": 15,
         "max": 36,
-        "icon": "🌤️",
-        "desc": "Mainly clear",
-        "rain": 6
+        "icon": "⛅",
+        "desc": "Partly cloudy",
+        "rain": 2
       },
       {
         "day": "Tue",
@@ -29,7 +29,7 @@
         "max": 38,
         "icon": "⛅",
         "desc": "Partly cloudy",
-        "rain": 2
+        "rain": 0
       },
       {
         "day": "Wed",
@@ -37,7 +37,7 @@
         "max": 30,
         "icon": "⛈️",
         "desc": "Thunderstorm",
-        "rain": 96
+        "rain": 100
       }
     ]
   },
@@ -72,45 +72,45 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 72491.0,
-        "pct": -0.03
+        "price": 71548.0,
+        "pct": -1.76
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2402.28,
-        "pct": 0.5
+        "price": 2375.71,
+        "pct": -1.58
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "Kat Dennings Says a Studio Exec Oversaw Her ‘Nick & Norah’s Infinite Playlist’ Costume Fitting to ‘Make Sure I Didn’t Look Too Fat’: ‘They Didn’t Want’ My ‘Upper Arms’ On Screen",
+      "title": "‘Real Housewives of Beverly Hills’ Star Bozoma Saint John Hospitalized After Falling 3 Stories During Honeymoon: ‘It’s a Miracle I Survived’",
       "when": "20 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/kat-dennings-nick-norahs-infinite-playlist-costume-fat-1236980610/"
+      "url": "https://variety.com/2026/tv/news/real-housewives-beverly-hills-bozoma-saint-john-hospitalized-1236980784/"
     },
     {
       "cat": "Film/TV",
-      "title": "‘Dune: Part Three’ Artisans Built a 300-Foot Sandworm in the Abu Dhabi Desert",
+      "title": "‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Listen to Him’",
       "when": "20 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/artisans/features/dune-3-300-foot-sandworm-1236978188/"
+      "url": "https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-direction-onset-1236980745/"
     },
     {
       "cat": "Film/TV",
-      "title": "Willie Geist Delivers Emotional Goodbye to ‘Morning Joe’ After 20 Years: It’s ‘Not a Job, It’s a Life’",
+      "title": "Olivia Rodrigo’s ‘You Seem Pretty Sad for a Girl So in Love’ Becomes Longest-Running No. 1 Album of 2026",
       "when": "20 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/willie-geist-emotional-goodbye-morning-joe-20-years-1236980552/"
+      "url": "https://variety.com/2026/music/news/olivia-rodrigo-you-seem-pretty-sad-longest-at-no-1-in-2026-1236980732/"
     },
     {
       "cat": "Film/TV",
-      "title": "Box Office: ‘Avengers: Doomsday’ Assembles Second-Biggest Global Debut Ever With $975 Million",
+      "title": "‘Avengers: Doomsday’ Box Office: All the Records Smashed in Opening Weekend",
       "when": "20 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/box-office/avengers-doomsday-global-box-office-opening-second-biggest-1236980539/"
+      "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-records-opening-weekend-1236980576/"
     },
     {
       "cat": "Trek/Wars",
