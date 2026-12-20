@@ -3,25 +3,25 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-20",
-    "fetched": "2026-12-20T14:14:09+00:00",
+    "fetched": "2026-12-20T19:10:44+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 18,
-      "icon": "☀️",
-      "desc": "Clear",
-      "wind": 2
+      "temp": 15,
+      "icon": "🌤️",
+      "desc": "Mainly clear",
+      "wind": 3
     },
     "days": [
       {
         "day": "Today",
-        "min": 16,
+        "min": 15,
         "max": 36,
         "icon": "🌤️",
         "desc": "Mainly clear",
-        "rain": 16
+        "rain": 6
       },
       {
         "day": "Tue",
@@ -29,7 +29,7 @@
         "max": 38,
         "icon": "⛅",
         "desc": "Partly cloudy",
-        "rain": 4
+        "rain": 2
       },
       {
         "day": "Wed",
@@ -37,7 +37,7 @@
         "max": 30,
         "icon": "⛈️",
         "desc": "Thunderstorm",
-        "rain": 95
+        "rain": 96
       }
     ]
   },
@@ -72,45 +72,45 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 71919.0,
-        "pct": -1.69
+        "price": 72491.0,
+        "pct": -0.03
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2381.5,
-        "pct": -1.53
+        "price": 2402.28,
+        "pct": 0.5
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F—ing Die’",
+      "title": "Kat Dennings Says a Studio Exec Oversaw Her ‘Nick & Norah’s Infinite Playlist’ Costume Fitting to ‘Make Sure I Didn’t Look Too Fat’: ‘They Didn’t Want’ My ‘Upper Arms’ On Screen",
       "when": "20 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/"
+      "url": "https://variety.com/2026/film/news/kat-dennings-nick-norahs-infinite-playlist-costume-fat-1236980610/"
     },
     {
       "cat": "Film/TV",
-      "title": "Timothée Chalamet and Pete Davidson Reunite Their Rap Duo Xan Mob on ‘SNL’ for Variety’s Actors on Actors Parody",
+      "title": "‘Dune: Part Three’ Artisans Built a 300-Foot Sandworm in the Abu Dhabi Desert",
       "when": "20 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/timothee-chalamet-pete-davidson-rap-xan-mob-snl-1236980451/"
+      "url": "https://variety.com/2026/artisans/features/dune-3-300-foot-sandworm-1236978188/"
     },
     {
       "cat": "Film/TV",
-      "title": "Timothée Chalamet’s ‘SNL’ Monologue Crashed by Michael B. Jordan, Tina Fey and Jason Momoa; ‘Dune’ Star Recaps Getting ‘Feelings Hurt at The Oscars’",
+      "title": "Willie Geist Delivers Emotional Goodbye to ‘Morning Joe’ After 20 Years: It’s ‘Not a Job, It’s a Life’",
       "when": "20 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/timothee-chalamets-snl-monologue-michael-b-jordan-tina-fey-1236980439/"
+      "url": "https://variety.com/2026/tv/news/willie-geist-emotional-goodbye-morning-joe-20-years-1236980552/"
     },
     {
       "cat": "Film/TV",
-      "title": "Pete Davidson Returns to ‘SNL’ as Howard Lutnick, Mocks Trump: ‘Once the Epstein Files Are Released, His Privates Will Be Public’",
+      "title": "Box Office: ‘Avengers: Doomsday’ Assembles Second-Biggest Global Debut Ever With $975 Million",
       "when": "20 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/pete-davidson-snl-howard-lutnick-mocks-trump-1236980437/"
+      "url": "https://variety.com/2026/film/box-office/avengers-doomsday-global-box-office-opening-second-biggest-1236980539/"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "6h ago",
+      "pushed": "4h ago",
       "lang": "HTML",
       "commit": ""
     },
