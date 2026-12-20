@@ -2,17 +2,17 @@
   "meta": {
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
-    "updated": "2026-12-19",
-    "fetched": "2026-12-19T22:53:15+00:00",
+    "updated": "2026-12-20",
+    "fetched": "2026-12-20T01:45:27+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 19,
+      "temp": 27,
       "icon": "☀️",
       "desc": "Clear",
-      "wind": 2
+      "wind": 5
     },
     "days": [
       {
@@ -29,7 +29,7 @@
         "max": 36,
         "icon": "🌤️",
         "desc": "Mainly clear",
-        "rain": 6
+        "rain": 10
       },
       {
         "day": "Tue",
@@ -37,7 +37,7 @@
         "max": 38,
         "icon": "⛅",
         "desc": "Partly cloudy",
-        "rain": 2
+        "rain": 4
       }
     ]
   },
@@ -72,18 +72,32 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 72994.0,
-        "pct": 3.14
+        "price": 72700.0,
+        "pct": -0.26
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2415.14,
-        "pct": 2.6
+        "price": 2420.43,
+        "pct": -0.12
       }
     ]
   },
   "releases": [
+    {
+      "cat": "Film/TV",
+      "title": "Denis Villeneuve Says ‘Dune 3’ Has ‘No AI,’ But He Doesn’t Judge Directors Who Use It: If It’s ‘An Extension of Human Creativity, That’s OK’",
+      "when": "20 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/news/denis-villeneuve-dune-3-uses-no-ai-1236980286/"
+    },
+    {
+      "cat": "Film/TV",
+      "title": "Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for ‘Dune’: ‘I Know I Did Disney Before, But I Can Do Other Things!’",
+      "when": "20 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/news/zendaya-dune-denis-villeneuve-euphoria-auditioning-disney-1236980202/"
+    },
     {
       "cat": "Film/TV",
       "title": "John Leguizamo Didn’t Watch ‘You Can See Everything’ Because It’s ‘Journalistically Compromised’ and Elizabeth Holmes Is a ‘Sociopath’",
@@ -97,20 +111,6 @@
       "when": "19 Dec",
       "source": "Variety",
       "url": "https://variety.com/2026/shopping/news/how-to-watch-haney-vs-paro-dazn-boxing-live-online-1236976083/"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "Scarlett Johansson Signed on for ‘Batman 2’ Because She’d ‘Been Trying’ to Work With Robert Pattinson ‘For a Long Time’ and Said: ‘Maybe This Is Our Moment’",
-      "when": "19 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917/"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "Justin Timberlake ‘Didn’t Have Final Cut’ of His Documentary and Wasn’t ‘Happy’ When He First Watched It, Says Director: ‘He Definitely Wanted Some Things Out’",
-      "when": "19 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/music/news/justin-timberlake-final-cut-documentary-wasnt-happy-1236979910/"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "3h ago",
+      "pushed": "2h ago",
       "lang": "HTML",
       "commit": ""
     },
