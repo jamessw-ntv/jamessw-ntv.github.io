@@ -3,40 +3,40 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-21",
-    "fetched": "2026-12-21T04:58:15+00:00",
+    "fetched": "2026-12-21T12:48:08+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 36,
-      "icon": "🌤️",
-      "desc": "Mainly clear",
-      "wind": 14
+      "temp": 26,
+      "icon": "☀️",
+      "desc": "Clear",
+      "wind": 10
     },
     "days": [
       {
         "day": "Today",
         "min": 15,
         "max": 36,
-        "icon": "🌤️",
-        "desc": "Mainly clear",
-        "rain": 6
+        "icon": "⛅",
+        "desc": "Partly cloudy",
+        "rain": 2
       },
       {
         "day": "Tue",
         "min": 24,
-        "max": 38,
-        "icon": "⛅",
-        "desc": "Partly cloudy",
+        "max": 37,
+        "icon": "🌤️",
+        "desc": "Mainly clear",
         "rain": 0
       },
       {
         "day": "Wed",
         "min": 11,
         "max": 30,
-        "icon": "⛈️",
-        "desc": "Thunderstorm",
+        "icon": "🌦️",
+        "desc": "Heavy showers",
         "rain": 100
       }
     ]
@@ -72,45 +72,45 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 70350.0,
-        "pct": -1.93
+        "price": 69619.0,
+        "pct": -3.19
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2325.11,
-        "pct": -2.65
+        "price": 2301.25,
+        "pct": -4.26
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "How a Comedian Scammed the Monarchy and Became Prince of Cambodia",
+      "title": "U.K. Court Rejects Performers Union Equity’s Bid to Label Casting Platform Spotlight an Employment Agency",
       "when": "21 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/oobah-butler-prince-of-cambodia-1236980449/"
+      "url": "https://variety.com/2026/biz/news/uk-court-rejects-equity-bid-label-spotlight-employment-agency-1236981201/"
     },
     {
       "cat": "Film/TV",
-      "title": "Frankie Valli, Singer With The Four Seasons Who Had Hits With ‘Sherry,’ ‘Big Girls Don’t Cry,’ Dies at 92",
+      "title": "Stockfish Festival Bows Residency and Looks to Latin America Under New Industry Head Tania Zarak Quintana",
       "when": "21 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/music/news/frankie-valli-dead-dies-four-seasons-singer-1236981048/"
+      "url": "https://variety.com/2026/film/global/stockfish-festival-residency-mexico-u-s-iceland-1236980741/"
     },
     {
       "cat": "Film/TV",
-      "title": "Randeep Hooda Makes South Indian Debut With Kannada Film ‘Paraak’ Opposite Sriimurali (EXCLUSIVE)",
+      "title": "‘The Ground Beneath Our Feet’ Review: Icelandic Documentary Is an Intimate, Impressionistic Look at the Last Phase of Life",
       "when": "21 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/randeep-hooda-south-indian-debut-kannada-film-paraak-1236980507/"
+      "url": "https://variety.com/2026/film/reviews/the-ground-beneath-our-feet-review-1236973287/"
     },
     {
       "cat": "Film/TV",
-      "title": "Lance Henriksen, Star of ‘Aliens,’ ‘Millennium,’ Dies at 86",
+      "title": "‘Squid Game’ Star Lee Jung-jae’s Artist Company Teams With Former Alibaba Entertainment Chief Fan Luyuan on Korea-China Joint Venture",
       "when": "21 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/lance-henriksen-dead-aliens-millennium-1236981004/"
+      "url": "https://variety.com/2026/film/news/squid-game-lee-jung-jae-ex-alibaba-chief-fan-luyuan-china-jv-1236981173/"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "5h ago",
+      "pushed": "7h ago",
       "lang": "HTML",
       "commit": ""
     },
