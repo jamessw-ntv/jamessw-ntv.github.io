@@ -3,41 +3,41 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-21",
-    "fetched": "2026-12-21T12:48:08+00:00",
+    "fetched": "2026-12-21T21:35:32+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 26,
+      "temp": 29,
       "icon": "☀️",
       "desc": "Clear",
-      "wind": 10
+      "wind": 15
     },
     "days": [
       {
         "day": "Today",
-        "min": 15,
-        "max": 36,
-        "icon": "⛅",
-        "desc": "Partly cloudy",
-        "rain": 2
-      },
-      {
-        "day": "Tue",
         "min": 24,
         "max": 37,
-        "icon": "🌤️",
-        "desc": "Mainly clear",
+        "icon": "⛅",
+        "desc": "Partly cloudy",
         "rain": 0
       },
       {
         "day": "Wed",
-        "min": 11,
+        "min": 12,
         "max": 30,
         "icon": "🌦️",
         "desc": "Heavy showers",
         "rain": 100
+      },
+      {
+        "day": "Thu",
+        "min": 11,
+        "max": 16,
+        "icon": "🌦️",
+        "desc": "Drizzle",
+        "rain": 80
       }
     ]
   },
@@ -72,45 +72,52 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 69619.0,
-        "pct": -3.19
+        "price": 69042.0,
+        "pct": -4.37
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2301.25,
-        "pct": -4.26
+        "price": 2269.66,
+        "pct": -5.27
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "U.K. Court Rejects Performers Union Equity’s Bid to Label Casting Platform Spotlight an Employment Agency",
+      "title": "Tom Holland Bashes ‘Spider-Man: Brand New Day’ Test Screenings for Making the Movie ‘Horrendous’",
       "when": "21 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/biz/news/uk-court-rejects-equity-bid-label-spotlight-employment-agency-1236981201/"
+      "url": "https://variety.com/2026/film/news/tom-holland-spider-man-brand-new-day-test-screenings-horrendous-1236981388/"
     },
     {
       "cat": "Film/TV",
-      "title": "Stockfish Festival Bows Residency and Looks to Latin America Under New Industry Head Tania Zarak Quintana",
+      "title": "‘Ebenezer’ Prosthetics, Hair and Makeup Designers Break Down Johnny Depp and the Ghosts’ Looks",
       "when": "21 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/global/stockfish-festival-residency-mexico-u-s-iceland-1236980741/"
+      "url": "https://variety.com/2026/artisans/news/ebenezer-prosthetics-hair-makeup-johnny-depp-ghosts-1236978937/"
     },
     {
       "cat": "Film/TV",
-      "title": "‘The Ground Beneath Our Feet’ Review: Icelandic Documentary Is an Intimate, Impressionistic Look at the Last Phase of Life",
+      "title": "‘Family Guy,’ ‘Bob’s Burgers’ and ‘American Dad’ Set 2027 Release Dates on Fox After Skipping Fall",
       "when": "21 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/reviews/the-ground-beneath-our-feet-review-1236973287/"
+      "url": "https://variety.com/2026/tv/news/family-guy-bobs-burgers-american-dad-2027-release-dates-1236981624/"
     },
     {
       "cat": "Film/TV",
-      "title": "‘Squid Game’ Star Lee Jung-jae’s Artist Company Teams With Former Alibaba Entertainment Chief Fan Luyuan on Korea-China Joint Venture",
+      "title": "Skydance’s Makan Delrahim Sets Legal Leadership Team, Says ‘Top Priority’ Will Be ‘Incorporating AI Into Our Work’",
       "when": "21 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/squid-game-lee-jung-jae-ex-alibaba-chief-fan-luyuan-china-jv-1236981173/"
+      "url": "https://variety.com/2026/tv/news/skydance-legal-leadership-team-ai-makan-delrahim-1236981627/"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "‘Star Wars: Ahsoka’ Season 2 Gets Special Look on Disney Plus",
+      "when": "21 Dec",
+      "source": "SW News Net",
+      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-ahsoka-season-2-gets-special-look-on-disney-plus.html"
     },
     {
       "cat": "Trek/Wars",
@@ -125,13 +132,6 @@
       "when": "19 Dec",
       "source": "SW News Net",
       "url": "https://www.starwarsnewsnet.com/2026/12/dave-filoni-discusses-anakins-key-role-in-ahsoka-season-2.html"
-    },
-    {
-      "cat": "Trek/Wars",
-      "title": "Eeko-Dio Daki – ‘Star Wars’ Character Spotlight",
-      "when": "19 Dec",
-      "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/12/eeko-dio-daki-star-wars-character-spotlight.html"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "7h ago",
+      "pushed": "8h ago",
       "lang": "HTML",
       "commit": ""
     },
