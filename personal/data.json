@@ -3,22 +3,22 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-22",
-    "fetched": "2026-12-22T19:00:50+00:00",
+    "fetched": "2026-12-22T23:45:02+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 20,
+      "temp": 18,
       "icon": "🌦️",
-      "desc": "Showers",
-      "wind": 3
+      "desc": "Drizzle",
+      "wind": 15
     },
     "days": [
       {
         "day": "Today",
         "min": 12,
-        "max": 30,
+        "max": 28,
         "icon": "🌦️",
         "desc": "Showers",
         "rain": 100
@@ -29,15 +29,15 @@
         "max": 16,
         "icon": "🌦️",
         "desc": "Drizzle",
-        "rain": 53
+        "rain": 45
       },
       {
         "day": "Fri",
         "min": 11,
-        "max": 21,
+        "max": 22,
         "icon": "☁️",
         "desc": "Overcast",
-        "rain": 2
+        "rain": 8
       }
     ]
   },
@@ -72,45 +72,45 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 69581.0,
-        "pct": 0.79
+        "price": 73706.0,
+        "pct": 6.45
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2264.99,
-        "pct": -0.26
+        "price": 2375.36,
+        "pct": 3.93
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "CNN Renews ‘Have I Got News For You’ With Expanded Sixth Season",
+      "title": "‘Tomb Raider: Legacy of Atlantis’ Star on Reloading Croft Manor for Remake, How Lara’s Origin Story Is a ‘Perfect Swan Dive’ Into ‘Catalyst’ Game",
       "when": "22 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/cnn-have-i-got-news-for-you-renews-expanded-sixth-season-1236982432/"
+      "url": "https://variety.com/2026/gaming/news/tomb-raider-legacy-of-atlantis-lara-croft-manor-catalyst-1236983098/"
     },
     {
       "cat": "Film/TV",
-      "title": "Sundance-Bound ‘Memorial,’ Starring ‘Sirat’s’ Sergi López, Picked Up by Films Boutique (EXCLUSIVE)",
+      "title": "MCU Will ‘Simplify Down to a Singular Universe’ After ‘Avengers: Secret Wars’ Reset, Vows Marvel Boss Kevin Feige",
       "when": "22 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/global/sergi-perez-memorial-sergi-lopez-films-boutique-sundance-1236982914/"
+      "url": "https://variety.com/2026/film/news/mcu-simplify-one-universe-avengers-secret-wars-reset-kevin-feige-1236983205/"
     },
     {
       "cat": "Film/TV",
-      "title": "Box Office: ‘Jumanji: Open World’ to Battle ‘Avengers: Doomsday’ and ‘Dune 3,’ Aims for $50 Million Christmas Debut",
+      "title": "Lionsgate Used AI to Redub ‘Michael’ After Third Act Was Retooled to Remove Abuse Allegations",
       "when": "22 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/box-office/jumanji-open-world-box-office-avengers-doomsday-dune-3-1236981714/"
+      "url": "https://variety.com/2026/film/news/lionsgate-used-flawless-ai-redub-michael-third-act-retooled-1236983055/"
     },
     {
       "cat": "Film/TV",
-      "title": "Skydance Sent a Handful of Employees Who Took Buyout Offers Too Much Money — and Asked Them to Send It Back",
+      "title": "Taylor Sheridan Refuses to Attend Premieres in Los Angeles Because of Hollywood’s ‘Corrupting, Superficial Nature’",
       "when": "22 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/skydance-employees-asked-to-return-money-buyout-offers-1236982831/"
+      "url": "https://variety.com/2026/tv/news/taylor-sheridan-refuses-la-premieres-hollywood-1236983078/"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "7h ago",
+      "pushed": "4h ago",
       "lang": "HTML",
       "commit": ""
     },
