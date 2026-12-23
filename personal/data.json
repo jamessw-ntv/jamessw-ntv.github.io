@@ -3,7 +3,7 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-23",
-    "fetched": "2026-12-23T13:28:52+00:00",
+    "fetched": "2026-12-23T19:51:52+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
@@ -12,7 +12,7 @@
       "temp": 12,
       "icon": "⛅",
       "desc": "Partly cloudy",
-      "wind": 21
+      "wind": 20
     },
     "days": [
       {
@@ -29,7 +29,7 @@
         "max": 23,
         "icon": "☁️",
         "desc": "Overcast",
-        "rain": 3
+        "rain": 1
       },
       {
         "day": "Sat",
@@ -37,7 +37,7 @@
         "max": 21,
         "icon": "🌦️",
         "desc": "Drizzle",
-        "rain": 45
+        "rain": 57
       }
     ]
   },
@@ -72,45 +72,52 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 72707.0,
-        "pct": 4.61
+        "price": 72389.0,
+        "pct": 3.98
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2335.99,
-        "pct": 3.56
+        "price": 2328.01,
+        "pct": 2.55
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "Ming-Na Wen to be Honored by Society of Voice Arts and Sciences — Film News in Brief",
+      "title": "Clint Eastwood’s Cause of Death Revealed",
       "when": "23 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/awards/news/film-news-in-brief-dec-22-2026-1236983296/"
+      "url": "https://variety.com/2026/film/news/clint-eastwood-cause-of-death-1236983366/"
     },
     {
       "cat": "Film/TV",
-      "title": "Indian ‘Gogglebox’ in the Works as Banijay Asia’s Deepak Dhar Plots New ‘Bigg Boss’ Languages and Season 2 of ‘Monk’ Adaptation ‘Mistry’ (EXCLUSIVE)",
+      "title": "Live Streamer Frndly TV Sets ‘Buy One, Get One Free’ Subscription Offer for the Holidays",
       "when": "23 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/indian-gogglebox-bigg-boss-monk-banijay-asia-1236983582/"
+      "url": "https://variety.com/2026/shopping/news/frndly-tv-streaming-deal-december-2026-subscription-offer-1236983046/"
     },
     {
       "cat": "Film/TV",
-      "title": "‘Gondhal’ Review: India’s Beguiling Oscar Submission Follows an Overnight Ritual",
+      "title": "If I Had an Oscar Ballot 2027: A Child’s Courage, a Master’s Goodbye and the Year Mothers Ruled the Movies",
       "when": "23 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/gondhal-review-1236976010/"
+      "url": "https://variety.com/2026/film/awards/if-i-had-an-oscar-ballot-2027-josephine-andrew-garfield-1236983888/"
     },
     {
       "cat": "Film/TV",
-      "title": "Bollywood Star Govinda Confirmed for ‘Alliance’ Season 2 as Prime Video Unveils First Look (EXCLUSIVE)",
+      "title": "Where to Stream Clint Eastwood’s Biggest Movies",
       "when": "23 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/govinda-alliance-season-2-first-look-1236983512/"
+      "url": "https://variety.com/2026/film/news/where-to-stream-clint-eastwood-movies-1236983821/"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "‘Knights of the Old Republic II’ Remake “More Likely Than Not”, According to Saber CEO",
+      "when": "23 Dec",
+      "source": "SW News Net",
+      "url": "https://www.starwarsnewsnet.com/2026/12/knights-of-the-old-republic-ii-remake-more-likely-than-not-according-to-saber-ceo.html"
     },
     {
       "cat": "Trek/Wars",
@@ -125,13 +132,6 @@
       "when": "22 Dec",
       "source": "SW News Net",
       "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-ahsoka-season-2-gets-special-look-on-disney-plus.html"
-    },
-    {
-      "cat": "Trek/Wars",
-      "title": "‘Rogue One’ Director Gareth Edwards Reminisces About Capturing Key Moments 10 Years Later",
-      "when": "22 Dec",
-      "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/12/rogue-one-director-gareth-edwards-reminisces-about-capturing-key-moments-10-years-later.html"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "7h ago",
+      "pushed": "6h ago",
       "lang": "HTML",
       "commit": ""
     },
