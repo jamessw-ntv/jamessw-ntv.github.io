@@ -3,41 +3,41 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-23",
-    "fetched": "2026-12-23T05:37:44+00:00",
+    "fetched": "2026-12-23T13:28:52+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 14,
-      "icon": "🌦️",
-      "desc": "Drizzle",
-      "wind": 27
+      "temp": 12,
+      "icon": "⛅",
+      "desc": "Partly cloudy",
+      "wind": 21
     },
     "days": [
       {
         "day": "Today",
         "min": 11,
-        "max": 28,
-        "icon": "🌦️",
-        "desc": "Showers",
-        "rain": 100
-      },
-      {
-        "day": "Thu",
-        "min": 11,
         "max": 16,
         "icon": "🌦️",
         "desc": "Drizzle",
-        "rain": 46
+        "rain": 42
       },
       {
         "day": "Fri",
         "min": 11,
-        "max": 22,
+        "max": 23,
         "icon": "☁️",
         "desc": "Overcast",
-        "rain": 6
+        "rain": 3
+      },
+      {
+        "day": "Sat",
+        "min": 13,
+        "max": 21,
+        "icon": "🌦️",
+        "desc": "Drizzle",
+        "rain": 45
       }
     ]
   },
@@ -72,45 +72,45 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 72413.0,
-        "pct": 4.51
+        "price": 72707.0,
+        "pct": 4.61
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2337.02,
-        "pct": 3.48
+        "price": 2335.99,
+        "pct": 3.56
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "Charli xcx Denies Sky Ferreira’s Claims Over ‘Chains of Love’ Song Origins: ‘It’s Hurtful and Destructive’",
+      "title": "Ming-Na Wen to be Honored by Society of Voice Arts and Sciences — Film News in Brief",
       "when": "23 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/music/news/charli-xcx-denies-sky-ferreira-claims-chains-of-love-origin-1236983367/"
+      "url": "https://variety.com/2026/awards/news/film-news-in-brief-dec-22-2026-1236983296/"
     },
     {
       "cat": "Film/TV",
-      "title": "Inside ‘Timberlake’: How Fisher Stevens Convinced Justin Timberlake to Open Up About Britney Spears, Janet Jackson and His Most Private Experiences",
+      "title": "Indian ‘Gogglebox’ in the Works as Banijay Asia’s Deepak Dhar Plots New ‘Bigg Boss’ Languages and Season 2 of ‘Monk’ Adaptation ‘Mistry’ (EXCLUSIVE)",
       "when": "23 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/music/news/timberlake-director-justin-trust-sexual-abuse-dui-1236983147/"
+      "url": "https://variety.com/2026/tv/news/indian-gogglebox-bigg-boss-monk-banijay-asia-1236983582/"
     },
     {
       "cat": "Film/TV",
-      "title": "Clint Eastwood Dies: Tributes From Spielberg, Schwarzenegger, Viola Davis and More Praise ‘One of the Greatest Stars of All Time’",
+      "title": "‘Gondhal’ Review: India’s Beguiling Oscar Submission Follows an Overnight Ritual",
       "when": "23 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/clint-eastwood-dies-tributes-spielberg-schwarzenegger-1236983371/"
+      "url": "https://variety.com/2026/film/news/gondhal-review-1236976010/"
     },
     {
       "cat": "Film/TV",
-      "title": "Clint Eastwood’s Career in Photos: From ‘Fistful of Dollars,‘ ’Dirty Harry’ and More",
+      "title": "Bollywood Star Govinda Confirmed for ‘Alliance’ Season 2 as Prime Video Unveils First Look (EXCLUSIVE)",
       "when": "23 Dec",
       "source": "Variety",
-      "url": "https://variety.com/lists/clint-eastwood-career-photos-fistful-of-dollars-dirty-harry/"
+      "url": "https://variety.com/2026/tv/news/govinda-alliance-season-2-first-look-1236983512/"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "5h ago",
+      "pushed": "7h ago",
       "lang": "HTML",
       "commit": ""
     },
