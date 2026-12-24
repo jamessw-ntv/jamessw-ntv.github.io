@@ -3,41 +3,41 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-24",
-    "fetched": "2026-12-24T13:36:14+00:00",
+    "fetched": "2026-12-24T19:52:39+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
       "temp": 12,
-      "icon": "🌤️",
-      "desc": "Mainly clear",
-      "wind": 10
+      "icon": "☀️",
+      "desc": "Clear",
+      "wind": 11
     },
     "days": [
       {
         "day": "Today",
         "min": 11,
-        "max": 23,
+        "max": 22,
         "icon": "☁️",
         "desc": "Overcast",
-        "rain": 18
+        "rain": 8
       },
       {
         "day": "Sat",
         "min": 14,
-        "max": 21,
+        "max": 20,
         "icon": "🌦️",
-        "desc": "Showers",
-        "rain": 67
+        "desc": "Drizzle",
+        "rain": 69
       },
       {
         "day": "Sun",
         "min": 16,
-        "max": 22,
+        "max": 23,
         "icon": "🌦️",
         "desc": "Drizzle",
-        "rain": 51
+        "rain": 62
       }
     ]
   },
@@ -72,45 +72,52 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 74569.0,
-        "pct": 3.15
+        "price": 74119.0,
+        "pct": 2.37
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2407.41,
-        "pct": 3.57
+        "price": 2351.51,
+        "pct": 1.03
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "Russell Brand’s Production Company Threatened With Closure",
+      "title": "Gabriel Iglesias on His 10th Comedy Special, Staying Out of Politics and His Joke About Being in the Epstein Files",
       "when": "24 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/global/russell-brand-production-company-closure-1236984214/"
+      "url": "https://variety.com/2026/tv/news/gabriel-iglesias-netflix-special-epstein-files-joke-1236984346/"
     },
     {
       "cat": "Film/TV",
-      "title": "‘Avengers: Doomsday’ and ‘Dune: Part Three’ Push India’s Record Box Office Year Even Higher as Multiplex Execs Bet on Hollywood Growth: ‘The Fandom for Franchises Has Gone to Another Level’",
+      "title": "Peacock’s ‘The Traitors’ Season Premiere and Ariana Grande Concert Film to Get Special Airings on NBC",
       "when": "24 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/box-office/avengers-doomsday-india-record-box-office-year-higher-1236984187/"
+      "url": "https://variety.com/2026/tv/news/ariana-grande-concert-film-traitors-premiere-peacock-nbc-1236984135/"
     },
     {
       "cat": "Film/TV",
-      "title": "‘Emily in Paris’ Star Ashley Park Says Season 6 ‘Doesn’t Feel Like the End’: ‘There’s Always Potential for More’",
+      "title": "‘Werwulf’ Director Robert Eggers on the Movie’s Disturbing Transformation Scene and Why It’s a Great Christmas Film",
       "when": "24 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/emily-in-paris-ashley-park-lily-collins-season-6-1236984156/"
+      "url": "https://variety.com/2026/film/features/werwulf-robert-eggers-transformation-christmas-release-date-1236976810/"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "‘Star Wars’ March 2027 Comics Preview: Doctor Doom Takes on Vader, Ezra Attempts the Impossible, and More",
+      "when": "24 Dec",
+      "source": "SW News Net",
+      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-march-2027-comics-preview-doctor-doom-takes-on-vader-ezra-attempts-the-impossible-and-more.html"
     },
     {
       "cat": "Film/TV",
-      "title": "Taylor Sheridan Refunded Jennifer Lawrence for an Acting Class as a Teen Because She Was Already ‘Perfect’ and ‘Going to Have an Academy Award in 5 Years’",
+      "title": "‘King’ Review: Bollywood’s Emperor Shah Rukh Khan Has No Clothes in A.I. Action Slog",
       "when": "24 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/taylor-sheridan-jennifer-lawrence-acting-lesson-perfect-1236984143/"
+      "url": "https://variety.com/2026/film/news/king-review-1236984165/"
     },
     {
       "cat": "Trek/Wars",
@@ -132,13 +139,6 @@
       "when": "22 Dec",
       "source": "SW News Net",
       "url": "https://www.starwarsnewsnet.com/2026/12/last-week-in-a-galaxy-far-far-away-will-there-be-a-new-ahsoka-trailer-after-all-plus-more-kotor-reveals-and-movie-anniversaries.html"
-    },
-    {
-      "cat": "Trek/Wars",
-      "title": "‘Star Wars: Ahsoka’ Season 2 Gets Special Look on Disney Plus",
-      "when": "22 Dec",
-      "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-ahsoka-season-2-gets-special-look-on-disney-plus.html"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "7h ago",
+      "pushed": "6h ago",
       "lang": "HTML",
       "commit": ""
     },
