@@ -3,25 +3,25 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-24",
-    "fetched": "2026-12-24T00:05:46+00:00",
+    "fetched": "2026-12-24T05:53:27+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 14,
+      "temp": 16,
       "icon": "🌦️",
       "desc": "Drizzle",
-      "wind": 23
+      "wind": 19
     },
     "days": [
       {
         "day": "Today",
         "min": 11,
-        "max": 16,
+        "max": 17,
         "icon": "🌦️",
         "desc": "Drizzle",
-        "rain": 49
+        "rain": 77
       },
       {
         "day": "Fri",
@@ -29,7 +29,7 @@
         "max": 23,
         "icon": "☁️",
         "desc": "Overcast",
-        "rain": 2
+        "rain": 0
       },
       {
         "day": "Sat",
@@ -37,7 +37,7 @@
         "max": 20,
         "icon": "🌦️",
         "desc": "Drizzle",
-        "rain": 61
+        "rain": 75
       }
     ]
   },
@@ -72,38 +72,45 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 72336.0,
-        "pct": -1.87
+        "price": 72974.0,
+        "pct": 0.64
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2346.1,
-        "pct": -1.23
+        "price": 2362.12,
+        "pct": 0.86
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "‘Frisco King’ Scores No. 4 Biggest Paramount+ Launch Ever With 4.8 Million Viewers in Three Days (EXCLUSIVE)",
-      "when": "23 Dec",
+      "title": "‘Emily in Paris’ Star Ashley Park Says Season 6 ‘Doesn’t Feel Like the End’: ‘There’s Always Potential for More’",
+      "when": "24 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/frisco-king-ratings-paramount-plus-1236984096/"
+      "url": "https://variety.com/2026/tv/news/emily-in-paris-ashley-park-lily-collins-season-6-1236984156/"
     },
     {
       "cat": "Film/TV",
-      "title": "Matthew Mercer on ‘Critical Role’ Live-Action Movie Script, Unique ‘Warframe’ Role and What Disney IP He Wants in ‘Kingdom Hearts 4’",
-      "when": "23 Dec",
+      "title": "Taylor Sheridan Refunded Jennifer Lawrence for an Acting Class as a Teen Because She Was Already ‘Perfect’ and ‘Going to Have an Academy Award in 5 Years’",
+      "when": "24 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/gaming/news/matthew-mercer-critical-role-movie-kingdom-hearts-4-warframe-1236983721/"
+      "url": "https://variety.com/2026/film/news/taylor-sheridan-jennifer-lawrence-acting-lesson-perfect-1236984143/"
     },
     {
       "cat": "Film/TV",
-      "title": "Why ‘Timberlake’ Didn’t Rescue Justin Timberlake’s Problematic Reputation",
-      "when": "23 Dec",
+      "title": "Hillary Clinton Had Her Own ‘Home Alone’ Moment When She and Bill ‘Forgot’ Chelsea in Moscow: ‘We Were Saying Goodbye’ and ‘Left Her’ at the Kremlin",
+      "when": "24 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/music/columns/timberlake-finale-review-justin-timberlake-apple-tv-1236984074/"
+      "url": "https://variety.com/2026/film/news/hillary-clinton-home-alone-forgot-chelsea-1236984127/"
+    },
+    {
+      "cat": "Film/TV",
+      "title": "‘Heated Rivalry’ Movie ‘A Kingfisher Christmas’ Wraps Production",
+      "when": "24 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/news/heated-rivalry-movie-kingfisher-christmas-wraps-production-1236984119/"
     },
     {
       "cat": "Trek/Wars",
@@ -111,13 +118,6 @@
       "when": "23 Dec",
       "source": "TrekMovie",
       "url": "https://trekmovie.com/2026/12/23/review-star-trek-deep-space-nine-the-peacemakers-is-a-deep-character-study-with-a-murder-mystery-attached/"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "‘Avengers: Doomsday’ Directors Confront Those Deaths and Bad Reviews: ‘People Forget These Are Kids’ Movies’ and Must Appeal to the ‘10-Year-Old in Us’",
-      "when": "23 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/film/news/avengers-doomsday-directors-bad-reviews-deaths-kids-movie-1236984067/"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "4h ago",
+      "pushed": "5h ago",
       "lang": "HTML",
       "commit": ""
     },
