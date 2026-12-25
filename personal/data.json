@@ -3,41 +3,41 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-25",
-    "fetched": "2026-12-25T05:29:53+00:00",
+    "fetched": "2026-12-25T13:27:12+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 22,
+      "temp": 14,
       "icon": "🌤️",
       "desc": "Mainly clear",
-      "wind": 16
+      "wind": 19
     },
     "days": [
       {
         "day": "Today",
-        "min": 10,
-        "max": 23,
-        "icon": "☁️",
-        "desc": "Overcast",
-        "rain": 8
-      },
-      {
-        "day": "Sat",
-        "min": 14,
-        "max": 20,
+        "min": 13,
+        "max": 21,
         "icon": "🌦️",
-        "desc": "Showers",
-        "rain": 79
+        "desc": "Drizzle",
+        "rain": 90
       },
       {
         "day": "Sun",
-        "min": 15,
-        "max": 23,
+        "min": 16,
+        "max": 24,
         "icon": "🌦️",
         "desc": "Drizzle",
-        "rain": 63
+        "rain": 61
+      },
+      {
+        "day": "Mon",
+        "min": 15,
+        "max": 31,
+        "icon": "🌫️",
+        "desc": "Fog",
+        "rain": 0
       }
     ]
   },
@@ -72,45 +72,52 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 76140.0,
-        "pct": 4.75
+        "price": 75933.0,
+        "pct": 2.0
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2408.77,
-        "pct": 2.05
+        "price": 2431.85,
+        "pct": 1.18
       }
     ]
   },
   "releases": [
+    {
+      "cat": "Trek/Wars",
+      "title": "Lumpawaroo – ‘Star Wars’ Character Spotlight",
+      "when": "25 Dec",
+      "source": "SW News Net",
+      "url": "https://www.starwarsnewsnet.com/2026/12/lumpawaroo-star-wars-character-spotlight.html"
+    },
+    {
+      "cat": "Film/TV",
+      "title": "‘Bridgerton’ Season 5 First Look: Francesca and Michaela’s Love Story Gets May Release Date, All Episodes Dropping at Once",
+      "when": "25 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/tv/news/bridgerton-season-5-first-look-photos-may-release-date-francesca-1236982876/"
+    },
+    {
+      "cat": "Film/TV",
+      "title": "‘Harry Potter’ Premiere Adds Flashback to Voldemort Killing Harry’s Parents, Ron and Hermione’s Home Lives and More New Scenes",
+      "when": "25 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/tv/news/harry-potter-premiere-voldemort-flashback-hermione-parents-1236983042/"
+    },
+    {
+      "cat": "Film/TV",
+      "title": "‘One-Punch Man’ Season 3 Part 2 Lands at Crunchyroll, Disney+, Hulu and Netflix as Viz Media Unveils International Streaming Plans (EXCLUSIVE)",
+      "when": "25 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/tv/news/one-punch-man-season-3-part-2-streaming-homes-outside-japan-1236984228/"
+    },
     {
       "cat": "Film/TV",
       "title": "‘Frieren’ Star Ichinose Kana to Lead Viz Media Anime of Julietta Suzuki’s ‘Otaku Vampire’s Love Bite’ (EXCLUSIVE)",
       "when": "24 Dec",
       "source": "Variety",
       "url": "https://variety.com/2026/tv/news/frieren-star-ichinose-kana-otaku-vampires-love-bite-anime-1236981188/"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "Au Revoir, ‘Emily in Paris’: Why Netflix’s Unrepentant Ode to Capitalism Was, Unfortunately, the Show of Our Time",
-      "when": "24 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/tv/columns/emily-in-paris-series-finale-review-netflix-1236983207/"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "‘Harry Potter’ Takes Over the HBO Max App With New Features (EXCLUSIVE)",
-      "when": "24 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/tv/global/harry-potter-hbo-max-app-features-profiles-1236984298/"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "Gabriel Iglesias on His 10th Comedy Special, Staying Out of Politics and His Joke About Being in the Epstein Files",
-      "when": "24 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/gabriel-iglesias-netflix-special-epstein-files-joke-1236984346/"
     },
     {
       "cat": "Trek/Wars",
@@ -132,13 +139,6 @@
       "when": "23 Dec",
       "source": "SW News Net",
       "url": "https://www.starwarsnewsnet.com/2026/12/knights-of-the-old-republic-ii-remake-more-likely-than-not-according-to-saber-ceo.html"
-    },
-    {
-      "cat": "Trek/Wars",
-      "title": "Last Week, In a Galaxy Far, Far Away: Will There Be a New ‘Ahsoka’ Trailer After All?, Plus More ‘KOTOR’ Reveals and Movie Anniversaries",
-      "when": "22 Dec",
-      "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/12/last-week-in-a-galaxy-far-far-away-will-there-be-a-new-ahsoka-trailer-after-all-plus-more-kotor-reveals-and-movie-anniversaries.html"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "5h ago",
+      "pushed": "7h ago",
       "lang": "HTML",
       "commit": ""
     },
