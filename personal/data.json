@@ -3,38 +3,38 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-26",
-    "fetched": "2026-12-26T05:26:46+00:00",
+    "fetched": "2026-12-26T12:45:12+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 20,
-      "icon": "🌦️",
-      "desc": "Drizzle",
-      "wind": 18
+      "temp": 18,
+      "icon": "☁️",
+      "desc": "Overcast",
+      "wind": 14
     },
     "days": [
       {
         "day": "Today",
         "min": 14,
-        "max": 21,
+        "max": 20,
         "icon": "🌦️",
         "desc": "Drizzle",
-        "rain": 92
+        "rain": 95
       },
       {
         "day": "Sun",
-        "min": 16,
+        "min": 17,
         "max": 24,
         "icon": "🌦️",
         "desc": "Drizzle",
-        "rain": 43
+        "rain": 22
       },
       {
         "day": "Mon",
-        "min": 15,
-        "max": 33,
+        "min": 16,
+        "max": 32,
         "icon": "🌫️",
         "desc": "Fog",
         "rain": 0
@@ -72,18 +72,25 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 75072.0,
-        "pct": -1.32
+        "price": 75439.0,
+        "pct": -2.24
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2390.49,
-        "pct": -0.69
+        "price": 2408.33,
+        "pct": -2.41
       }
     ]
   },
   "releases": [
+    {
+      "cat": "Film/TV",
+      "title": "Shah Rukh Khan’s ‘King’ to Lose Sequence Following Legal Notice, Runtime Also Reduced as Indian Politician Attacks Film",
+      "when": "26 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527/"
+    },
     {
       "cat": "Film/TV",
       "title": "Savannah Guthrie Remembers Her Mother in Christmas Eve Message: ‘A Hole in Our Hearts That Will Never Be Filled’",
@@ -104,13 +111,6 @@
       "when": "25 Dec",
       "source": "Variety",
       "url": "https://variety.com/2026/tv/news/rick-du-brow-dead-tv-columnist-upi-la-times-herald-examiner-1236984437/"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "‘Harry Potter’ Star Nick Frost on Reimagining Hagrid, His 7’5” Body Double and Finding the Right ‘You’re a Wizard, Harry’ Delivery",
-      "when": "25 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/nick-frost-harry-potter-hagrid-body-double-youre-a-wizard-1236981679/"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "5h ago",
+      "pushed": "7h ago",
       "lang": "HTML",
       "commit": ""
     },
