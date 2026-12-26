@@ -3,22 +3,22 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-26",
-    "fetched": "2026-12-26T17:58:25+00:00",
+    "fetched": "2026-12-26T21:36:41+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 17,
-      "icon": "☁️",
-      "desc": "Overcast",
-      "wind": 2
+      "temp": 18,
+      "icon": "🌫️",
+      "desc": "Fog",
+      "wind": 8
     },
     "days": [
       {
         "day": "Today",
         "min": 17,
-        "max": 24,
+        "max": 25,
         "icon": "🌦️",
         "desc": "Drizzle",
         "rain": 43
@@ -34,7 +34,7 @@
       {
         "day": "Tue",
         "min": 18,
-        "max": 35,
+        "max": 34,
         "icon": "☁️",
         "desc": "Overcast",
         "rain": 0
@@ -72,45 +72,45 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 75619.0,
-        "pct": -0.06
+        "price": 75322.0,
+        "pct": -1.2
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2416.49,
-        "pct": 0.41
+        "price": 2404.73,
+        "pct": -0.97
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "Aaron Taylor-Johnson Spent 4 Hours Putting on His ‘Werwulf’ Prosthetic Head and Torso; Makeup Team Used 30 Liters of Blood for the Movie",
+      "title": "Doja Cat Drops Surprise ‘Girljunk Mixtape’ Featuring Leaks and Unreleased Tracks",
       "when": "26 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/aaron-taylor-johnson-werwulf-prosthetic-makeup-team-1236978828/"
+      "url": "https://variety.com/2026/music/news/doja-cat-surprise-girljunk-mixtape-leaks-unreleased-tracks-1236984596/"
     },
     {
       "cat": "Film/TV",
-      "title": "‘Harry Potter’ Star Bel Powley on Aunt Petunia’s Relationship With Lily, Wearing Emma Corrin’s Princess Diana Wig and That Episode 1 F-Bomb",
+      "title": "J.K. Rowling Praises Paapa Essiedu for ‘Perfectly’ Embodying Severus Snape and Defends His ‘Harry Potter’ Casting: I Only ‘Created the Character… but What Do I Know?’",
       "when": "26 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/global/harry-potter-bel-powley-aunt-petunia-lily-1236982749/"
+      "url": "https://variety.com/2026/tv/news/j-k-rowling-praises-pappa-essiedu-snape-harry-potter-1236984567/"
     },
     {
       "cat": "Film/TV",
-      "title": "Christmas Box Office: ‘Avengers: Doomsday’ Remains No. 1 as ‘Jumanji 3’ Powers to $25.8 Million Opening Day",
+      "title": "‘Werwulf’ Composer on Using Medieval Instruments to Create an ‘Otherworldly’ Sound and Re-Teaming With Robert Eggers on ‘Romeo & Juliet’: ‘It’s Night and Day’",
       "when": "26 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-jumanji-3-1236984538/"
+      "url": "https://variety.com/2026/artisans/features/werwulf-composer-on-robert-eggers-inspirations-next-project-1236982752/"
     },
     {
       "cat": "Film/TV",
-      "title": "Shah Rukh Khan Speaks Out as ‘King’ Loses Sequence Following Legal Notice and Indian Politicians’ Attack",
+      "title": "‘Emily in Paris’ Cast on the Happy Couples’ Futures, Revisiting ‘Touching’ Moments and Saying Au Revoir: ‘We Were Playful and Cheeky One Last Time’",
       "when": "26 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527/"
+      "url": "https://variety.com/2026/tv/news/emily-in-paris-series-finale-how-it-ends-1236977331/"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "5h ago",
+      "pushed": "3h ago",
       "lang": "HTML",
       "commit": ""
     },
