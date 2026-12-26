@@ -2,26 +2,26 @@
   "meta": {
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
-    "updated": "2026-12-25",
-    "fetched": "2026-12-25T23:49:14+00:00",
+    "updated": "2026-12-26",
+    "fetched": "2026-12-26T05:26:46+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 18,
+      "temp": 20,
       "icon": "🌦️",
       "desc": "Drizzle",
-      "wind": 23
+      "wind": 18
     },
     "days": [
       {
         "day": "Today",
         "min": 14,
-        "max": 19,
-        "icon": "🌧️",
-        "desc": "Rain",
-        "rain": 98
+        "max": 21,
+        "icon": "🌦️",
+        "desc": "Drizzle",
+        "rain": 92
       },
       {
         "day": "Sun",
@@ -29,12 +29,12 @@
         "max": 24,
         "icon": "🌦️",
         "desc": "Drizzle",
-        "rain": 57
+        "rain": 43
       },
       {
         "day": "Mon",
-        "min": 17,
-        "max": 32,
+        "min": 15,
+        "max": 33,
         "icon": "🌫️",
         "desc": "Fog",
         "rain": 0
@@ -72,14 +72,14 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 76634.0,
-        "pct": 1.38
+        "price": 75072.0,
+        "pct": -1.32
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2439.7,
-        "pct": 1.81
+        "price": 2390.49,
+        "pct": -0.69
       }
     ]
   },
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "4h ago",
+      "pushed": "5h ago",
       "lang": "HTML",
       "commit": ""
     },
