@@ -3,22 +3,22 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-27",
-    "fetched": "2026-12-27T15:58:45+00:00",
+    "fetched": "2026-12-27T20:30:02+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 17,
-      "icon": "☁️",
-      "desc": "Overcast",
+      "temp": 18,
+      "icon": "🌫️",
+      "desc": "Fog",
       "wind": 5
     },
     "days": [
       {
         "day": "Today",
         "min": 17,
-        "max": 32,
+        "max": 33,
         "icon": "🌫️",
         "desc": "Fog",
         "rain": 0
@@ -34,7 +34,7 @@
       {
         "day": "Wed",
         "min": 13,
-        "max": 20,
+        "max": 19,
         "icon": "🌦️",
         "desc": "Drizzle",
         "rain": 49
@@ -72,45 +72,45 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 76466.0,
-        "pct": 1.11
+        "price": 76905.0,
+        "pct": 1.62
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2448.9,
-        "pct": 1.49
+        "price": 2462.41,
+        "pct": 1.93
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "Shah Rukh Khan Speaks Out as ‘King’ Loses Sequence Amid Protests, Legal Notices and Indian Politicians’ Attacks",
+      "title": "Denosh Bennett, ‘Making the Band’ Contestant and Backup Dancer, Dies at 50",
       "when": "27 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527/"
+      "url": "https://variety.com/2026/music/people-news/denosh-bennett-dead-making-the-band-contestant-1236984787/"
     },
     {
       "cat": "Film/TV",
-      "title": "‘Mobile Suit Gundam RG Xarx-Zero’ Unveils New Cast in Second Trailer as Franchise Convention Plans English-Interpreted Livestreams",
+      "title": "Emma Watson Earns Master’s Degree From Oxford as ‘Harry Potter’ TV Series Premieres: This Experience ‘Was a Dream for Me’",
       "when": "27 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/gundam-rg-xarx-zero-trailer-adds-cast-con-stages-stream-live-1236984719/"
+      "url": "https://variety.com/2026/film/news/emma-watson-masters-degree-oxford-harry-potter-premieres-1236984775/"
     },
     {
       "cat": "Film/TV",
-      "title": "‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never Once Justifies Its Existence’",
+      "title": "Uncle Nearest Criminal Charges Shock Entertainment Industry Investors and Associates of Couple at Center of Whiskey Brand Scandal",
       "when": "27 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/harry-potter-divides-critics-hbo-series-reviews-1236984662/"
+      "url": "https://variety.com/2026/biz/news/uncle-nearest-fawn-keith-weaver-charges-fraud-shock-1236984661/"
     },
     {
       "cat": "Film/TV",
-      "title": "Jamie Dornan Had Dinner With Robert Pattinson Before ‘Fifty Shades of Grey’ Was Released and Asked Him: ‘Why Didn’t You Just Do It?’",
-      "when": "26 Dec",
+      "title": "Carrie Fisher Remembered by Daughter Billie Lourd in Emotional Tribute 10 Years After Her Death: ‘There Is No Time Limit on Grief’",
+      "when": "27 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/jamie-dornan-robert-pattinson-fifty-shades-of-grey-1236984634/"
+      "url": "https://variety.com/2026/film/news/carrie-fisher-tribute-billie-lourd-10-years-after-death-1236984762/"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "7h ago",
+      "pushed": "4h ago",
       "lang": "HTML",
       "commit": ""
     },
