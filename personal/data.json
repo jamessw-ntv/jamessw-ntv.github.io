@@ -3,29 +3,21 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-27",
-    "fetched": "2026-12-27T08:32:48+00:00",
+    "fetched": "2026-12-27T15:58:45+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 23,
-      "icon": "☀️",
-      "desc": "Clear",
-      "wind": 7
+      "temp": 17,
+      "icon": "☁️",
+      "desc": "Overcast",
+      "wind": 5
     },
     "days": [
       {
         "day": "Today",
         "min": 17,
-        "max": 26,
-        "icon": "🌦️",
-        "desc": "Showers",
-        "rain": 53
-      },
-      {
-        "day": "Mon",
-        "min": 16,
         "max": 32,
         "icon": "🌫️",
         "desc": "Fog",
@@ -38,6 +30,14 @@
         "icon": "☁️",
         "desc": "Overcast",
         "rain": 0
+      },
+      {
+        "day": "Wed",
+        "min": 13,
+        "max": 20,
+        "icon": "🌦️",
+        "desc": "Drizzle",
+        "rain": 49
       }
     ]
   },
@@ -72,18 +72,32 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 76135.0,
-        "pct": 1.05
+        "price": 76466.0,
+        "pct": 1.11
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2444.98,
-        "pct": 1.73
+        "price": 2448.9,
+        "pct": 1.49
       }
     ]
   },
   "releases": [
+    {
+      "cat": "Film/TV",
+      "title": "Shah Rukh Khan Speaks Out as ‘King’ Loses Sequence Amid Protests, Legal Notices and Indian Politicians’ Attacks",
+      "when": "27 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527/"
+    },
+    {
+      "cat": "Film/TV",
+      "title": "‘Mobile Suit Gundam RG Xarx-Zero’ Unveils New Cast in Second Trailer as Franchise Convention Plans English-Interpreted Livestreams",
+      "when": "27 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/tv/news/gundam-rg-xarx-zero-trailer-adds-cast-con-stages-stream-live-1236984719/"
+    },
     {
       "cat": "Film/TV",
       "title": "‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never Once Justifies Its Existence’",
@@ -97,20 +111,6 @@
       "when": "26 Dec",
       "source": "Variety",
       "url": "https://variety.com/2026/film/news/jamie-dornan-robert-pattinson-fifty-shades-of-grey-1236984634/"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher Over ’70s Cinema Heroines",
-      "when": "26 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605/"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "Doja Cat Drops Surprise ‘Girljunk Mixtape’ Featuring Leaks and Unreleased Tracks",
-      "when": "26 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/music/news/doja-cat-surprise-girljunk-mixtape-leaks-unreleased-tracks-1236984596/"
     },
     {
       "cat": "Trek/Wars",
