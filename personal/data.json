@@ -2,17 +2,17 @@
   "meta": {
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
-    "updated": "2026-12-26",
-    "fetched": "2026-12-26T21:36:41+00:00",
+    "updated": "2026-12-27",
+    "fetched": "2026-12-27T01:18:49+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 18,
-      "icon": "🌫️",
-      "desc": "Fog",
-      "wind": 8
+      "temp": 25,
+      "icon": "🌦️",
+      "desc": "Drizzle",
+      "wind": 10
     },
     "days": [
       {
@@ -21,7 +21,7 @@
         "max": 25,
         "icon": "🌦️",
         "desc": "Drizzle",
-        "rain": 43
+        "rain": 39
       },
       {
         "day": "Mon",
@@ -34,10 +34,10 @@
       {
         "day": "Tue",
         "min": 18,
-        "max": 34,
+        "max": 36,
         "icon": "☁️",
         "desc": "Overcast",
-        "rain": 0
+        "rain": 2
       }
     ]
   },
@@ -72,45 +72,45 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 75322.0,
-        "pct": -1.2
+        "price": 75386.0,
+        "pct": -1.46
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2404.73,
-        "pct": -0.97
+        "price": 2415.99,
+        "pct": -0.73
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
+      "title": "‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never Once Justifies Its Existence’",
+      "when": "27 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/tv/news/harry-potter-divides-critics-hbo-series-reviews-1236984662/"
+    },
+    {
+      "cat": "Film/TV",
+      "title": "Jamie Dornan Had Dinner With Robert Pattinson Before ‘Fifty Shades of Grey’ Was Released and Asked Him: ‘Why Didn’t You Just Do It?’",
+      "when": "26 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/news/jamie-dornan-robert-pattinson-fifty-shades-of-grey-1236984634/"
+    },
+    {
+      "cat": "Film/TV",
+      "title": "Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher Over ’70s Cinema Heroines",
+      "when": "26 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605/"
+    },
+    {
+      "cat": "Film/TV",
       "title": "Doja Cat Drops Surprise ‘Girljunk Mixtape’ Featuring Leaks and Unreleased Tracks",
       "when": "26 Dec",
       "source": "Variety",
       "url": "https://variety.com/2026/music/news/doja-cat-surprise-girljunk-mixtape-leaks-unreleased-tracks-1236984596/"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "J.K. Rowling Praises Paapa Essiedu for ‘Perfectly’ Embodying Severus Snape and Defends His ‘Harry Potter’ Casting: I Only ‘Created the Character… but What Do I Know?’",
-      "when": "26 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/j-k-rowling-praises-pappa-essiedu-snape-harry-potter-1236984567/"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "‘Werwulf’ Composer on Using Medieval Instruments to Create an ‘Otherworldly’ Sound and Re-Teaming With Robert Eggers on ‘Romeo & Juliet’: ‘It’s Night and Day’",
-      "when": "26 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/artisans/features/werwulf-composer-on-robert-eggers-inspirations-next-project-1236982752/"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "‘Emily in Paris’ Cast on the Happy Couples’ Futures, Revisiting ‘Touching’ Moments and Saying Au Revoir: ‘We Were Playful and Cheeky One Last Time’",
-      "when": "26 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/emily-in-paris-series-finale-how-it-ends-1236977331/"
     },
     {
       "cat": "Trek/Wars",
