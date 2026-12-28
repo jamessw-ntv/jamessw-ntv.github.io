@@ -2,17 +2,17 @@
   "meta": {
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
-    "updated": "2026-12-27",
-    "fetched": "2026-12-27T20:30:02+00:00",
+    "updated": "2026-12-28",
+    "fetched": "2026-12-28T00:49:58+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 18,
-      "icon": "🌫️",
-      "desc": "Fog",
-      "wind": 5
+      "temp": 30,
+      "icon": "☀️",
+      "desc": "Clear",
+      "wind": 10
     },
     "days": [
       {
@@ -37,7 +37,7 @@
         "max": 19,
         "icon": "🌦️",
         "desc": "Drizzle",
-        "rain": 49
+        "rain": 65
       }
     ]
   },
@@ -72,45 +72,52 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 76905.0,
-        "pct": 1.62
+        "price": 75347.0,
+        "pct": -0.31
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2462.41,
-        "pct": 1.93
+        "price": 2415.25,
+        "pct": -0.21
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "Denosh Bennett, ‘Making the Band’ Contestant and Backup Dancer, Dies at 50",
-      "when": "27 Dec",
+      "title": "Kit Harington Says Controversy Around J.K. Rowling and ‘Harry Potter’ Is ‘Not Something I Really Want to Get Into’: ‘People Have Very Strong Feelings… I Have My Own’",
+      "when": "28 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/music/people-news/denosh-bennett-dead-making-the-band-contestant-1236984787/"
+      "url": "https://variety.com/2026/tv/news/harry-potter-kit-harington-j-k-rowling-controversy-1236984835/"
     },
     {
       "cat": "Film/TV",
-      "title": "Emma Watson Earns Master’s Degree From Oxford as ‘Harry Potter’ TV Series Premieres: This Experience ‘Was a Dream for Me’",
+      "title": "Darrell Mansfield, Christian Music Pioneer Who Brought Blues-Rock Sounds Into CCM in the 1970s, Dies at 76",
       "when": "27 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/emma-watson-masters-degree-oxford-harry-potter-premieres-1236984775/"
+      "url": "https://variety.com/2026/music/obituaries-people-news/darrell-mansfield-dead-christian-music-blues-rock-pioneer-1236984829/"
     },
     {
       "cat": "Film/TV",
-      "title": "Uncle Nearest Criminal Charges Shock Entertainment Industry Investors and Associates of Couple at Center of Whiskey Brand Scandal",
+      "title": "David Krumholtz Says He Didn’t Plan to ‘Just Run Away’ and ‘Stop Acting’ After Announcing He’d Put His Career on Hold: ‘I Want Something New For My Life’",
       "when": "27 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/biz/news/uncle-nearest-fawn-keith-weaver-charges-fraud-shock-1236984661/"
+      "url": "https://variety.com/2026/film/news/david-krumholtz-stop-acting-clarifiy-career-on-hold-1236984831/"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "Billie Lourd Mourns 10 Years Since Carrie Fisher Passed Away",
+      "when": "27 Dec",
+      "source": "SW News Net",
+      "url": "https://www.starwarsnewsnet.com/2026/12/billie-lourd-mourns-10-years-since-carrie-fisher-passed-away.html"
     },
     {
       "cat": "Film/TV",
-      "title": "Carrie Fisher Remembered by Daughter Billie Lourd in Emotional Tribute 10 Years After Her Death: ‘There Is No Time Limit on Grief’",
+      "title": "Norbert Putnam, Bassist for Elvis Presley and Producer of Career-Making Jimmy Buffett and Dan Fogelberg Hits, Dies at 84",
       "when": "27 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/carrie-fisher-tribute-billie-lourd-10-years-after-death-1236984762/"
+      "url": "https://variety.com/2026/music/obituaries-people-news/norbert-putnam-dead-producer-elvis-presley-jimmy-buffett-1236984552/"
     },
     {
       "cat": "Trek/Wars",
@@ -125,13 +132,6 @@
       "when": "25 Dec",
       "source": "SW News Net",
       "url": "https://www.starwarsnewsnet.com/2026/12/lumpawaroo-star-wars-character-spotlight.html"
-    },
-    {
-      "cat": "Trek/Wars",
-      "title": "‘Star Wars’ March 2027 Comics Preview: Doctor Doom Takes on Vader, Ezra Attempts the Impossible, and More",
-      "when": "24 Dec",
-      "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-march-2027-comics-preview-doctor-doom-takes-on-vader-ezra-attempts-the-impossible-and-more.html"
     },
     {
       "cat": "Trek/Wars",
