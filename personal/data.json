@@ -3,16 +3,16 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-28",
-    "fetched": "2026-12-28T00:49:58+00:00",
+    "fetched": "2026-12-28T07:54:33+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 30,
+      "temp": 32,
       "icon": "☀️",
       "desc": "Clear",
-      "wind": 10
+      "wind": 6
     },
     "days": [
       {
@@ -33,11 +33,11 @@
       },
       {
         "day": "Wed",
-        "min": 13,
+        "min": 12,
         "max": 19,
         "icon": "🌦️",
         "desc": "Drizzle",
-        "rain": 65
+        "rain": 86
       }
     ]
   },
@@ -72,38 +72,45 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 75347.0,
-        "pct": -0.31
+        "price": 73818.0,
+        "pct": -2.74
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2415.25,
-        "pct": -0.21
+        "price": 2355.58,
+        "pct": -3.3
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "Kit Harington Says Controversy Around J.K. Rowling and ‘Harry Potter’ Is ‘Not Something I Really Want to Get Into’: ‘People Have Very Strong Feelings… I Have My Own’",
+      "title": "Korea Box Office: ‘Avengers: Doomsday’ Retains Lead Over Christmas Weekend as ‘Dune: Part Three’ Rises",
       "when": "28 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/harry-potter-kit-harington-j-k-rowling-controversy-1236984835/"
+      "url": "https://variety.com/2026/film/box-office/korea-box-office-avengers-doomsday-dune-3-1236984891/"
     },
     {
       "cat": "Film/TV",
-      "title": "Darrell Mansfield, Christian Music Pioneer Who Brought Blues-Rock Sounds Into CCM in the 1970s, Dies at 76",
-      "when": "27 Dec",
+      "title": "China Box Office: ‘Avengers: Doomsday’ Nears $150 Million in Second Frame",
+      "when": "28 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/music/obituaries-people-news/darrell-mansfield-dead-christian-music-blues-rock-pioneer-1236984829/"
+      "url": "https://variety.com/2026/film/box-office/china-box-office-avengers-doomsday-150-million-1236984885/"
     },
     {
       "cat": "Film/TV",
-      "title": "David Krumholtz Says He Didn’t Plan to ‘Just Run Away’ and ‘Stop Acting’ After Announcing He’d Put His Career on Hold: ‘I Want Something New For My Life’",
-      "when": "27 Dec",
+      "title": "Taapsee Pannu Plays Boss to Mother-in-Law Sakshi Tanwar in Trailer for Prime Video Murder Mystery ‘Baawri’ (EXCLUSIVE)",
+      "when": "28 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/david-krumholtz-stop-acting-clarifiy-career-on-hold-1236984831/"
+      "url": "https://variety.com/2026/tv/news/taapsee-pannu-boss-mother-in-law-sakshi-tanwar-baawri-1236984743/"
+    },
+    {
+      "cat": "Film/TV",
+      "title": "Bing Crosby Hits No. 1 on Billboard Album Chart for First Time in 69 Years With ‘Ultimate Christmas’",
+      "when": "28 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/music/news/bing-crosby-tops-billboard-album-chart-ultimate-christmas-1236984863/"
     },
     {
       "cat": "Trek/Wars",
@@ -111,13 +118,6 @@
       "when": "27 Dec",
       "source": "SW News Net",
       "url": "https://www.starwarsnewsnet.com/2026/12/billie-lourd-mourns-10-years-since-carrie-fisher-passed-away.html"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "Norbert Putnam, Bassist for Elvis Presley and Producer of Career-Making Jimmy Buffett and Dan Fogelberg Hits, Dies at 84",
-      "when": "27 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/music/obituaries-people-news/norbert-putnam-dead-producer-elvis-presley-jimmy-buffett-1236984552/"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "4h ago",
+      "pushed": "7h ago",
       "lang": "HTML",
       "commit": ""
     },
