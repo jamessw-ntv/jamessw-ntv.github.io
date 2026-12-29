@@ -3,41 +3,41 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-29",
-    "fetched": "2026-12-29T02:16:06+00:00",
+    "fetched": "2026-12-29T10:41:03+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 33,
-      "icon": "☁️",
-      "desc": "Overcast",
-      "wind": 25
+      "temp": 21,
+      "icon": "⛅",
+      "desc": "Partly cloudy",
+      "wind": 16
     },
     "days": [
       {
         "day": "Today",
         "min": 18,
-        "max": 36,
+        "max": 38,
         "icon": "☁️",
         "desc": "Overcast",
-        "rain": 0
+        "rain": 2
       },
       {
         "day": "Wed",
         "min": 12,
-        "max": 18,
+        "max": 19,
         "icon": "🌦️",
         "desc": "Drizzle",
-        "rain": 98
+        "rain": 96
       },
       {
         "day": "Thu",
-        "min": 10,
+        "min": 11,
         "max": 16,
         "icon": "🌦️",
         "desc": "Drizzle",
-        "rain": 47
+        "rain": 35
       }
     ]
   },
@@ -72,45 +72,45 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 74783.0,
-        "pct": -0.24
+        "price": 74367.0,
+        "pct": 0.27
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2403.79,
-        "pct": -0.17
+        "price": 2383.69,
+        "pct": 1.04
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "David Ellison Praises Record-Breaking ‘Harry Potter’ HBO Premiere: It’s a ‘Testament’ to ‘the Enduring Magic’ of J.K. Rowling’s World",
+      "title": "Macaulay Culkin Says He and Catherine O’Hara Had ‘Lost Track’ of Each Other Before His Walk of Fame Ceremony, But They Began ‘Talking About Doing Some Stuff Together’",
       "when": "29 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/david-ellison-harry-potter-record-breaking-hbo-premiere-1236985405/"
+      "url": "https://variety.com/2026/film/news/macaulay-culkin-catherine-ohara-home-alone-reunion-1236985450/"
     },
     {
       "cat": "Film/TV",
-      "title": "Neon’s Jeff Deutchman to Exit Studio After Nearly a Decade",
+      "title": "Adam Schiff Vows to Bring Back Hollywood Tax Credit Bill in 2027",
       "when": "29 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/neons-jeff-deutchman-exit-president-acquisition-development-1236985393/"
+      "url": "https://variety.com/2026/film/news/adam-schiff-hollywood-tax-credit-2027-1236984855/"
     },
     {
       "cat": "Film/TV",
-      "title": "Portuguese Glam-Rock Comedy ‘Hell’s Ravine’ Boarded by Cappu Films for International Sales (EXCLUSIVE)",
+      "title": "Lucas Wong, Ning Chang and Tsao Jui-yuan on ‘A Time,’ a Boy Frozen at 18 and the Friends Who Grow Old Without Him",
       "when": "29 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/portuguese-glam-rock-comedy-hells-ravine-cappu-films-1236984922/"
+      "url": "https://variety.com/2026/tv/news/lucas-wong-ning-chang-tsao-jui-yuan-a-time-1236985440/"
     },
     {
       "cat": "Film/TV",
-      "title": "‘The Further Mis-Adventures of Cliff Booth’ Villain Matt Groove on His ‘Epic’ Brawl With Brad Pitt That Took 3 Weeks to Film: ‘Those Were All Real Reactions’",
+      "title": "‘XO, Kitty’ Star Anna Cathcart Reacts to Netflix Series Cancellation: ‘A Corner of My Heart Will Always Have an XO Engraved on It’",
       "when": "29 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/cliff-booth-matt-groove-brad-pitt-bar-brawl-1236985317/"
+      "url": "https://variety.com/2026/tv/news/xo-kitty-anna-cathcart-reacts-netflix-series-cancellation-1236985429/"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "7h ago",
+      "pushed": "8h ago",
       "lang": "HTML",
       "commit": ""
     },
