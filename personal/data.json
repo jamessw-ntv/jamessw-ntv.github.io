@@ -3,41 +3,41 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-29",
-    "fetched": "2026-12-29T10:41:03+00:00",
+    "fetched": "2026-12-29T18:40:57+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 21,
-      "icon": "⛅",
-      "desc": "Partly cloudy",
-      "wind": 16
+      "temp": 14,
+      "icon": "🌦️",
+      "desc": "Drizzle",
+      "wind": 12
     },
     "days": [
       {
         "day": "Today",
-        "min": 18,
-        "max": 38,
-        "icon": "☁️",
-        "desc": "Overcast",
-        "rain": 2
-      },
-      {
-        "day": "Wed",
-        "min": 12,
-        "max": 19,
+        "min": 13,
+        "max": 20,
         "icon": "🌦️",
         "desc": "Drizzle",
-        "rain": 96
+        "rain": 94
       },
       {
         "day": "Thu",
         "min": 11,
-        "max": 16,
+        "max": 17,
         "icon": "🌦️",
         "desc": "Drizzle",
-        "rain": 35
+        "rain": 37
+      },
+      {
+        "day": "Fri",
+        "min": 11,
+        "max": 20,
+        "icon": "🌦️",
+        "desc": "Drizzle",
+        "rain": 45
       }
     ]
   },
@@ -72,45 +72,45 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 74367.0,
-        "pct": 0.27
+        "price": 73653.0,
+        "pct": -1.14
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2383.69,
-        "pct": 1.04
+        "price": 2358.73,
+        "pct": -0.38
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "Macaulay Culkin Says He and Catherine O’Hara Had ‘Lost Track’ of Each Other Before His Walk of Fame Ceremony, But They Began ‘Talking About Doing Some Stuff Together’",
+      "title": "Francesca Eastwood Shares a Final Photo She Took of Dad Clint Eastwood Before His Death: ‘We Never Said Goodbye, Just See You Later’",
       "when": "29 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/macaulay-culkin-catherine-ohara-home-alone-reunion-1236985450/"
+      "url": "https://variety.com/2026/film/news/clint-eastwood-final-photo-daughter-francesca-death-1236985546/"
     },
     {
       "cat": "Film/TV",
-      "title": "Adam Schiff Vows to Bring Back Hollywood Tax Credit Bill in 2027",
+      "title": "Writers Lab Seeks to Rethink Jewish Representation on Screen",
       "when": "29 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/adam-schiff-hollywood-tax-credit-2027-1236984855/"
+      "url": "https://variety.com/2026/film/news/writers-lab-jewish-representation-on-screen-1236985242/"
     },
     {
       "cat": "Film/TV",
-      "title": "Lucas Wong, Ning Chang and Tsao Jui-yuan on ‘A Time,’ a Boy Frozen at 18 and the Friends Who Grow Old Without Him",
+      "title": "Diddy’s Prison Release Date Moves Up to First Week of 2028",
       "when": "29 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/lucas-wong-ning-chang-tsao-jui-yuan-a-time-1236985440/"
+      "url": "https://variety.com/2026/music/news/diddy-prison-release-date-moves-to-first-week-2028-1236985536/"
     },
     {
       "cat": "Film/TV",
-      "title": "‘XO, Kitty’ Star Anna Cathcart Reacts to Netflix Series Cancellation: ‘A Corner of My Heart Will Always Have an XO Engraved on It’",
+      "title": "The Necessary Foundation Opens Applications for Inaugural LGBTQ+ Filmmaker Grants (EXCLUSIVE)",
       "when": "29 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/xo-kitty-anna-cathcart-reacts-netflix-series-cancellation-1236985429/"
+      "url": "https://variety.com/2026/film/news/necessary-foundation-applications-lgbtq-filmmaker-grants-1236985316/"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "8h ago",
+      "pushed": "7h ago",
       "lang": "HTML",
       "commit": ""
     },
