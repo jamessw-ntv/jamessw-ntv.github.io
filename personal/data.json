@@ -2,23 +2,23 @@
   "meta": {
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
-    "updated": "2026-12-28",
-    "fetched": "2026-12-28T18:50:15+00:00",
+    "updated": "2026-12-29",
+    "fetched": "2026-12-29T02:16:06+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 23,
-      "icon": "☀️",
-      "desc": "Clear",
-      "wind": 12
+      "temp": 33,
+      "icon": "☁️",
+      "desc": "Overcast",
+      "wind": 25
     },
     "days": [
       {
         "day": "Today",
-        "min": 19,
-        "max": 37,
+        "min": 18,
+        "max": 36,
         "icon": "☁️",
         "desc": "Overcast",
         "rain": 0
@@ -26,18 +26,18 @@
       {
         "day": "Wed",
         "min": 12,
-        "max": 19,
+        "max": 18,
         "icon": "🌦️",
         "desc": "Drizzle",
-        "rain": 94
+        "rain": 98
       },
       {
         "day": "Thu",
         "min": 10,
-        "max": 17,
+        "max": 16,
         "icon": "🌦️",
         "desc": "Drizzle",
-        "rain": 37
+        "rain": 47
       }
     ]
   },
@@ -72,24 +72,45 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 74563.0,
-        "pct": -3.02
+        "price": 74783.0,
+        "pct": -0.24
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2370.54,
-        "pct": -3.69
+        "price": 2403.79,
+        "pct": -0.17
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "Amy Poehler’s Peacock Comedy ‘Dig’ Renewed for Season 2",
-      "when": "28 Dec",
+      "title": "David Ellison Praises Record-Breaking ‘Harry Potter’ HBO Premiere: It’s a ‘Testament’ to ‘the Enduring Magic’ of J.K. Rowling’s World",
+      "when": "29 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/amy-poehler-dig-renewed-season-2-peacock-comedy-1236984914/"
+      "url": "https://variety.com/2026/tv/news/david-ellison-harry-potter-record-breaking-hbo-premiere-1236985405/"
+    },
+    {
+      "cat": "Film/TV",
+      "title": "Neon’s Jeff Deutchman to Exit Studio After Nearly a Decade",
+      "when": "29 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/news/neons-jeff-deutchman-exit-president-acquisition-development-1236985393/"
+    },
+    {
+      "cat": "Film/TV",
+      "title": "Portuguese Glam-Rock Comedy ‘Hell’s Ravine’ Boarded by Cappu Films for International Sales (EXCLUSIVE)",
+      "when": "29 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/news/portuguese-glam-rock-comedy-hells-ravine-cappu-films-1236984922/"
+    },
+    {
+      "cat": "Film/TV",
+      "title": "‘The Further Mis-Adventures of Cliff Booth’ Villain Matt Groove on His ‘Epic’ Brawl With Brad Pitt That Took 3 Weeks to Film: ‘Those Were All Real Reactions’",
+      "when": "29 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/news/cliff-booth-matt-groove-brad-pitt-bar-brawl-1236985317/"
     },
     {
       "cat": "Trek/Wars",
@@ -99,32 +120,11 @@
       "url": "https://www.starwarsnewsnet.com/2026/12/dave-filoni-is-unsure-when-he-will-go-back-to-ahsoka-again-after-season-2.html"
     },
     {
-      "cat": "Film/TV",
-      "title": "‘Avengers: Doomsday’ Directors Added ‘Those Dinosaurs’ to Post-Credits Scene to Make It Clear That ‘Secret Wars’ Will Be ‘Completely Unexpected’",
-      "when": "28 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/film/news/avengers-doomsday-dinosaurs-post-credits-scene-1236985128/"
-    },
-    {
       "cat": "Trek/Wars",
       "title": "The Best Of Star Trek 2026",
       "when": "28 Dec",
       "source": "TrekMovie",
       "url": "https://trekmovie.com/2026/12/28/the-best-of-star-trek-2026/"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "Marlin ‘Boots’ Southerland, ‘Yellowstone’ and ‘No Country for Old Men’ Actor, Dies at 80",
-      "when": "28 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/marlin-boots-southerland-dead-dies-yellowstone-1236985137/"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "Kit Harington Calls Out James Bond Casting Search as ‘Shockingly White’ but Says Robert Pattinson Is the ‘Right Fit’: ‘There Were a Lot of White Actors on That List’",
-      "when": "28 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/film/news/kit-harington-james-bond-search-white-robert-pattinson-1236985132/"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "10h ago",
+      "pushed": "7h ago",
       "lang": "HTML",
       "commit": ""
     },
