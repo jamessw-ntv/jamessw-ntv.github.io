@@ -3,22 +3,22 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-30",
-    "fetched": "2026-12-30T15:56:12+00:00",
+    "fetched": "2026-12-30T21:56:59+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 11,
-      "icon": "☁️",
-      "desc": "Overcast",
-      "wind": 6
+      "temp": 13,
+      "icon": "🌦️",
+      "desc": "Drizzle",
+      "wind": 11
     },
     "days": [
       {
         "day": "Today",
         "min": 10,
-        "max": 15,
+        "max": 16,
         "icon": "🌦️",
         "desc": "Drizzle",
         "rain": 71
@@ -26,17 +26,17 @@
       {
         "day": "Fri",
         "min": 11,
-        "max": 20,
+        "max": 19,
         "icon": "🌦️",
         "desc": "Drizzle",
         "rain": 78
       },
       {
         "day": "Sat",
-        "min": 11,
-        "max": 24,
-        "icon": "☁️",
-        "desc": "Overcast",
+        "min": 10,
+        "max": 23,
+        "icon": "🌤️",
+        "desc": "Mainly clear",
         "rain": 2
       }
     ]
@@ -72,45 +72,45 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 75302.0,
-        "pct": 1.67
+        "price": 75400.0,
+        "pct": 1.9
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2430.93,
-        "pct": 2.52
+        "price": 2424.28,
+        "pct": 2.31
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "‘Harry Potter’ Series Is Prioritizing ‘Kindness and Anti-Bullying’ Messages for ‘Obvious Reasons,’ Producer Says Amid J.K. Rowling Controversy",
+      "title": "Magnolia Pictures Acquires U.S. Rights to ‘Patti Smith: Year Of Horses’ Concert Documentary — Film News in Brief",
       "when": "30 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/harry-potter-anti-bullying-j-k-rowling-series-1236986002/"
+      "url": "https://variety.com/2026/film/news/film-news-in-brief-dec-31-2026-1236986329/"
     },
     {
       "cat": "Film/TV",
-      "title": "‘Bloodhounds’ Star Rain Under Pressure to Scrap Myanmar New Year’s Eve Concert Over Organizer’s Alleged Military Ties",
+      "title": "Woody Allen Rejects Idea He Married His Daughter, Explains His ‘Nastiness’ in Wild Interview: ‘I Have No Excuse Except That I’m a Rotten Human Being’",
       "when": "30 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/music/news/bloodhounds-star-rain-under-pressure-scrap-myanmar-concert-1236986016/"
+      "url": "https://variety.com/2026/film/news/woody-allen-rejects-married-his-daughter-soon-yi-previn-1236986476/"
     },
     {
       "cat": "Film/TV",
-      "title": "Clint Eastwood’s Oldest Daughter, Who Was Adopted at Birth, Shares Photos After His Death: ‘Lucky to Be Loved by a Wonderful Father’",
+      "title": "Future Accused of Sexual Assault and Battery in Domestic Violence Lawsuit",
       "when": "30 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/clint-eastwood-daughter-adopted-photos-death-1236986007/"
+      "url": "https://variety.com/2026/music/news/future-accused-sexual-assault-battery-violence-lawsuit-1236986480/"
     },
     {
       "cat": "Film/TV",
-      "title": "Snap to Pay up to $500 Million to Settle States’ Claims Regarding Children’s Use of Snapchat, Will Update App to Automatically Blur Out Nude Photos for Teen Users",
+      "title": "‘Pendulum’ Review: Joseph Gordon-Levitt and Phoebe Dynevor Go on a New Age Retreat in a Sinister Cult Thriller",
       "when": "30 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/digital/news/snapchat-settlement-500-million-states-claims-child-safety-1236986003/"
+      "url": "https://variety.com/2026/film/reviews/pendulum-review-joseph-gordon-levitt-phoebe-dynover-1236985892/"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "8h ago",
+      "pushed": "6h ago",
       "lang": "HTML",
       "commit": ""
     },
