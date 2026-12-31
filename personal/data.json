@@ -3,40 +3,40 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2026-12-31",
-    "fetched": "2026-12-31T02:21:28+00:00",
+    "fetched": "2026-12-31T10:28:23+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 15,
-      "icon": "🌦️",
-      "desc": "Drizzle",
-      "wind": 18
+      "temp": 13,
+      "icon": "☁️",
+      "desc": "Overcast",
+      "wind": 12
     },
     "days": [
       {
         "day": "Today",
         "min": 10,
-        "max": 17,
+        "max": 16,
         "icon": "🌦️",
         "desc": "Drizzle",
-        "rain": 78
+        "rain": 90
       },
       {
         "day": "Fri",
-        "min": 11,
+        "min": 10,
         "max": 20,
         "icon": "🌦️",
         "desc": "Drizzle",
-        "rain": 81
+        "rain": 72
       },
       {
         "day": "Sat",
         "min": 11,
         "max": 23,
-        "icon": "⛅",
-        "desc": "Partly cloudy",
+        "icon": "☁️",
+        "desc": "Overcast",
         "rain": 2
       }
     ]
@@ -72,31 +72,45 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 78544.0,
-        "pct": 5.94
+        "price": 78342.0,
+        "pct": 4.36
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2538.92,
-        "pct": 7.09
+        "price": 2516.53,
+        "pct": 3.58
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "Marvel Posts Black Widow Tribute Video After ‘Avengers: Doomsday,’ Igniting Fan Demand to Bring Scarlett Johansson Back After Disney Lawsuit",
+      "title": "Susan Boyle Says She Wants to Sing James Bond Theme",
       "when": "31 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/marvel-black-widow-avengers-doomsday-scarlett-johansson-1236986668/"
+      "url": "https://variety.com/2026/film/global/susan-boyle-wants-to-sing-james-bond-theme-1236986798/"
     },
     {
       "cat": "Film/TV",
-      "title": "Rose Parade Postponed Due to Severe Incoming Storms",
-      "when": "30 Dec",
+      "title": "Shah Rukh Khan’s ‘King’ Producers Apologize Over Durga Puja Fight Scene: ‘There Was Never Any Intention’ to Hurt Religious Belief",
+      "when": "31 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/rose-parade-postponed-rain-pasadena-1236986155/"
+      "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-makers-apologize-durga-puja-fight-scene-1236986792/"
+    },
+    {
+      "cat": "Film/TV",
+      "title": "Robert Eggers’ ‘Werwulf’ Denied Certification in India, Censor Board Chief Confirms",
+      "when": "31 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/news/robert-eggers-werwulf-denied-certification-india-1236986785/"
+    },
+    {
+      "cat": "Film/TV",
+      "title": "Netflix Launches Chinese Sci-Fi Drama ‘We Live in Nanjing’ Day-and-Date With Youku Premiere",
+      "when": "31 Dec",
+      "source": "Variety",
+      "url": "https://variety.com/2026/tv/news/netflix-chinese-sci-fi-drama-we-live-in-nanjing-youku-1236985991/"
     },
     {
       "cat": "Trek/Wars",
@@ -104,20 +118,6 @@
       "when": "30 Dec",
       "source": "TrekMovie",
       "url": "https://trekmovie.com/2026/12/30/star-trek-movie-and-tv-casting-hints-shared-by-hollywood-trades/"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "‘Wallace & Gromit’ Creator Nick Park Knighted in U.K.’s New Year Honors List",
-      "when": "30 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/film/global/nick-park-knighted-in-uk-new-year-honors-list-1236986581/"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "Variety’s 10 Directors to Watch for 2027: Curry Barker, Stephanie Ahn, Sophy Romvari, Kane Parsons Among Honorees",
-      "when": "30 Dec",
-      "source": "Variety",
-      "url": "https://variety.com/2026/film/news/variety-10-directors-to-watch-curry-barker-sophy-romvari-27-1236986550/"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "4h ago",
+      "pushed": "8h ago",
       "lang": "HTML",
       "commit": ""
     },
