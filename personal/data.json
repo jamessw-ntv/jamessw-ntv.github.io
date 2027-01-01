@@ -2,42 +2,42 @@
   "meta": {
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
-    "updated": "2026-12-31",
-    "fetched": "2026-12-31T18:33:11+00:00",
+    "updated": "2027-01-01",
+    "fetched": "2027-01-01T00:11:40+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 11,
+      "temp": 15,
       "icon": "🌦️",
       "desc": "Drizzle",
-      "wind": 6
+      "wind": 14
     },
     "days": [
       {
         "day": "Today",
         "min": 11,
-        "max": 20,
+        "max": 19,
         "icon": "🌦️",
         "desc": "Drizzle",
-        "rain": 84
+        "rain": 82
       },
       {
         "day": "Sat",
         "min": 11,
-        "max": 24,
-        "icon": "🌤️",
-        "desc": "Mainly clear",
-        "rain": 8
+        "max": 22,
+        "icon": "☁️",
+        "desc": "Overcast",
+        "rain": 4
       },
       {
         "day": "Sun",
         "min": 11,
-        "max": 23,
+        "max": 22,
         "icon": "☁️",
         "desc": "Overcast",
-        "rain": 4
+        "rain": 0
       }
     ]
   },
@@ -72,45 +72,52 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 75774.0,
-        "pct": 1.33
+        "price": 76229.0,
+        "pct": -1.37
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2439.09,
-        "pct": 1.11
+        "price": 2472.62,
+        "pct": 0.13
       }
     ]
   },
   "releases": [
     {
       "cat": "Film/TV",
-      "title": "Lana Del Rey Announces Two Albums, ‘Stove’ and ‘You’ve Got a Friend,’ Both Due This Spring",
-      "when": "31 Dec",
+      "title": "Chappell Roan Says She Got Past ‘Hell’ of Writer’s Block and Her Second Album Is ‘80% Written’: ‘I’m Happy Again, Therefore It’s So Much Easier to Make Fun Songs’",
+      "when": "1 Jan",
       "source": "Variety",
-      "url": "https://variety.com/2026/music/news/lana-del-rey-announces-two-albums-stove-youve-got-a-friend-1236985328/"
+      "url": "https://variety.com/2026/music/news/chappell-roan-newsletter-end-year-second-album-1236987275/"
     },
     {
       "cat": "Film/TV",
-      "title": "Adéla Drops New Song and Video, ‘Nasty Dirty Gross,’ to Close Out Blockbuster 2026",
+      "title": "Critic Removes Negative ‘Harry Potter’ Review From Rotten Tomatoes After Being Slammed for Not Watching the Show",
       "when": "31 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/music/news/adela-drops-new-song-video-nasty-dirty-gross-1236987057/"
+      "url": "https://variety.com/2026/tv/news/critic-removes-negative-harry-potter-review-rotten-tomatoes-1236987272/"
     },
     {
       "cat": "Film/TV",
-      "title": "Netflix’s ‘His & Hers’ Was the Most-Watched TV Series of 2026; ‘Dick Clark’s New Year’s Rockin’ Eve’ Tops Specials",
+      "title": "Suspect Arrested After Argument About Talking in Movie Theater Escalates Into Stabbing",
       "when": "31 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/netflix-his-hers-most-watched-tv-series-2026-1236986410/"
+      "url": "https://variety.com/2026/film/news/suspect-arrested-stabbing-argument-talking-alamo-drafthouse-1236987214/"
     },
     {
       "cat": "Film/TV",
-      "title": "A24 Buys Los Feliz Theatre in Los Angeles, Will Close for Renovations in 2027",
+      "title": "How to Watch New Year’s Eve Times Square Ball Drop Live Online for Free",
       "when": "31 Dec",
       "source": "Variety",
-      "url": "https://variety.com/2026/film/news/a24-buys-los-feliz-theatre-los-angeles-1236987044/"
+      "url": "https://variety.com/2026/tv/news/watch-new-years-eve-ball-drop-live-online-1236985519/"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "This Year, In a Galaxy Far, Far Away: 2026 Was the Year of Low-Key ‘Star Wars’ Success Stories, Some Losses, and a Lot of Looking Ahead",
+      "when": "31 Dec",
+      "source": "SW News Net",
+      "url": "https://www.starwarsnewsnet.com/2026/12/this-year-in-a-galaxy-far-far-away-2026-was-the-year-of-low-key-star-wars-success-stories-some-losses-and-a-lot-of-forward-looking.html"
     },
     {
       "cat": "Trek/Wars",
@@ -132,13 +139,6 @@
       "when": "30 Dec",
       "source": "SW News Net",
       "url": "https://www.starwarsnewsnet.com/2026/12/lucasfilm-files-trademark-application-for-possible-lando-project.html"
-    },
-    {
-      "cat": "Trek/Wars",
-      "title": "Dave Filoni Is Unsure When He Will Go Back to Ahsoka Again After Season 2",
-      "when": "28 Dec",
-      "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/12/dave-filoni-is-unsure-when-he-will-go-back-to-ahsoka-again-after-season-2.html"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "8h ago",
+      "pushed": "5h ago",
       "lang": "HTML",
       "commit": ""
     },
