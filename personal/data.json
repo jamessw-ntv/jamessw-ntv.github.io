@@ -3,41 +3,41 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2027-01-01",
-    "fetched": "2027-01-01T07:59:22+00:00",
+    "fetched": "2027-01-01T16:30:34+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 19,
-      "icon": "☀️",
-      "desc": "Clear",
-      "wind": 9
+      "temp": 13,
+      "icon": "⛅",
+      "desc": "Partly cloudy",
+      "wind": 4
     },
     "days": [
       {
         "day": "Today",
-        "min": 11,
-        "max": 20,
-        "icon": "🌦️",
-        "desc": "Drizzle",
-        "rain": 96
-      },
-      {
-        "day": "Sat",
         "min": 12,
         "max": 23,
         "icon": "☁️",
         "desc": "Overcast",
-        "rain": 6
+        "rain": 10
       },
       {
         "day": "Sun",
         "min": 11,
-        "max": 23,
+        "max": 22,
         "icon": "☁️",
         "desc": "Overcast",
-        "rain": 4
+        "rain": 0
+      },
+      {
+        "day": "Mon",
+        "min": 12,
+        "max": 24,
+        "icon": "☁️",
+        "desc": "Overcast",
+        "rain": 2
       }
     ]
   },
@@ -72,18 +72,39 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 76246.0,
-        "pct": -3.4
+        "price": 75898.0,
+        "pct": 0.07
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2469.05,
-        "pct": -2.6
+        "price": 2499.56,
+        "pct": 2.23
       }
     ]
   },
   "releases": [
+    {
+      "cat": "Film/TV",
+      "title": "The Most Anticipated Films of 2027",
+      "when": "1 Jan",
+      "source": "Variety",
+      "url": "https://variety.com/lists/biggest-movies-2027-most-anticipated/"
+    },
+    {
+      "cat": "Trek/Wars",
+      "title": "‘Ahsoka’ Season 2 Full Trailer Breakdown",
+      "when": "1 Jan",
+      "source": "SW News Net",
+      "url": "https://www.starwarsnewsnet.com/2027/01/ahsoka-season-2-full-trailer-breakdown.html"
+    },
+    {
+      "cat": "Film/TV",
+      "title": "Wyclef Jean, Madeline Nelson Board Haiti-Shot Tribeca Film ‘The Tropic Sun and His Eyes’ as Executive Producers (EXCLUSIVE)",
+      "when": "1 Jan",
+      "source": "Variety",
+      "url": "https://variety.com/2027/film/news/wyclef-jean-haiti-film-tropic-sun-and-his-eyes-1236986827/"
+    },
     {
       "cat": "Film/TV",
       "title": "Dave Chappelle Makes Homophobic Joke About Andy Cohen’s Engagement During ‘New Year’s Eve Live’: ‘I Thought You Was a Wife!’",
@@ -99,20 +120,6 @@
       "url": "https://variety.com/2026/music/news/alicia-keys-grammys-host-2027-return-1236987254/"
     },
     {
-      "cat": "Film/TV",
-      "title": "Ryan Seacrest Rings in 2027 on ‘Dick Clark’s New Year’s Rockin’ Eve’",
-      "when": "1 Jan",
-      "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/ryan-seacrest-2027-dick-clarks-new-years-rockin-eve-1236987187/"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "Taylor Swift Delivers Surprise Message to Fans on ‘Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest’",
-      "when": "1 Jan",
-      "source": "Variety",
-      "url": "https://variety.com/2026/music/news/taylor-swift-dick-clarks-new-years-rockin-eve-seacrest-1236987136/"
-    },
-    {
       "cat": "Trek/Wars",
       "title": "‘Ahsoka’ Season 2 Full Trailer Released Online",
       "when": "1 Jan",
@@ -125,13 +132,6 @@
       "when": "31 Dec",
       "source": "SW News Net",
       "url": "https://www.starwarsnewsnet.com/2026/12/this-year-in-a-galaxy-far-far-away-2026-was-the-year-of-low-key-star-wars-success-stories-some-losses-and-a-lot-of-forward-looking.html"
-    },
-    {
-      "cat": "Trek/Wars",
-      "title": "Grogu Added to Iconic Yoda Fountain At Lucasfilm Offices In San Francisco",
-      "when": "31 Dec",
-      "source": "SW News Net",
-      "url": "https://www.starwarsnewsnet.com/2026/12/grogu-added-to-iconic-yoda-fountain-at-lucasfilm-offices-in-san-francisco.html"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "7h ago",
+      "pushed": "8h ago",
       "lang": "HTML",
       "commit": ""
     },
