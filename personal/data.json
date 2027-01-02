@@ -3,15 +3,15 @@
     "title": "Personal Dashboard",
     "place": "Ferntree Gully, VIC",
     "updated": "2027-01-02",
-    "fetched": "2027-01-02T03:14:33+00:00",
+    "fetched": "2027-01-02T11:14:38+00:00",
     "note": "Live. weather Open-Meteo · crypto CoinGecko · ASX Yahoo · dev GitHub · releases RSS."
   },
   "weather": {
     "place": "Ferntree Gully, VIC",
     "now": {
-      "temp": 24,
-      "icon": "🌤️",
-      "desc": "Mainly clear",
+      "temp": 15,
+      "icon": "☀️",
+      "desc": "Clear",
       "wind": 8
     },
     "days": [
@@ -25,16 +25,16 @@
       },
       {
         "day": "Sun",
-        "min": 12,
-        "max": 23,
+        "min": 11,
+        "max": 22,
         "icon": "☁️",
         "desc": "Overcast",
         "rain": 0
       },
       {
         "day": "Mon",
-        "min": 13,
-        "max": 23,
+        "min": 12,
+        "max": 24,
         "icon": "☁️",
         "desc": "Overcast",
         "rain": 0
@@ -72,18 +72,25 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "price": 73000.0,
-        "pct": -4.07
+        "price": 72809.0,
+        "pct": -4.9
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "price": 2385.43,
-        "pct": -3.0
+        "price": 2358.33,
+        "pct": -5.63
       }
     ]
   },
   "releases": [
+    {
+      "cat": "Film/TV",
+      "title": "‘Spider-Man,’ ‘The Odyssey’ and ‘Avengers: Doomsday’ Drive 2026 U.K., Ireland Box Office to $1.78 Billion, Fourth-Best Year on Record",
+      "when": "2 Jan",
+      "source": "Variety",
+      "url": "https://variety.com/2027/film/box-office/spiderman-odyssey-avengers-2026-uk-ireland-box-office-1236987599/"
+    },
     {
       "cat": "Trek/Wars",
       "title": "‘Ahsoka’ Season 2 — Battle of Dathomir Is In Episode Six, ‘Andor’ VFX Artist Was Brought In, Plus More Details Revealed",
@@ -111,13 +118,6 @@
       "when": "1 Jan",
       "source": "Variety",
       "url": "https://variety.com/2027/tv/news/rose-bowl-game-delayed-jan-2-heavy-rain-1236987547/"
-    },
-    {
-      "cat": "Film/TV",
-      "title": "‘Small Town Trouble: Texas’ Mysteriously Pulled From Bravo and Removed From Peacock",
-      "when": "1 Jan",
-      "source": "Variety",
-      "url": "https://variety.com/2027/tv/news/small-town-trouble-texas-pulled-from-bravo-removed-from-peacock-1236987515/"
     },
     {
       "cat": "Trek/Wars",
@@ -173,7 +173,7 @@
     {
       "repo": "jamessw-ntv.github.io",
       "desc": "",
-      "pushed": "4h ago",
+      "pushed": "8h ago",
       "lang": "HTML",
       "commit": ""
     },
